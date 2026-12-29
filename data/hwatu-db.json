@@ -1,0 +1,3916 @@
+{
+  "schema_version": "1.0.0",
+  "id": "fate-zlbu-hwatu-db",
+  "title": "FateLens 화투점 48장 · 12달 · 조합 · 점법 DB",
+  "title_en": "FateLens Hwatu Fortune DB — 48 cards, 12 months, combinations and spreads",
+  "updated_at": "2026-12-29",
+  "locale": "ko-KR",
+  "languages": [
+    "ko",
+    "en"
+  ],
+  "positioning": "한국 전통 화투점(재수떼기·운수떼기)의 12달 상징·등급·조합을 문화 콘텐츠로 정리한 오락·자기성찰용 DB. 과학적 예측·도박 권유 아님.",
+  "counts": {
+    "months": 12,
+    "cards": 48,
+    "combos": 15,
+    "spreads": 2,
+    "ranks": 4,
+    "glossary": 12,
+    "sources": 44,
+    "cards_by_rank": {
+      "gwang": 5,
+      "tti": 10,
+      "pi": 24,
+      "yeol": 9
+    }
+  },
+  "disclaimer": {
+    "short": {
+      "ko": "화투점은 12달의 꽃과 계절을 빌어 오늘의 마음가짐을 돌아보는 전통 민속 놀이입니다. 미래를 예측하거나 도박·투자를 권하는 내용이 아니며, 재미와 자기성찰용 콘텐츠입니다.",
+      "en": "Hwatu fortune-telling is a traditional Korean folk pastime that uses the flowers and seasons of the twelve months to reflect on today's mindset. It does not predict the future or encourage gambling or investment; it is for fun and self-reflection."
+    },
+    "long": {
+      "ko": "화투점(花鬪占)은 화투 48장을 섞어 같은 달 패를 맞추며 그날의 흐름을 읽던 집안 놀이(재수보기·재수떼기·운수떼기)에서 출발했습니다. 이 앱의 달별 풀이는 한국민족문화대백과사전·한국민속대백과사전·화투타령·농민신문 등에 전해지는 민간 풀이와 전통 상징을 현대 생활 언어로 정리한 것이며, 집안과 지역마다 다르게 전해지는 풀이 중 널리 쓰이는 한 갈래를 골랐습니다. 등급(광·열끗·띠·피)과 조합(고도리·홍단·청단·초단·삼광·오광 등)은 전통 화투 놀이의 족보를 문화 지식으로 소개하는 참고일 뿐, 실제 돈내기나 베팅을 권하거나 그 규칙을 안내하기 위한 것이 아닙니다. 결과는 과학적 예측이나 운명의 단정이 아니며, 건강·법률·재정·진로 등 중요한 결정의 근거로 삼지 마세요.",
+      "en": "Hwatu fortune-telling (hwatu-jeom) began as a household pastime (jaesu-ttigi or unsu-ttigi) in which forty-eight hwatu cards were shuffled and matched by month to read the day's mood. This app's month readings are a modern-life retelling of folk interpretations and traditional symbolism drawn from sources such as the Encyclopedia of Korean Culture, the Encyclopedia of Korean Folk Culture, the Hwatu Taryeong folk song, and the Nongmin Shinmun — choosing one widely used branch among many regional and family variants. The ranks (gwang, yeol-kkeut, tti, pi) and combinations (godori, hongdan, cheongdan, chodan, samgwang, ogwang and so on) present traditional card-game scoring as cultural background only; they are not gambling instructions or an invitation to bet. Results are not scientific predictions or statements of fate, and must not be used as a basis for health, legal, financial or career decisions."
+    },
+    "forbidden_claims": [
+      "미래 사건·질병·수명·재산·합격·당선을 단정하는 문장 (Definitive claims about future events, illness, lifespan, wealth, exam results or elections)",
+      "도박·베팅·투자·복권 구매를 권유하거나 기대 수익을 시사하는 문장 (Encouraging gambling, betting, investment or lottery purchase, or implying returns)",
+      "불안을 조장해 결제·구독·상담을 유도하는 문장 (Fear-based nudges toward payment, subscription or paid advice)",
+      "특정인의 성격·능력을 화투 패로 평가·차별하는 문장 (Judging or discriminating against a person by cards drawn)",
+      "'과학적으로 입증되었다' 또는 '정확히 맞는다'는 식의 표현 (Claims of scientific proof or guaranteed accuracy)"
+    ],
+    "ui_label": {
+      "ko": "전통 민속 · 오락·참고용",
+      "en": "Traditional folk pastime · For fun and reference"
+    },
+    "tone_rules": {
+      "ko": [
+        "패는 '오늘의 화두'와 '마음가짐'을 제안하는 말로만 읽는다.",
+        "주의 패는 겁주지 않고 '한 박자 쉬어 가기' 같은 행동 제안으로 쓴다.",
+        "재물 표현은 기대 수익·복권·투자 종목을 언급하지 않고 '저축·정리·청구' 같은 생활 행동으로만 말한다.",
+        "같은 질문으로 반복해서 뽑지 않도록 '하루 한 번' 안내를 붙인다.",
+        "12달 풀이는 '집안마다 다르게 전해지는 풀이'임을 결과 화면 하단에 항상 표시한다."
+      ],
+      "en": [
+        "Read a card only as a 'theme for today' and a suggested mindset.",
+        "Phrase caution cards as a gentle action ('pace yourself') — never as threat or fear.",
+        "Money wording stays with daily actions (saving, tidying, invoicing) — no yields, investments or lottery talk.",
+        "Show the 'one draw a day' note so users do not redraw the same question until they like the answer.",
+        "Always show the note that month meanings vary by household and region."
+      ]
+    }
+  },
+  "glossary": [
+    {
+      "key": "hwatu",
+      "ko": "화투(花鬪)",
+      "en": "Hwatu (flower cards)",
+      "desc_ko": "12달을 상징하는 12종류 × 4장 = 48장의 놀이딱지. 일본 하나후다(花札)가 19세기 말~20세기 초에 전래되어 한국식으로 변형되었다.",
+      "desc_en": "A 48-card deck: 12 months × 4 cards. It came from the Japanese hanafuda in the late 19th to early 20th century and was adapted in Korea."
+    },
+    {
+      "key": "hwatu_jeom",
+      "ko": "화투점(花鬪占)",
+      "en": "Hwatu fortune-telling",
+      "desc_ko": "화투장의 짝을 맞추어 운세를 알아보는 일(국립국어원 우리말샘). 재수보기·재수떼기·운수떼기·운수띠기·패떼기로도 불린다.",
+      "desc_en": "Reading fortune by matching hwatu cards by month; also called jaesu-ttigi, unsu-ttigi or pae-ttigi."
+    },
+    {
+      "key": "jaesu_ttigi",
+      "ko": "재수떼기 / 운수떼기",
+      "en": "Jaesu-ttigi / Unsu-ttigi",
+      "desc_ko": "혼자서 48장을 깔고 같은 달 패를 떼어 가며 그날(또는 한 해)의 운을 보는 자족적(自足的) 놀이. 정초에 신수를 보기도 했다.",
+      "desc_en": "A solitary card-matching play for the day's or year's fortune, traditionally drawn around New Year."
+    },
+    {
+      "key": "gwang",
+      "ko": "광(光)",
+      "en": "Gwang (light card)",
+      "desc_ko": "1·3·8·11·12월의 한 장씩, 모두 5장. 20끗. '光' 자가 들어 있으며 가장 높은 등급.",
+      "desc_en": "Five cards (months 1, 3, 8, 11, 12) marked 光; the highest rank, worth 20 points in play."
+    },
+    {
+      "key": "yeol",
+      "ko": "열끗",
+      "en": "Yeol-kkeut (picture card)",
+      "desc_ko": "동물·상징물이 그려진 10끗 패, 모두 9장(2·4·5·6·7·8·9·10·12월). '멍텅구리'라고도 부른다.",
+      "desc_en": "Nine 10-point picture cards (months 2, 4, 5, 6, 7, 8, 9, 10, 12), also called meongteongguri."
+    },
+    {
+      "key": "tti",
+      "ko": "띠(오끗)",
+      "en": "Tti (ribbon card)",
+      "desc_ko": "띠 모양 종이가 그려진 5끗 패, 모두 10장. 홍단 3장(1·2·3월), 청단 3장(6·9·10월), 초단 3장(4·5·7월), 그리고 어느 단에도 들지 않는 비띠(12월).",
+      "desc_en": "Ten 5-point ribbon cards: hongdan (1–3), cheongdan (6, 9, 10), chodan (4, 5, 7) and the unaffiliated December ribbon."
+    },
+    {
+      "key": "pi",
+      "ko": "피(껍데기)",
+      "en": "Pi (plain card)",
+      "desc_ko": "그림 없이 달의 식물만 그려진 0끗 패, 모두 24장. 그중 2장(11월 오동 쌍피, 12월 비 쌍피)은 피 두 장으로 계산한다.",
+      "desc_en": "Twenty-four plain 0-point cards; two of them (November and December double-pi) count as two each."
+    },
+    {
+      "key": "ssangpi",
+      "ko": "쌍피",
+      "en": "Ssang-pi (double card)",
+      "desc_ko": "피 두 장으로 계산하는 특별한 피. 11월 오동의 색이 다른 피와 12월 비의 번개 무늬 피.",
+      "desc_en": "Special plain cards worth two pi: the odd-coloured November plain and the lightning-marked December plain."
+    },
+    {
+      "key": "godori",
+      "ko": "고도리",
+      "en": "Godori",
+      "desc_ko": "2월 꾀꼬리·4월 두견새·8월 기러기 세 열끗을 모은 조합. 전통 놀이에서 5점.",
+      "desc_en": "The three bird picture cards — February warbler, April cuckoo, August geese; worth 5 points in play."
+    },
+    {
+      "key": "dan",
+      "ko": "홍단·청단·초단",
+      "en": "Hongdan / Cheongdan / Chodan",
+      "desc_ko": "각각 1·2·3월, 6·9·10월, 4·5·7월의 띠 세 장을 모은 조합. 전통 놀이에서 각 3점.",
+      "desc_en": "Three-ribbon sets: months 1–3 (red), 6/9/10 (blue), 4/5/7 (plain red); 3 points each in play."
+    },
+    {
+      "key": "yak",
+      "ko": "약(초약·풍약·비약)",
+      "en": "Yak (five-hundred-year herb sets)",
+      "desc_ko": "민화투에서 5월 난초·10월 단풍·12월 비의 네 장을 모두 모은 것. 각 20점을 주고받는다.",
+      "desc_en": "In minhwatu, taking all four cards of May iris, October maple or December rain; 20 points each."
+    },
+    {
+      "key": "minhwatu",
+      "ko": "민화투",
+      "en": "Minhwatu",
+      "desc_ko": "같은 달 패를 맞추어 광 20점·열끗 10점·띠 5점·피 0점으로 점수를 세는 대중 놀이. 점(占)이 아닌 게임이며 이 앱은 규칙을 다루지 않는다.",
+      "desc_en": "A public card game scoring gwang 20, yeol 10, tti 5, pi 0; a game, not fortune-telling — this app does not cover its play."
+    }
+  ],
+  "months": [
+    {
+      "month": 1,
+      "name_kr": "송학(솔)",
+      "name_en": "Pine & Crane",
+      "hanja": "松鶴",
+      "alias_kr": "솔·송학",
+      "alias_en": "Songhak (pine)",
+      "plant_kr": "소나무",
+      "plant_en": "Pine",
+      "animal_kr": "학(두루미)",
+      "animal_en": "Red-crowned crane",
+      "motif_note_kr": "광에 두루미와 해, 띠에 홍단, 피 2장에 소나무",
+      "motif_note_en": "Gwang shows a crane and the sun; a hongdan ribbon; two plain pine cards",
+      "season": "winter",
+      "season_label_kr": "정월 · 한겨울의 시작",
+      "season_label_en": "Month 1 · the start of deep winter",
+      "season_energy": {
+        "ko": "한겨울에도 푸른 소나무의 기운 — 굳건한 뿌리와 새 출발",
+        "en": "The evergreen pine in deep winter — firm roots and a fresh start"
+      },
+      "folk_keyword": {
+        "ko": "소식",
+        "en": "News"
+      },
+      "folk_meaning": {
+        "ko": "반가운 소식·손님·새해의 첫 인사. 화투타령에서도 '정월 솔가지 속속헌 마음'으로 읊어 새해의 다짐을 노래했다.",
+        "en": "Welcomed news, a guest, the first greeting of the new year. The Hwatu Taryeong folk song sings of January's pine boughs holding a new year's resolve."
+      },
+      "folk_variant": {
+        "ko": "손님·반가운 사람으로 읽는 집도 있다.",
+        "en": "Some households read it as a guest or a welcome visitor."
+      },
+      "folk_confidence": "folk_variation",
+      "wealth": {
+        "ko": "한 해의 씨앗돈 — 큰 수익보다 첫 저축·첫 계약을 단단히 하는 시기.",
+        "en": "Seed money for the year — make the first savings or first contract solid rather than chasing big returns."
+      },
+      "relationship": {
+        "ko": "연락이 끊겼던 가족·귀인에게서 반가운 소식. 먼저 안부를 건네는 쪽이 복을 연다.",
+        "en": "Welcomed news from family or a benefactor you have not heard from; the one who reaches out first opens the luck."
+      },
+      "career": {
+        "ko": "새 직함·새 프로젝트의 첫 단추. 연초 계획을 한 문장으로 정리해 두면 한 해가 흔들리지 않는다.",
+        "en": "The first button of a new role or project; write this year's plan in one sentence and it will hold steady."
+      },
+      "caution": {
+        "ko": "첫 마음이 앞서 무리한 약속을 하기 쉽다. 소나무처럼 천천히, 조건을 확인한 뒤 답하세요.",
+        "en": "First-day enthusiasm invites hasty promises. Be slow like the pine; confirm terms before answering."
+      },
+      "lucky_note": {
+        "ko": "새해 첫 연락 · 소나무처럼 단단한 하루",
+        "en": "First hello of the year — a day solid as a pine"
+      },
+      "svg_motif_key": "pine",
+      "color_key": "pine",
+      "sources": [
+        "encykorea_hwatu",
+        "folkency_nfm_hwatu",
+        "encykorea_hwatu_taryeong",
+        "sajuguide_hwatu"
+      ]
+    },
+    {
+      "month": 2,
+      "name_kr": "매조(매화)",
+      "name_en": "Plum & Warbler",
+      "hanja": "梅鳥",
+      "alias_kr": "매조·매화",
+      "alias_en": "Maejo (plum)",
+      "plant_kr": "매화",
+      "plant_en": "Plum blossom",
+      "animal_kr": "꾀꼬리(휘파람새)",
+      "animal_en": "Bush warbler",
+      "motif_note_kr": "열끗에 매화 가지와 꾀꼬리(휘파람새), 띠에 홍단, 피 2장에 매화",
+      "motif_note_en": "Yeol shows a bush warbler on a plum branch; a hongdan ribbon; two plain plum cards",
+      "season": "spring",
+      "season_label_kr": "이월 · 이른 봄",
+      "season_label_en": "Month 2 · first stirrings of spring",
+      "season_energy": {
+        "ko": "눈 속에서도 먼저 피는 매화 — 어려움 속 희망과 새 인연",
+        "en": "Plum blossoms that open in the snow — hope in hardship and a new bond"
+      },
+      "folk_keyword": {
+        "ko": "님",
+        "en": "Sweetheart"
+      },
+      "folk_meaning": {
+        "ko": "애인·연인·인연. '이월 매조에 맺어놓고'처럼 매화 가지에 마음을 맺는 달. 꾀꼬리는 고도리(꾀꼬리·두견·기러기)의 한 자리.",
+        "en": "A sweetheart, lover or new bond — the month of tying a feeling to the plum branch. Its warbler is one of the three godori birds."
+      },
+      "folk_variant": {
+        "ko": "이성과의 만남으로 읽는 집도 있다.",
+        "en": "Some households read it as a meeting with a romantic interest."
+      },
+      "folk_confidence": "folk_variation",
+      "wealth": {
+        "ko": "인연을 통해 들어오는 작은 이익. 소개·추천이 씨앗이 되는 달.",
+        "en": "Small gains arriving through connections; an introduction or referral is the seed."
+      },
+      "relationship": {
+        "ko": "새 인연, 또는 오래된 마음의 회복. 마음을 열어 두면 이성이든 친구든 따뜻한 만남이 있다.",
+        "en": "A new bond or the return of an old feeling; keep your heart open and a warm meeting follows."
+      },
+      "career": {
+        "ko": "공동작업·협업에서 성과. 혼자보다 둘로 움직일 때 일이 풀린다.",
+        "en": "Results come through joint work; things unblock when two move together rather than one."
+      },
+      "caution": {
+        "ko": "마음이 앞서 관계의 선을 넘기 쉽다. 기다리는 매화처럼 한 박자 참으세요.",
+        "en": "Feelings may outrun the boundary; pause one beat like the waiting blossom."
+      },
+      "lucky_note": {
+        "ko": "좋아하는 사람에게 먼저 안부 · 꽃 한 송이",
+        "en": "A first hello to someone you like — one flower"
+      },
+      "svg_motif_key": "plum",
+      "color_key": "plum",
+      "sources": [
+        "encykorea_hwatu",
+        "wiki_ko_hwatu",
+        "encykorea_hwatu_taryeong",
+        "sajuguide_hwatu"
+      ]
+    },
+    {
+      "month": 3,
+      "name_kr": "벚꽃",
+      "name_en": "Cherry Blossom",
+      "hanja": "櫻",
+      "alias_kr": "벚꽃·사쿠라",
+      "alias_en": "Sakura",
+      "plant_kr": "벚나무",
+      "plant_en": "Cherry tree",
+      "animal_kr": "—",
+      "animal_en": "—",
+      "motif_note_kr": "광에 벚꽃과 장막(만막), 띠에 홍단, 피 2장에 벚꽃",
+      "motif_note_en": "Gwang shows blossoms before a curtain (manmaku); a hongdan ribbon; two plain blossom cards",
+      "season": "spring",
+      "season_label_kr": "삼월 · 봄의 한복판",
+      "season_label_en": "Month 3 · high spring",
+      "season_energy": {
+        "ko": "활짝 피는 벚꽃 — 화려함과 인기, 그리고 짧은 전성기",
+        "en": "Cherry blossoms at full bloom — splendour, popularity and a brief peak"
+      },
+      "folk_keyword": {
+        "ko": "나들이",
+        "en": "Outing"
+      },
+      "folk_meaning": {
+        "ko": "산책·여행·만남. 농민신문(2014)이 예로 든 대표 풀이이며, 화려한 인기와 관계의 꽃을 뜻한다.",
+        "en": "A walk, a trip, a meeting — the example reading given by Nongmin Shinmun (2014); also glamour, popularity and the flower of a relationship."
+      },
+      "folk_variant": {
+        "ko": "외출·나들이로 읽는 집도 있다.",
+        "en": "Some households read it simply as going out."
+      },
+      "folk_confidence": "folk_variation",
+      "wealth": {
+        "ko": "경사·행사·인기에서 오는 이득. 유행을 타는 지출이 과시가 되지 않게만.",
+        "en": "Gains from celebrations, events and popularity — keep trend spending from becoming display."
+      },
+      "relationship": {
+        "ko": "만남의 꽃이 피는 달. 모임·소개 자리에 좋은 인연이 함께 있을 수 있다.",
+        "en": "The month when the flower of meeting opens; a good bond may sit in the gathering."
+      },
+      "career": {
+        "ko": "발표·인터뷰·무대·영업처럼 사람 앞에 서는 일에 좋은 기운. 준비한 만큼 빛난다.",
+        "en": "Good for anything done in front of people — a presentation, interview, stage or sales — what you prepared will shine."
+      },
+      "caution": {
+        "ko": "벚꽃처럼 화려한 흐름은 짧다. 들뜬 자리에서의 약속·지출은 한 번 더 확인하세요.",
+        "en": "The bloom is short; re-check promises and spending made in the excitement."
+      },
+      "lucky_note": {
+        "ko": "짧은 산책 · 창가의 벚꽃 한 가지",
+        "en": "A short walk — a cherry branch by the window"
+      },
+      "svg_motif_key": "cherry",
+      "color_key": "cherry",
+      "sources": [
+        "encykorea_hwatu",
+        "wiki_ko_hwatu",
+        "nongmin_2014",
+        "sajuguide_hwatu"
+      ]
+    },
+    {
+      "month": 4,
+      "name_kr": "흑싸리(등나무)",
+      "name_en": "Wisteria & Cuckoo",
+      "hanja": "藤",
+      "alias_kr": "흑싸리·등나무",
+      "alias_en": "Heukssari (wisteria)",
+      "plant_kr": "등나무",
+      "plant_en": "Wisteria",
+      "animal_kr": "두견새",
+      "animal_en": "Lesser cuckoo",
+      "motif_note_kr": "그림은 등나무지만 한국에서는 '흑싸리'로 통용. 열끗에 두견새, 띠에 초단, 피 2장",
+      "motif_note_en": "Drawn as wisteria but commonly called 'black bush clover' in Korea; yeol shows a cuckoo; a chodan ribbon; two plain cards",
+      "season": "spring",
+      "season_label_kr": "사월 · 늦봄에서 초여름",
+      "season_label_en": "Month 4 · late spring into early summer",
+      "season_energy": {
+        "ko": "보랏빛 등나무와 두견새 — 참고 기다리는 기운",
+        "en": "Wisteria and the cuckoo — the energy of patience and waiting"
+      },
+      "folk_keyword": {
+        "ko": "다툼",
+        "en": "Friction"
+      },
+      "folk_meaning": {
+        "ko": "구설·근심·다툼. 옛 풀이로는 '님과의 데이트'로 읽기도 했으며, 감정의 얽힘을 조용히 풀어내는 달이다.",
+        "en": "Gossip, worry, friction; an older reading took it as a date with a sweetheart. A month to quietly untangle feelings."
+      },
+      "folk_variant": {
+        "ko": "옛 풀이는 님과의 데이트, 또는 '가시 돋친 일'.",
+        "en": "Older readings: a date with a sweetheart, or 'something thorny'."
+      },
+      "folk_confidence": "folk_variation",
+      "wealth": {
+        "ko": "지출이 새는 구멍을 막는 달. 감정 소비·충동 지출을 한 번 멈추세요.",
+        "en": "Plug the leaks: pause emotional and impulse spending once."
+      },
+      "relationship": {
+        "ko": "말 한마디가 오해로 번지기 쉽다. 이기려 하기보다 한 박자 쉬어 가세요.",
+        "en": "One sentence can turn into misunderstanding; pause a beat instead of winning the argument."
+      },
+      "career": {
+        "ko": "서두르면 꼬이고 기다리면 풀린다. 문서·계약은 문장을 세 번 확인하세요.",
+        "en": "Rushed, it tangles; waited on, it loosens. Check documents and contracts three times."
+      },
+      "caution": {
+        "ko": "구설·다툼 주의. 단체 대화방에서의 즉답은 금물.",
+        "en": "Beware gossip and quarrels; never reply instantly in group chats."
+      },
+      "lucky_note": {
+        "ko": "말을 반으로 줄인 날 · 등나무 그늘에서 잠깐 쉬기",
+        "en": "Say half as much today — rest a moment in wisteria shade"
+      },
+      "svg_motif_key": "wisteria",
+      "color_key": "wisteria",
+      "sources": [
+        "encykorea_hwatu",
+        "wiki_ko_hwatu",
+        "idomin_2007",
+        "sajuguide_hwatu"
+      ]
+    },
+    {
+      "month": 5,
+      "name_kr": "난초(제비붓꽃)",
+      "name_en": "Iris & Bridge",
+      "hanja": "蘭",
+      "alias_kr": "난초",
+      "alias_en": "Nancho (iris)",
+      "plant_kr": "제비붓꽃(그림상 붓꽃·창포)",
+      "plant_en": "Rabbit-ear iris (drawn as iris)",
+      "animal_kr": "—",
+      "animal_en": "—",
+      "motif_note_kr": "열끗에 제비붓꽃과 지그재그 다리(야츠하시), 띠에 초단, 피 2장",
+      "motif_note_en": "Yeol shows iris by a zigzag plank bridge (yatsuhashi); a chodan ribbon; two plain cards",
+      "season": "summer",
+      "season_label_kr": "오월 · 초여름",
+      "season_label_en": "Month 5 · early summer",
+      "season_energy": {
+        "ko": "물가의 제비붓꽃과 지그재그 다리 — 만남과 풍요, 잔치",
+        "en": "Iris by the water and a zigzag bridge — meeting, plenty and feasting"
+      },
+      "folk_keyword": {
+        "ko": "국수",
+        "en": "Noodles"
+      },
+      "folk_meaning": {
+        "ko": "국수·음식·먹을 복, 사람을 만날 일. 잔치와 모임의 달. (그림은 난초보다 제비붓꽃에 가깝다.)",
+        "en": "Noodles, food, the blessing of eating and meeting people — a month of feasts and gatherings. (The flower is closer to iris than orchid.)"
+      },
+      "folk_variant": {
+        "ko": "사람을 만날 일로 읽는 집도 있다.",
+        "en": "Some households read it as meeting someone."
+      },
+      "folk_confidence": "folk_variation",
+      "wealth": {
+        "ko": "먹을 복과 함께 오는 이득. 함께 나누는 자리에서 기회가 보인다.",
+        "en": "Gains that come with the blessing of food; opportunities appear at shared tables."
+      },
+      "relationship": {
+        "ko": "대화가 길어지는 달. 식사·차 한 잔 자리에서 마음이 가까워진다.",
+        "en": "Conversations run long; a meal or a cup of tea brings hearts closer."
+      },
+      "career": {
+        "ko": "다리(八橋)를 건너가듯 다음 단계로 넘어가는 시기. 중개·연결 역할이 빛난다.",
+        "en": "Time to cross to the next stage like the bridge; go-betweens and connectors shine."
+      },
+      "caution": {
+        "ko": "이야기가 길어지면 약속과 시간을 놓친다. 술자리 뒤 결정은 다음 날로.",
+        "en": "Long talk loses time and promises; leave after-dinner decisions for tomorrow."
+      },
+      "lucky_note": {
+        "ko": "따뜻한 국수 한 그릇 · 함께 앉는 저녁",
+        "en": "A warm bowl of noodles — an evening seated together"
+      },
+      "svg_motif_key": "iris",
+      "color_key": "iris",
+      "sources": [
+        "encykorea_hwatu",
+        "wiki_ko_hwatu",
+        "sajuguide_hwatu",
+        "gukbap_minhwatu"
+      ]
+    },
+    {
+      "month": 6,
+      "name_kr": "모란",
+      "name_en": "Peony & Butterflies",
+      "hanja": "牡丹",
+      "alias_kr": "모란·목단",
+      "alias_en": "Moran (peony)",
+      "plant_kr": "모란",
+      "plant_en": "Tree peony",
+      "animal_kr": "나비",
+      "animal_en": "Butterflies",
+      "motif_note_kr": "열끗에 모란과 나비 두 마리, 띠에 청단, 피 2장",
+      "motif_note_en": "Yeol shows peonies with two butterflies; a cheongdan ribbon; two plain cards",
+      "season": "summer",
+      "season_label_kr": "유월 · 한여름으로",
+      "season_label_en": "Month 6 · into midsummer",
+      "season_energy": {
+        "ko": "꽃 중의 왕 모란과 나비 — 기쁨과 번영",
+        "en": "The peony, king of flowers, with butterflies — joy and prosperity"
+      },
+      "folk_keyword": {
+        "ko": "기쁨",
+        "en": "Joy"
+      },
+      "folk_meaning": {
+        "ko": "길조·좋은 소식·기쁜 일. 모란은 부귀와 번영을 상징한다고 전해진다.",
+        "en": "A good omen, glad tidings and happy events — the peony is traditionally a symbol of wealth and flourishing."
+      },
+      "folk_variant": {
+        "ko": "좋은 소식으로 읽는 집도 있다.",
+        "en": "Some households read it as good news."
+      },
+      "folk_confidence": "folk_variation",
+      "wealth": {
+        "ko": "기쁜 소식과 함께 들어오는 재물. 받은 도움에는 감사로 답할 때 복이 된다.",
+        "en": "Money arriving with glad tidings; answering help with thanks turns it into fortune."
+      },
+      "relationship": {
+        "ko": "관계가 무르익어 꽃핍니다. 고백·화해·약속에 좋은 달.",
+        "en": "Relationships ripen into bloom; good for a confession, a reconciliation, a promise."
+      },
+      "career": {
+        "ko": "좋은 평가와 인정. 미뤄 둔 제안서·지원서를 내기 좋다.",
+        "en": "Recognition and good reviews; a good time to submit the proposal or application you delayed."
+      },
+      "caution": {
+        "ko": "기쁨에 취해 과하게 베풀지 마세요. 당신의 몫도 남겨 두어야 한다.",
+        "en": "Do not give everything away in the joy; keep your own share too."
+      },
+      "lucky_note": {
+        "ko": "꽃 한 송이 들이기 · 감사 인사 한 통",
+        "en": "Bring home one flower — send one thank-you"
+      },
+      "svg_motif_key": "peony",
+      "color_key": "peony",
+      "sources": [
+        "encykorea_hwatu",
+        "wiki_ko_hwatu",
+        "encykorea_hwatu_taryeong",
+        "sajuguide_hwatu"
+      ]
+    },
+    {
+      "month": 7,
+      "name_kr": "홍싸리",
+      "name_en": "Red Bush Clover & Boar",
+      "hanja": "萩",
+      "alias_kr": "홍싸리·칠싸리",
+      "alias_en": "Hongsari (bush clover)",
+      "plant_kr": "싸리",
+      "plant_en": "Bush clover",
+      "animal_kr": "멧돼지",
+      "animal_en": "Wild boar",
+      "motif_note_kr": "열끗에 멧돼지, 띠에 초단(글씨 없는 붉은 띠), 피 2장",
+      "motif_note_en": "Yeol shows a wild boar; a chodan ribbon (plain red); two plain cards",
+      "season": "autumn",
+      "season_label_kr": "칠월 · 초가을",
+      "season_label_en": "Month 7 · start of autumn",
+      "season_energy": {
+        "ko": "붉게 핀 싸리와 멧돼지 — 돌파와 뜻밖의 횡재",
+        "en": "Red bush clover and a boar — breaking through and unexpected windfall"
+      },
+      "folk_keyword": {
+        "ko": "횡재",
+        "en": "Windfall"
+      },
+      "folk_meaning": {
+        "ko": "행운·뜻밖의 재물. 멧돼지는 다산과 번창, 먹이를 찾아 나서는 추진력을 상징한다고 전해진다.",
+        "en": "Luck and unexpected gain; the boar has stood for fertility, abundance and the drive to go after what feeds you."
+      },
+      "folk_variant": {
+        "ko": "행운·뜻밖의 재물로 읽는다.",
+        "en": "Read as luck or an unexpected gain."
+      },
+      "folk_confidence": "folk_variation",
+      "wealth": {
+        "ko": "뜻밖의 재물·보너스·환급. 횡재 뒤의 지출을 잠그는 것이 관건.",
+        "en": "An unexpected gain, bonus or refund; the key is locking spending after the windfall."
+      },
+      "relationship": {
+        "ko": "솔직한 고백과 적극적인 표현이 통하는 달. 밀고 나가되 배려를 잃지 마세요.",
+        "en": "Honest confession and active expression land well; push forward without losing care."
+      },
+      "career": {
+        "ko": "추진력이 빛나는 시기. 망설이던 제안을 밀어붙이기 좋다.",
+        "en": "Drive shines; push the proposal you hesitated on."
+      },
+      "caution": {
+        "ko": "속도만 믿고 세부 조건을 놓치기 쉽다. 별지·조항까지 확인하세요.",
+        "en": "Speed makes you miss details; read the attachments and clauses."
+      },
+      "lucky_note": {
+        "ko": "오래 미룬 청구 한 건 · 붉은색 소품",
+        "en": "Send one overdue invoice — a touch of red"
+      },
+      "svg_motif_key": "bushclover_red",
+      "color_key": "bushclover",
+      "sources": [
+        "encykorea_hwatu",
+        "wiki_ko_hwatu",
+        "useful_trivia_hwatu",
+        "sajuguide_hwatu"
+      ]
+    },
+    {
+      "month": 8,
+      "name_kr": "공산명월",
+      "name_en": "Full Moon over Moor",
+      "hanja": "空山明月",
+      "alias_kr": "공산·달",
+      "alias_en": "Gongsan (moon)",
+      "plant_kr": "억새",
+      "plant_en": "Silver grass (moor)",
+      "animal_kr": "기러기 세 마리",
+      "animal_en": "Three wild geese",
+      "motif_note_kr": "광에 보름달(팔광), 열끗에 기러기 세 마리, 피 2장. 한국 화투에서는 억새밭이 검게 칠해져 있다",
+      "motif_note_en": "Gwang shows the full moon (palgwang); yeol shows three geese; two plain cards. In Korean cards the moor is filled in black",
+      "season": "autumn",
+      "season_label_kr": "팔월 · 한가위 무렵",
+      "season_label_en": "Month 8 · around Chuseok",
+      "season_energy": {
+        "ko": "억새벌 위에 뜬 보름달 — 결실과 성찰, 완성",
+        "en": "The full moon over silver grass — fruition, reflection and completion"
+      },
+      "folk_keyword": {
+        "ko": "달밤",
+        "en": "Moonlit night"
+      },
+      "folk_meaning": {
+        "ko": "달밤·저녁 일. 풍성한 결실과 나눔의 달이며, 기러기는 고도리의 한 자리다.",
+        "en": "A moonlit night, evening work — a month of harvest and sharing; the geese are one of the three godori birds."
+      },
+      "folk_variant": {
+        "ko": "들어오는 돈으로 읽는 집도 있다.",
+        "en": "Some households read it as money coming in."
+      },
+      "folk_confidence": "folk_variation",
+      "wealth": {
+        "ko": "결실이 보이는 달. 수확·정산·상여·결과가 눈에 보이기 시작한다.",
+        "en": "Fruit appears: harvest, settlements, bonuses and results begin to show."
+      },
+      "relationship": {
+        "ko": "달처럼 둥글게 모이는 만남. 가족·친지와의 식사 자리에서 화합이 깊어진다.",
+        "en": "Meetings gather round like the moon; family and relative dinners deepen harmony."
+      },
+      "career": {
+        "ko": "꾸준히 해 온 일이 결과로 드러난다. 성과를 정리하고 나눌 때 다음 기회가 열린다.",
+        "en": "Steady work shows results; tidy and share them to open the next chance."
+      },
+      "caution": {
+        "ko": "달빛에 취해 밤늦은 지출·약속을 남발하지 마세요. 번지는 빚도 함께 밝아진다.",
+        "en": "Do not scatter late-night spending and promises in the moonlight; spreading debts show up too."
+      },
+      "lucky_note": {
+        "ko": "보름달 구경 · 오래된 성과 정산하기",
+        "en": "Watch the full moon — settle an old result"
+      },
+      "svg_motif_key": "moon",
+      "color_key": "moon",
+      "sources": [
+        "encykorea_hwatu",
+        "wiki_ko_hwatu",
+        "encykorea_hwatu_taryeong",
+        "sajuguide_hwatu"
+      ]
+    },
+    {
+      "month": 9,
+      "name_kr": "국화(국진)",
+      "name_en": "Chrysanthemum & Sake Cup",
+      "hanja": "菊",
+      "alias_kr": "국화·국준·국진",
+      "alias_en": "Gukjin (chrysanthemum)",
+      "plant_kr": "국화",
+      "plant_en": "Chrysanthemum",
+      "animal_kr": "—",
+      "animal_en": "—",
+      "motif_note_kr": "열끗에 '壽' 자가 새겨진 술잔(국진, 쌍피로도 사용), 띠에 청단, 피 2장",
+      "motif_note_en": "Yeol shows a sake cup marked 壽 (gukjin, usable as double-pi); a cheongdan ribbon; two plain cards",
+      "season": "autumn",
+      "season_label_kr": "구월 · 중양절 무렵",
+      "season_label_en": "Month 9 · around the Double Ninth",
+      "season_energy": {
+        "ko": "국화와 술잔(壽) — 지혜·성숙·성찰, 장수 기원",
+        "en": "Chrysanthemum and the 壽 cup — wisdom, maturity, reflection and long life"
+      },
+      "folk_keyword": {
+        "ko": "술",
+        "en": "Drink"
+      },
+      "folk_meaning": {
+        "ko": "술자리·모임. 농민신문(2014)이 예로 든 풀이이며, 중양절에 국화주를 마시던 풍습과 술잔의 '壽' 글자에서 왔다.",
+        "en": "Drinks and gatherings — the example reading of Nongmin Shinmun (2014), from the Double Ninth chrysanthemum wine custom and the 壽 mark on the cup."
+      },
+      "folk_variant": {
+        "ko": "모임으로 읽는 집도 있다.",
+        "en": "Some households read it as a gathering."
+      },
+      "folk_confidence": "folk_variation",
+      "wealth": {
+        "ko": "모임·관계에서 오는 이익. 다만 술자리 뒤의 결제는 분명히.",
+        "en": "Gains through gatherings and ties; be clear about who pays after drinks."
+      },
+      "relationship": {
+        "ko": "술 한 잔으로 허물이 녹는 달. 오해를 풀고 마음을 나누기 좋다.",
+        "en": "A cup melts awkwardness; good for clearing a misunderstanding."
+      },
+      "career": {
+        "ko": "지혜를 나누는 자리, 조언자·선배와의 만남이 길을 밝힌다.",
+        "en": "A place to share wisdom — meeting a mentor or senior lights the way."
+      },
+      "caution": {
+        "ko": "취기 속 즐거운 약속·과한 지출 주의. 국진은 전통 놀이에서 쌍피로도 쓰이는 유연한 패다.",
+        "en": "Beware merry promises and heavy tabs; gukjin is a flexible card that also serves as double-pi in play."
+      },
+      "lucky_note": {
+        "ko": "국화차 한 잔 · 오래된 친구와 건배",
+        "en": "One cup of chrysanthemum tea — a toast with an old friend"
+      },
+      "svg_motif_key": "chrysanthemum",
+      "color_key": "chrysanthemum",
+      "sources": [
+        "encykorea_hwatu",
+        "wiki_ko_hwatu",
+        "nongmin_2014",
+        "sajuguide_hwatu"
+      ]
+    },
+    {
+      "month": 10,
+      "name_kr": "단풍",
+      "name_en": "Maple & Deer",
+      "hanja": "丹楓",
+      "alias_kr": "단풍·풍",
+      "alias_en": "Danpung (maple)",
+      "plant_kr": "단풍나무",
+      "plant_en": "Maple",
+      "animal_kr": "사슴",
+      "animal_en": "Deer",
+      "motif_note_kr": "열끗에 사슴, 띠에 청단, 피 2장",
+      "motif_note_en": "Yeol shows a deer; a cheongdan ribbon; two plain cards",
+      "season": "autumn",
+      "season_label_kr": "시월 · 늦가을",
+      "season_label_en": "Month 10 · late autumn",
+      "season_energy": {
+        "ko": "붉게 물든 단풍과 사슴 — 변화와 아름다운 마무리",
+        "en": "Reddening maple and deer — change and a graceful close"
+      },
+      "folk_keyword": {
+        "ko": "근심",
+        "en": "Worry"
+      },
+      "folk_meaning": {
+        "ko": "근심·풍파. 또는 변화·이별과 새 만남, 아름다운 마무리로 읽는다.",
+        "en": "Worry and storms — or change, parting and a new meeting, a beautiful finish."
+      },
+      "folk_variant": {
+        "ko": "풍파로 읽는 집도 있다.",
+        "en": "Some households read it as turbulence."
+      },
+      "folk_confidence": "folk_variation",
+      "wealth": {
+        "ko": "정리하고 갈무리하는 달. 잉여 구독·미사용 상품권·미정산 건을 정리하세요.",
+        "en": "A month to close and tidy: unused subscriptions, vouchers and unsettled invoices."
+      },
+      "relationship": {
+        "ko": "관계의 계절이 바뀐다. 오래된 감정을 정리하면 새 인연이 들어설 자리가 생긴다.",
+        "en": "The season of a relationship turns; clearing old feeling makes room for a new bond."
+      },
+      "career": {
+        "ko": "단풍처럼 마무리가 곱게 물들어야 한다. 끝내는 일을 하나 고르세요.",
+        "en": "Let the finish colour cleanly like the maple; choose one thing to complete."
+      },
+      "caution": {
+        "ko": "근심이 꼬리에 꼬리를 물면 결정이 늦어진다. 걱정은 종이에 적어 반으로 줄이세요.",
+        "en": "One worry breeds another and delays decisions; write them down and cut the list in half."
+      },
+      "lucky_note": {
+        "ko": "서랍 정리 한 칸 · 가을 산책",
+        "en": "Tidy one drawer — take an autumn walk"
+      },
+      "svg_motif_key": "maple",
+      "color_key": "maple",
+      "sources": [
+        "encykorea_hwatu",
+        "wiki_ko_hwatu",
+        "useful_trivia_hwatu",
+        "sajuguide_hwatu"
+      ]
+    },
+    {
+      "month": 11,
+      "name_kr": "오동",
+      "name_en": "Paulownia & Phoenix",
+      "hanja": "梧桐",
+      "alias_kr": "오동·똥(동)",
+      "alias_en": "Odong (paulownia)",
+      "plant_kr": "오동나무",
+      "plant_en": "Paulownia",
+      "animal_kr": "봉황",
+      "animal_en": "Phoenix",
+      "motif_note_kr": "광에 봉황(동광), 쌍피(색이 다른 피), 피 2장",
+      "motif_note_en": "Gwang shows the phoenix (donggwang); a double-pi of a different colour; two plain cards",
+      "season": "winter",
+      "season_label_kr": "동짓달 · 겨울 초입",
+      "season_label_en": "Month 11 · onset of winter",
+      "season_energy": {
+        "ko": "오동나무에 내려앉는 봉황 — 고귀함, 귀인, 큰 뜻",
+        "en": "The phoenix alighting on a paulownia — nobility, a benefactor, a great aim"
+      },
+      "folk_keyword": {
+        "ko": "돈",
+        "en": "Money"
+      },
+      "folk_meaning": {
+        "ko": "돈·수입·재물. 귀인이 들어오는 달이며 뜻을 크게 세우는 달이다.",
+        "en": "Money and income — the month a benefactor arrives and a great aim is set."
+      },
+      "folk_variant": {
+        "ko": "복으로 읽는 집도 있다.",
+        "en": "Some households read it as blessing."
+      },
+      "folk_confidence": "folk_variation",
+      "wealth": {
+        "ko": "수입·재물운이 가장 크게 열리는 달. 오래 준비한 일의 보수, 귀인의 도움이 들어온다.",
+        "en": "The strongest opening for income: pay for long-prepared work, or help from a benefactor."
+      },
+      "relationship": {
+        "ko": "귀인 또는 당신이 누군가의 귀인이 된다. 서로의 성장을 돕는 인연.",
+        "en": "A benefactor, or you become one; a bond that helps both to grow."
+      },
+      "career": {
+        "ko": "승진·발탁·수주·합격의 기운. 큰 그림을 제시하되 근거를 갖춰야 한다.",
+        "en": "Momentum for promotion, selection, a contract or an exam; present the big picture with reasons."
+      },
+      "caution": {
+        "ko": "봉황은 오동나무에만 앉는다. 자리·조건·사람을 가리지 않고 들어가면 힘이 빠진다.",
+        "en": "The phoenix perches only on the paulownia; spreading yourself everywhere drains your power."
+      },
+      "lucky_note": {
+        "ko": "오래 준비한 제안 한 번 · 귀인에게 감사 전하기",
+        "en": "Make the long-prepared proposal — thank a benefactor"
+      },
+      "svg_motif_key": "paulownia",
+      "color_key": "paulownia",
+      "sources": [
+        "encykorea_hwatu",
+        "wiki_ko_hwatu",
+        "encykorea_hwatu_taryeong",
+        "sajuguide_hwatu"
+      ]
+    },
+    {
+      "month": 12,
+      "name_kr": "비(우중)",
+      "name_en": "Rain, Willow & Swallow",
+      "hanja": "雨",
+      "alias_kr": "비·우중",
+      "alias_en": "Bi (rain)",
+      "plant_kr": "버드나무",
+      "plant_en": "Willow",
+      "animal_kr": "제비",
+      "animal_en": "Swallow",
+      "motif_note_kr": "비광(우산 받은 인물), 열끗에 제비, 띠(단에 들지 않음), 쌍피(번개)",
+      "motif_note_en": "Bigwang (a figure under an umbrella), yeol with a swallow, a ribbon (joins no set), a double-pi (lightning)",
+      "season": "winter",
+      "season_label_kr": "섣달 · 한 해의 마무리",
+      "season_label_en": "Month 12 · the year's close",
+      "season_energy": {
+        "ko": "겨울 비와 버드나무, 제비 — 외부에서 오는 것, 기다림, 한 해의 끝",
+        "en": "Winter rain, willow and swallow — what arrives from outside, waiting and the year's end"
+      },
+      "folk_keyword": {
+        "ko": "손님",
+        "en": "Guest"
+      },
+      "folk_meaning": {
+        "ko": "손님·찾아오는 사람. 때로 눈물·감춰진 것으로 읽으며, 한 해를 마무리하는 달이다.",
+        "en": "A guest, someone coming to call — sometimes read as tears or something hidden. The month that closes the year."
+      },
+      "folk_variant": {
+        "ko": "눈물로 읽는 집도 있다.",
+        "en": "Some households read it as tears."
+      },
+      "folk_confidence": "folk_variation",
+      "wealth": {
+        "ko": "예고 없이 오는 지출·청구가 있으니 비상금 한 칸을 비워 둔다. 한 해 결산의 달.",
+        "en": "Unannounced bills may arrive; keep one pocket of savings open. The month of closing the books."
+      },
+      "relationship": {
+        "ko": "오랜만에 찾아오는 손님·연인·친구. 감정이 뭉긋해지면 한 잔의 차로 풀리기도.",
+        "en": "A guest, lover or friend returns after long; a cup of tea may ease a knot of feeling."
+      },
+      "career": {
+        "ko": "외부의 제안·감사·평가가 들어오는 달. 서류·마감·한 해 정산을 확인하세요.",
+        "en": "An outside proposal, thanks or review arrives; check paperwork, deadlines and the year's accounts."
+      },
+      "caution": {
+        "ko": "비를 피하려 우산을 쓰듯, 감정을 혼자 삼키면 눈물이 된다. 한 곳에 털어놓으세요.",
+        "en": "As you open an umbrella in rain, let feeling out somewhere — swallowed tears overflow alone."
+      },
+      "lucky_note": {
+        "ko": "한 해 결산 노트 · 우산 챙기기 · 오래된 빚 정리",
+        "en": "A year-end note — take an umbrella — clear an old debt"
+      },
+      "svg_motif_key": "willow_rain",
+      "color_key": "rain",
+      "sources": [
+        "encykorea_hwatu",
+        "wiki_ko_hwatu",
+        "encykorea_hwatu_taryeong",
+        "sajuguide_hwatu"
+      ]
+    }
+  ],
+  "rank_order": [
+    "gwang",
+    "yeol",
+    "tti",
+    "pi"
+  ],
+  "ranks": {
+    "gwang": {
+      "key": "gwang",
+      "name_kr": "광(光)",
+      "name_en": "Gwang — Light card",
+      "hanja": "光",
+      "count": 5,
+      "months": [
+        1,
+        3,
+        8,
+        11,
+        12
+      ],
+      "point_value": 20,
+      "fortune_weight": 1.6,
+      "intensity": 3,
+      "one_line": {
+        "ko": "큰 흐름과 귀인 — 그 달의 기운이 가장 밝게 드러나는 패",
+        "en": "Big currents and benefactors — the month's energy shines most brightly"
+      },
+      "traditional_kr": "20끗의 가장 높은 패로, 1월 송학(일광)·3월 벚꽃(삼광)·8월 공산(팔광)·11월 오동(봉황)·12월 비(비광)에 한 장씩 있다. 전통 놀이에서는 3광 3점(비광이 섞이면 2점), 4광 4점, 5광(오광) 15점으로 계산한다.",
+      "traditional_en": "The highest rank at 20 points, one each in months 1, 3, 8, 11 and 12. In play: three gwang 3 points (2 if bigwang is included), four 4 points, all five (ogwang) 15 points.",
+      "fortune_kr": "해당 달의 기운이 최고조로 작동하는 자리. 귀인·전환점·큰 기회를 뜻하며, 뽑힌 자리에서는 자신감을 갖되 과신은 금한다.",
+      "fortune_en": "The month's energy at full strength: a benefactor, a turning point, a big opening. Be confident, not reckless.",
+      "badge": {
+        "symbol": "sun-disc",
+        "label_kr": "光",
+        "label_en": "Gwang"
+      },
+      "caution_kr": "'광이 나왔으니 무조건 대박'으로 읽지 않는다. 광은 '기회가 크다'는 뜻이며, 조건을 확인하는 행동이 따라야 한다.",
+      "caution_en": "Never read a gwang as guaranteed windfall; it means the opening is big and still needs verified action."
+    },
+    "yeol": {
+      "key": "yeol",
+      "name_kr": "열끗",
+      "name_en": "Yeol-kkeut — Picture card",
+      "hanja": "—",
+      "count": 9,
+      "months": [
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12
+      ],
+      "point_value": 10,
+      "fortune_weight": 1.25,
+      "intensity": 2,
+      "one_line": {
+        "ko": "사람과 기회가 오가는 움직임 — 행동이 필요한 시점",
+        "en": "Movement — people and opportunities come and go; a time to act"
+      },
+      "traditional_kr": "동물이나 상징물이 정성스럽게 그려진 10끗 패로 모두 9장. 5장부터 1점, 한 장마다 +1점이며 7장 이상이면 '멍텅구리 따블'(×2). 꾀꼬리·두견·기러기 셋을 모으면 고도리 5점.",
+      "traditional_en": "Nine 10-point picture cards. From five cards: 1 point and +1 per extra card; seven or more doubles the score (meongteongguri). The three birds make godori, 5 points.",
+      "fortune_kr": "활동·이동·만남·변화의 기운. 사람이 움직이고 기회가 오가므로, 가만히 기다리기보다 먼저 말을 걸고 한 걸음 움직일 때 열린다.",
+      "fortune_en": "Energy of movement, travel, meeting and change. Openings come through people — speak first and take one step.",
+      "badge": {
+        "symbol": "seal-dot",
+        "label_kr": "끗",
+        "label_en": "10"
+      },
+      "caution_kr": "움직임이 많은 만큼 말실수·일정 착오도 늘어난다. 약속 시간과 조건을 한 번 더 확인한다.",
+      "caution_en": "With movement comes slips of the tongue and schedule mix-ups; re-check times and terms."
+    },
+    "tti": {
+      "key": "tti",
+      "name_kr": "띠(5끗)",
+      "name_en": "Tti — Ribbon card",
+      "hanja": "—",
+      "count": 10,
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        10,
+        12
+      ],
+      "point_value": 5,
+      "fortune_weight": 1.0,
+      "intensity": 1,
+      "one_line": {
+        "ko": "끊기지 않고 이어지는 인연·계약·약속",
+        "en": "Unbroken ties — relationships, contracts and promises that carry on"
+      },
+      "traditional_kr": "띠 모양 종이가 그려진 5끗 패 10장. 5장부터 1점. 홍단(1·2·3월)·청단(6·9·10월)·초단(4·5·7월)은 각 3점이며, 12월 비띠는 어느 단에도 들지 않는다.",
+      "traditional_en": "Ten 5-point ribbon cards, scoring from five. Hongdan (1–3), cheongdan (6/9/10) and chodan (4/5/7) are 3 points each; the December ribbon joins no set.",
+      "fortune_kr": "인연·계약·문서·약속의 기운. 하던 일이 끊기지 않고 이어지며, 구두 약속보다 글로 남길 때 복이 된다. 색(홍단·청단·초단)으로 성격을 보탠다.",
+      "fortune_en": "Ties, contracts, documents and promises. Ongoing work continues; put promises in writing. Ribbon colour adds flavour: red = warmth, blue = cool judgement, plain red = action.",
+      "badge": {
+        "symbol": "ribbon",
+        "label_kr": "띠",
+        "label_en": "5"
+      },
+      "caution_kr": "이어지는 일에 매달리다 새 기회를 놓치지 않도록, 지킬 약속과 접을 약속을 구분한다.",
+      "caution_en": "Do not cling to continuity so hard that new openings pass; sort promises to keep from those to release."
+    },
+    "pi": {
+      "key": "pi",
+      "name_kr": "피(껍데기)",
+      "name_en": "Pi — Plain card",
+      "hanja": "皮",
+      "count": 24,
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "point_value": 0,
+      "fortune_weight": 0.65,
+      "intensity": 0,
+      "one_line": {
+        "ko": "눈에 띄지 않지만 조용히 쌓이는 시기 — 기다림과 절제",
+        "en": "Quiet accumulation — a time to wait, tend and pace yourself"
+      },
+      "traditional_kr": "식물만 그려진 0끗 패 24장. 피 10장부터 1점. 11월 오동 쌍피와 12월 비 쌍피는 각각 피 두 장으로 계산한다. 홀로는 점수가 없지만, 모이면 피 10장·20장으로 큰 힘이 된다.",
+      "traditional_en": "Twenty-four plain 0-point cards, scoring from ten; the two double-pi cards count as two each. Worth nothing alone, yet ten or twenty of them carry real strength together.",
+      "fortune_kr": "평범한 일상·지연·기다림·조용한 축적의 기운. 화려한 사건은 없어도 습관·저축·정리처럼 나중에 힘이 되는 일을 쌓는 시기. 쌍피는 '두 배로 돌아오는 작은 복'으로 읽는다.",
+      "fortune_en": "Ordinary routine, delay, waiting and quiet saving. Nothing showy happens, yet habits, savings and tidying pile up into strength. A double-pi doubles a small piece of luck.",
+      "badge": {
+        "symbol": "leaf-pip",
+        "label_kr": "피",
+        "label_en": "0"
+      },
+      "caution_kr": "피를 '운이 없다'로 읽지 않는다. 쉬는 시기로 읽되, 핑계 삼아 미룰 일은 정해 둔다.",
+      "caution_en": "Do not read pi as bad luck; it is a rest phase — set the one task you will still move forward."
+    }
+  },
+  "cards": [
+    {
+      "id": "m01_gwang",
+      "month": 1,
+      "rank": "gwang",
+      "subtype": "ilgwang",
+      "name_kr": "1월 송학 광 (일광)",
+      "name_en": "January · Pine & Crane — Gwang (Sunrise)",
+      "short_meaning_kr": "한 해의 첫 빛 — 귀인과 새 출발",
+      "short_meaning_en": "First light of the year — a benefactor and a fresh start",
+      "detail_kr": "두루미가 해를 등에 지고 솟는 그림으로, 새해의 문을 여는 가장 밝은 기운입니다. 미뤄 둔 첫 연락이나 새 계획의 첫 단추를 지금 잡아 보세요. 다만 첫걸음일수록 서두르지 말고, 약속은 하나만 확실히 챙기세요.",
+      "detail_en": "A crane rises with the sun on its back — the brightest energy that opens a new year. Use it for the call you have been putting off, or the first step of a new plan. Take only one clear commitment now; do not let first-day excitement rush you.",
+      "point_value": 20,
+      "double_pi": false,
+      "combo_tags": [
+        "gwang",
+        "gwang_pair",
+        "samgwang",
+        "sagwang",
+        "ogwang"
+      ]
+    },
+    {
+      "id": "m01_tti",
+      "month": 1,
+      "rank": "tti",
+      "subtype": "hongdan",
+      "name_kr": "1월 송학 홍단",
+      "name_en": "January · Pine — Hongdan ribbon",
+      "short_meaning_kr": "붉은 띠 — 좋은 소식이 약속과 문서로 이어진다",
+      "short_meaning_en": "Red ribbon — good news carries into promises and papers",
+      "detail_kr": "정월의 붉은 띠는 새해의 좋은 소식이 말이나 인사에 그치지 않고 약속·계약·문서로 이어지는 패입니다. 시작한 일의 조건을 문장으로 남겨 두면 한 해 내내 힘이 됩니다.",
+      "detail_en": "January's red ribbon carries good news past a greeting into promises, contracts and documents. Put the terms of a new start in writing and they will hold all year.",
+      "point_value": 5,
+      "double_pi": false,
+      "combo_tags": [
+        "tti",
+        "hongdan",
+        "same_color_dan"
+      ]
+    },
+    {
+      "id": "m01_pi_1",
+      "month": 1,
+      "rank": "pi",
+      "subtype": "pi",
+      "name_kr": "1월 송학 피 1",
+      "name_en": "January · Pine — Plain card 1",
+      "short_meaning_kr": "소나무의 뿌리 — 조용히 쌓는 하루",
+      "short_meaning_en": "Pine roots — a day of quiet saving",
+      "detail_kr": "겨울 소나무만 그려진 기본 패는 화려하지 않지만 뿌리처럼 조용히 쌓이는 기운입니다. 눈에 띄는 성과보다 습관·저축·정리처럼 오래 남는 작은 일에 힘을 쓰세요.",
+      "detail_en": "A plain card of pine only: unshowy, yet like roots it gathers strength quietly. Spend the day on habits, savings and tidying — small things that last.",
+      "point_value": 0,
+      "double_pi": false,
+      "combo_tags": [
+        "pi",
+        "pi_pair"
+      ]
+    },
+    {
+      "id": "m01_pi_2",
+      "month": 1,
+      "rank": "pi",
+      "subtype": "pi",
+      "name_kr": "1월 송학 피 2",
+      "name_en": "January · Pine — Plain card 2",
+      "short_meaning_kr": "눈 덮인 소나무 — 서두르지 않는 하루",
+      "short_meaning_en": "Snow-covered pine — a day not to rush",
+      "detail_kr": "눈을 이고도 푸름을 지키는 소나무의 기운입니다. 오늘은 새로 벌이기보다 지금 가진 것을 지키고, 받은 약속을 차분히 지키는 편이 이득입니다.",
+      "detail_en": "The pine keeps its green under snow. Today, guarding what you have and keeping a promise calmly serves you better than starting something new.",
+      "point_value": 0,
+      "double_pi": false,
+      "combo_tags": [
+        "pi",
+        "pi_pair"
+      ]
+    },
+    {
+      "id": "m02_yeol",
+      "month": 2,
+      "rank": "yeol",
+      "subtype": "kkokkochi",
+      "name_kr": "2월 매조 열끗 (꾀꼬리)",
+      "name_en": "February · Plum & Warbler — Yeol-kkeut (Bush warbler)",
+      "short_meaning_kr": "봄의 첫 목소리 — 새 인연과 좋은 소문",
+      "short_meaning_en": "Spring's first voice — a new bond and a good rumour",
+      "detail_kr": "매화 가지에 앉은 꾀꼬리(휘파람새)는 이른 봄의 목소리입니다. 귀에 들어오는 소문·소개·연락을 흘려보내지 말고 한 번 더 확인해 보세요. 마음이 움직인 사람에게 먼저 인사하면 관계가 열립니다.",
+      "detail_en": "The bush warbler on a plum branch is the voice of early spring. Do not let a tip, introduction or message pass by — check it once more. Greet the person who stirs your heart first and the door opens.",
+      "point_value": 10,
+      "double_pi": false,
+      "combo_tags": [
+        "yeol",
+        "godori"
+      ]
+    },
+    {
+      "id": "m02_tti",
+      "month": 2,
+      "rank": "tti",
+      "subtype": "hongdan",
+      "name_kr": "2월 매조 홍단",
+      "name_en": "February · Plum — Hongdan ribbon",
+      "short_meaning_kr": "매화 가지의 붉은 띠 — 마음이 약속이 된다",
+      "short_meaning_en": "Red ribbon on a plum branch — a feeling becomes a promise",
+      "detail_kr": "2월 홍단은 이성적 감정이나 호의가 말로만 끝나지 않고 약속·관계로 이어지는 패입니다. 마음을 표현하되 가볍지 않게, 한 번의 진심 어린 연락이 좋습니다.",
+      "detail_en": "February's red ribbon turns affection into a promise rather than idle talk. Express your feeling — once, sincerely, and not lightly.",
+      "point_value": 5,
+      "double_pi": false,
+      "combo_tags": [
+        "tti",
+        "hongdan",
+        "same_color_dan"
+      ]
+    },
+    {
+      "id": "m02_pi_1",
+      "month": 2,
+      "rank": "pi",
+      "subtype": "pi",
+      "name_kr": "2월 매조 피 1",
+      "name_en": "February · Plum — Plain card 1",
+      "short_meaning_kr": "매화의 가지 — 마음을 가다듬는 하루",
+      "short_meaning_en": "Plum branch — a day to steady the heart",
+      "detail_kr": "매화만 그려진 기본 패는 이른 봄의 고요한 기다림입니다. 설레는 마음이나 조급함을 내려놓고, 당신의 리듬을 지키며 한 가지에 집중하세요.",
+      "detail_en": "The plain plum card is early spring's quiet waiting. Set aside fluttering or impatience; keep your own rhythm and focus on one thing.",
+      "point_value": 0,
+      "double_pi": false,
+      "combo_tags": [
+        "pi",
+        "pi_pair"
+      ]
+    },
+    {
+      "id": "m02_pi_2",
+      "month": 2,
+      "rank": "pi",
+      "subtype": "pi",
+      "name_kr": "2월 매조 피 2",
+      "name_en": "February · Plum — Plain card 2",
+      "short_meaning_kr": "봄눈 아래 매화 — 작은 기다림이 꽃이 된다",
+      "short_meaning_en": "Plum under spring snow — a small wait turns to blossom",
+      "detail_kr": "봄눈이 녹는 자리에서 매화가 피듯, 지금은 서두르지 않고 조건을 다듬는 편이 좋습니다. 작은 정리와 준비가 곧 열릴 인연의 자리를 만들어 줍니다.",
+      "detail_en": "As the plum opens where snow melts, refine your terms instead of rushing. Small tidying and preparation make room for a bond about to open.",
+      "point_value": 0,
+      "double_pi": false,
+      "combo_tags": [
+        "pi",
+        "pi_pair"
+      ]
+    },
+    {
+      "id": "m03_gwang",
+      "month": 3,
+      "rank": "gwang",
+      "subtype": "samgwang",
+      "name_kr": "3월 벚꽃 광 (삼광)",
+      "name_en": "March · Cherry Blossom — Gwang (Samgwang)",
+      "short_meaning_kr": "활짝 핀 인기 — 사람 앞에 서는 날",
+      "short_meaning_en": "Full-bloom popularity — a day to stand before others",
+      "detail_kr": "벚꽃과 장막(만막)이 펼쳐진 광은 무대·발표·인기·사교의 기운입니다. 준비한 것을 사람들 앞에 보여 주기 좋습니다. 다만 벚꽃의 전성기가 짧듯, 들뜬 자리에서의 약속과 지출은 한 번 더 확인하세요.",
+      "detail_en": "Blossoms before a curtain: a gwang of stage, presentation, popularity and social charm. Good for showing what you prepared. Yet the bloom is brief — re-check promises and spending made in excitement.",
+      "point_value": 20,
+      "double_pi": false,
+      "combo_tags": [
+        "gwang",
+        "gwang_pair",
+        "samgwang",
+        "sagwang",
+        "ogwang"
+      ]
+    },
+    {
+      "id": "m03_tti",
+      "month": 3,
+      "rank": "tti",
+      "subtype": "hongdan",
+      "name_kr": "3월 벚꽃 홍단",
+      "name_en": "March · Cherry Blossom — Hongdan ribbon",
+      "short_meaning_kr": "꽃 아래의 약속 — 만남이 자리를 잡는다",
+      "short_meaning_en": "A promise under the blossoms — a meeting finds its place",
+      "detail_kr": "3월 홍단은 만남과 호감이 사이좋은 인연으로 굳어지는 패입니다. 약속 시간을 지키고 자리를 잘 골라 주면, 그 하루가 오래 기억됩니다.",
+      "detail_en": "March's red ribbon firms up a meeting into a warm tie. Keep the time and choose the place well; the day will be remembered long.",
+      "point_value": 5,
+      "double_pi": false,
+      "combo_tags": [
+        "tti",
+        "hongdan",
+        "same_color_dan"
+      ]
+    },
+    {
+      "id": "m03_pi_1",
+      "month": 3,
+      "rank": "pi",
+      "subtype": "pi",
+      "name_kr": "3월 벚꽃 피 1",
+      "name_en": "March · Cherry Blossom — Plain card 1",
+      "short_meaning_kr": "꽃잎 한 장 — 즐기되 지출은 잠근다",
+      "short_meaning_en": "A single petal — enjoy it, but cap the spending",
+      "detail_kr": "벚꽃만 그려진 기본 패는 화려한 자리 뒤에 오는 조용한 균형입니다. 오늘은 즐길 것은 즐기되, 과시성 지출은 한 번 멈추고 필요와 호사를 가르세요.",
+      "detail_en": "The plain blossom card is the quiet balance after a bright occasion. Enjoy what is to be enjoyed, but stop display spending and separate need from luxury.",
+      "point_value": 0,
+      "double_pi": false,
+      "combo_tags": [
+        "pi",
+        "pi_pair"
+      ]
+    },
+    {
+      "id": "m03_pi_2",
+      "month": 3,
+      "rank": "pi",
+      "subtype": "pi",
+      "name_kr": "3월 벚꽃 피 2",
+      "name_en": "March · Cherry Blossom — Plain card 2",
+      "short_meaning_kr": "지는 꽃잎 — 남는 것을 골라 챙긴다",
+      "short_meaning_en": "Falling petals — keep what remains",
+      "detail_kr": "꽃잎이 지고 나면 가지에 남는 것이 중요합니다. 오늘은 잠깐의 인기나 기분보다, 오래 남을 사람·일·기록을 한 가지 골라 챙기세요.",
+      "detail_en": "When petals fall, what stays on the branch matters. Rather than a passing mood, pick one person, task or record that will last and keep it close.",
+      "point_value": 0,
+      "double_pi": false,
+      "combo_tags": [
+        "pi",
+        "pi_pair"
+      ]
+    },
+    {
+      "id": "m04_yeol",
+      "month": 4,
+      "rank": "yeol",
+      "subtype": "dugyeon",
+      "name_kr": "4월 흑싸리 열끗 (두견새)",
+      "name_en": "April · Wisteria — Yeol-kkeut (Cuckoo)",
+      "short_meaning_kr": "기다림의 새 — 서두르면 꼬인다",
+      "short_meaning_en": "The bird of waiting — hurry and it tangles",
+      "detail_kr": "보랏빛 등나무와 두견새는 애타게 기다리는 마음의 그림입니다. 지금은 밀어붙이기보다 흐름을 지켜보며 조건을 다듬을 때입니다. 말은 반으로 줄이고, 문서·계약은 문장을 세 번 확인하세요.",
+      "detail_en": "Wisteria and the cuckoo picture a heart that waits. Watch the flow and refine terms rather than forcing things. Say half as much, and check documents and contracts three times.",
+      "point_value": 10,
+      "double_pi": false,
+      "combo_tags": [
+        "yeol",
+        "godori"
+      ]
+    },
+    {
+      "id": "m04_tti",
+      "month": 4,
+      "rank": "tti",
+      "subtype": "chodan",
+      "name_kr": "4월 흑싸리 초단",
+      "name_en": "April · Wisteria — Chodan ribbon",
+      "short_meaning_kr": "글씨 없는 붉은 띠 — 말보다 행동으로 잇는다",
+      "short_meaning_en": "Plain red ribbon — link by action, not words",
+      "detail_kr": "4월 초단은 화려한 수식이 없는 띠처럼, 말로 부풀리지 않고 실제 행동으로 약속을 지키는 패입니다. 한 가지 약속을 조용히 완수해 보세요.",
+      "detail_en": "April's chodan is a ribbon without flourish: keep a promise by action, not by inflated words. Quietly complete one commitment.",
+      "point_value": 5,
+      "double_pi": false,
+      "combo_tags": [
+        "tti",
+        "chodan",
+        "same_color_dan"
+      ]
+    },
+    {
+      "id": "m04_pi_1",
+      "month": 4,
+      "rank": "pi",
+      "subtype": "pi",
+      "name_kr": "4월 흑싸리 피 1",
+      "name_en": "April · Wisteria — Plain card 1",
+      "short_meaning_kr": "등나무 그늘 — 말을 삼키고 한 박자 쉰다",
+      "short_meaning_en": "Wisteria shade — hold the words, pause a beat",
+      "detail_kr": "등나무만 그려진 기본 패는 그늘처럼 감정을 식히는 자리입니다. 오늘은 즉답을 미루고, 화가 나거나 불안할 때는 하루 묵혀서 답하세요.",
+      "detail_en": "The plain wisteria card is shade for cooling feeling. Delay the instant reply; when angry or anxious, let it rest a day before answering.",
+      "point_value": 0,
+      "double_pi": false,
+      "combo_tags": [
+        "pi",
+        "pi_pair"
+      ]
+    },
+    {
+      "id": "m04_pi_2",
+      "month": 4,
+      "rank": "pi",
+      "subtype": "pi",
+      "name_kr": "4월 흑싸리 피 2",
+      "name_en": "April · Wisteria — Plain card 2",
+      "short_meaning_kr": "얽힌 가지 — 구설에 휘말리지 않기",
+      "short_meaning_en": "Tangled branches — stay clear of gossip",
+      "detail_kr": "덩굴이 얽히듯 말과 일이 엉킬 수 있는 날입니다. 남의 이야기에는 끼어들지 않고, 내 일의 조건만 조용히 정리하는 편이 이득입니다.",
+      "detail_en": "Like vines, words and tasks may tangle today. Do not step into other people's stories; quietly tidy only your own terms.",
+      "point_value": 0,
+      "double_pi": false,
+      "combo_tags": [
+        "pi",
+        "pi_pair"
+      ]
+    },
+    {
+      "id": "m05_yeol",
+      "month": 5,
+      "rank": "yeol",
+      "subtype": "nancho_yeol",
+      "name_kr": "5월 난초 열끗 (제비붓꽃과 야츠하시)",
+      "name_en": "May · Iris — Yeol-kkeut (Iris and bridge)",
+      "short_meaning_kr": "다리를 건너는 만남 — 먹을 복과 대화",
+      "short_meaning_en": "A meeting crossing the bridge — food and conversation",
+      "detail_kr": "물가의 제비붓꽃과 지그재그 다리(야츠하시)는 사람과 사람을 잇는 그림입니다. 함께 식사하고 이야기 나누는 자리에서 기회가 생깁니다. 다만 말이 길어지면 약속과 시간을 놓치니, 술자리 뒤 결정은 다음 날로 미루세요.",
+      "detail_en": "Iris by the water and the zigzag bridge picture people connecting. Opportunity comes at a shared meal or talk. Yet long talk loses time and promises — leave after-drinks decisions for tomorrow.",
+      "point_value": 10,
+      "double_pi": false,
+      "combo_tags": [
+        "yeol"
+      ]
+    },
+    {
+      "id": "m05_tti",
+      "month": 5,
+      "rank": "tti",
+      "subtype": "chodan",
+      "name_kr": "5월 난초 초단",
+      "name_en": "May · Iris — Chodan ribbon",
+      "short_meaning_kr": "다리를 놓는 띠 — 소개와 연결이 이어진다",
+      "short_meaning_en": "A ribbon that builds a bridge — introductions carry on",
+      "detail_kr": "5월 초단은 사람 사이에 다리를 놓는 패입니다. 소개·중개·연결을 부탁받거나 먼저 건네기에 좋고, 밥 한 끼 자리가 인연을 이어 줍니다.",
+      "detail_en": "May's chodan builds a bridge between people. Good for receiving or offering an introduction; one meal carries the tie forward.",
+      "point_value": 5,
+      "double_pi": false,
+      "combo_tags": [
+        "tti",
+        "chodan",
+        "same_color_dan"
+      ]
+    },
+    {
+      "id": "m05_pi_1",
+      "month": 5,
+      "rank": "pi",
+      "subtype": "pi",
+      "name_kr": "5월 난초 피 1",
+      "name_en": "May · Iris — Plain card 1",
+      "short_meaning_kr": "물가의 풀 — 먹고 나누며 천천히 간다",
+      "short_meaning_en": "Grass by the water — eat, share, go slow",
+      "detail_kr": "물가의 풀만 그려진 기본 패는 서두르지 않는 풍요입니다. 오늘은 소박한 식사와 차 한 잔을 여유 있게 즐기고, 사람과의 시간을 재촉하지 마세요.",
+      "detail_en": "The plain card of waterside grass is unhurried plenty. Enjoy a simple meal and tea at ease; do not hurry your time with people.",
+      "point_value": 0,
+      "double_pi": false,
+      "combo_tags": [
+        "pi",
+        "pi_pair"
+      ]
+    },
+    {
+      "id": "m05_pi_2",
+      "month": 5,
+      "rank": "pi",
+      "subtype": "pi",
+      "name_kr": "5월 난초 피 2",
+      "name_en": "May · Iris — Plain card 2",
+      "short_meaning_kr": "다리 아래 물결 — 이야기의 속도를 맞춘다",
+      "short_meaning_en": "Ripples under the bridge — match the pace of the talk",
+      "detail_kr": "다리 아래 물결처럼 대화의 속도를 맞추는 날입니다. 내가 아는 것을 다 꺼내기보다 상대의 이야기를 한 번 더 듣는 쪽이 신뢰를 얻습니다.",
+      "detail_en": "Like ripples under the bridge, match the pace of talk. Listening once more earns more trust than saying all you know.",
+      "point_value": 0,
+      "double_pi": false,
+      "combo_tags": [
+        "pi",
+        "pi_pair"
+      ]
+    },
+    {
+      "id": "m06_yeol",
+      "month": 6,
+      "rank": "yeol",
+      "subtype": "nabi",
+      "name_kr": "6월 모란 열끗 (모란과 나비)",
+      "name_en": "June · Peony — Yeol-kkeut (Peonies and butterflies)",
+      "short_meaning_kr": "꽃 중의 왕 — 기쁨과 좋은 소식",
+      "short_meaning_en": "King of flowers — joy and glad tidings",
+      "detail_kr": "모란은 부귀와 번영, 나비는 기쁜 소식을 뜻합니다. 그동안 공들인 일이 인정받거나 관계가 무르익는 달입니다. 기쁨에 취해 과하게 베풀지 말고, 당신의 몫도 남겨 두세요.",
+      "detail_en": "The peony stands for flourishing and the butterfly for glad news. Work you tended is recognised or a bond ripens. Do not give everything away in the joy — keep your own share.",
+      "point_value": 10,
+      "double_pi": false,
+      "combo_tags": [
+        "yeol"
+      ]
+    },
+    {
+      "id": "m06_tti",
+      "month": 6,
+      "rank": "tti",
+      "subtype": "cheongdan",
+      "name_kr": "6월 모란 청단",
+      "name_en": "June · Peony — Cheongdan ribbon",
+      "short_meaning_kr": "푸른 띠 — 차분한 판단이 관계를 키운다",
+      "short_meaning_en": "Blue ribbon — calm judgement grows the relationship",
+      "detail_kr": "6월 청단은 열정보다 냉정하고 신중한 판단으로 인연·계약을 이어 가는 패입니다. 기분에 휩쓸리지 말고, 조건과 일정을 차분히 확인하세요.",
+      "detail_en": "June's cheongdan carries ties and contracts by cool, careful judgement over passion. Do not be swept by mood; calmly confirm terms and timing.",
+      "point_value": 5,
+      "double_pi": false,
+      "combo_tags": [
+        "tti",
+        "cheongdan",
+        "same_color_dan"
+      ]
+    },
+    {
+      "id": "m06_pi_1",
+      "month": 6,
+      "rank": "pi",
+      "subtype": "pi",
+      "name_kr": "6월 모란 피 1",
+      "name_en": "June · Peony — Plain card 1",
+      "short_meaning_kr": "모란 잎 — 기쁨에 취해 과하게 베풀지 않는다",
+      "short_meaning_en": "Peony leaf — do not over-give in joy",
+      "detail_kr": "모란 꽃 아래 잎만 그려진 기본 패는 기쁨을 담담히 가누는 자리입니다. 오늘은 베풀되 한도만 정해 두고, 내 몫을 남겨 두는 지혜가 필요합니다.",
+      "detail_en": "The plain peony leaf steadies joy. Give within a limit you set first, and keep your share.",
+      "point_value": 0,
+      "double_pi": false,
+      "combo_tags": [
+        "pi",
+        "pi_pair"
+      ]
+    },
+    {
+      "id": "m06_pi_2",
+      "month": 6,
+      "rank": "pi",
+      "subtype": "pi",
+      "name_kr": "6월 모란 피 2",
+      "name_en": "June · Peony — Plain card 2",
+      "short_meaning_kr": "꽃 그늘 — 받은 도움에 감사로 답한다",
+      "short_meaning_en": "Flower shade — answer help with thanks",
+      "detail_kr": "기쁜 일 뒤에는 도와준 사람이 있습니다. 오늘은 받은 호의에 감사 인사를 한 번 더 건네고, 그 마음을 기록해 두면 좋은 인연이 오래갑니다.",
+      "detail_en": "Behind happy news are people who helped. Send one extra thank-you today and note the kindness; good ties last that way.",
+      "point_value": 0,
+      "double_pi": false,
+      "combo_tags": [
+        "pi",
+        "pi_pair"
+      ]
+    },
+    {
+      "id": "m07_yeol",
+      "month": 7,
+      "rank": "yeol",
+      "subtype": "metdwaeji",
+      "name_kr": "7월 홍싸리 열끗 (멧돼지)",
+      "name_en": "July · Bush Clover — Yeol-kkeut (Wild boar)",
+      "short_meaning_kr": "돌파와 횡재 — 밀어붙이기 좋은 날",
+      "short_meaning_en": "Breakthrough and windfall — a day to push",
+      "detail_kr": "싸리밭을 가르는 멧돼지는 추진력과 뜻밖의 재물을 뜻합니다. 망설이던 제안·청구·지원을 밀어붙이기 좋은 때입니다. 다만 속도에 취해 세부 조건을 놓치지 말고, 별지와 조항까지 확인하세요.",
+      "detail_en": "The boar parting bush clover stands for drive and unexpected gain. Push the proposal, invoice or application you hesitated on. Yet do not let speed lose the details — read attachments and clauses.",
+      "point_value": 10,
+      "double_pi": false,
+      "combo_tags": [
+        "yeol"
+      ]
+    },
+    {
+      "id": "m07_tti",
+      "month": 7,
+      "rank": "tti",
+      "subtype": "chodan",
+      "name_kr": "7월 홍싸리 초단",
+      "name_en": "July · Bush Clover — Chodan ribbon",
+      "short_meaning_kr": "붉은 띠 — 추진력과 실행이 이어진다",
+      "short_meaning_en": "Red ribbon — drive carries into action",
+      "detail_kr": "7월 초단은 실천·행동·추진력을 더하는 띠입니다. 생각만 하던 것을 이번 주 안에 한 동작으로 옮겨 보세요. 작은 실행 하나가 흐름을 바꿉니다.",
+      "detail_en": "July's chodan adds action and drive. Turn one long-considered idea into one move this week; a single small action changes the flow.",
+      "point_value": 5,
+      "double_pi": false,
+      "combo_tags": [
+        "tti",
+        "chodan",
+        "same_color_dan"
+      ]
+    },
+    {
+      "id": "m07_pi_1",
+      "month": 7,
+      "rank": "pi",
+      "subtype": "pi",
+      "name_kr": "7월 홍싸리 피 1",
+      "name_en": "July · Bush Clover — Plain card 1",
+      "short_meaning_kr": "싸리 잎 — 버는 만큼 지키는 지혜",
+      "short_meaning_en": "Bush-clover leaf — the wisdom to keep what you earn",
+      "detail_kr": "싸리잎만 그려진 기본 패는 횡재 뒤의 갈무리입니다. 들어온 돈·기회를 다 쓰지 말고, 일부는 따로 떼어 두는 습관이 운을 오래가게 합니다.",
+      "detail_en": "The plain bush-clover card is the tidy-up after a windfall. Do not spend all that arrives; set a part aside and luck lasts longer.",
+      "point_value": 0,
+      "double_pi": false,
+      "combo_tags": [
+        "pi",
+        "pi_pair"
+      ]
+    },
+    {
+      "id": "m07_pi_2",
+      "month": 7,
+      "rank": "pi",
+      "subtype": "pi",
+      "name_kr": "7월 홍싸리 피 2",
+      "name_en": "July · Bush Clover — Plain card 2",
+      "short_meaning_kr": "가을 들판 — 속도보다 방향을 확인한다",
+      "short_meaning_en": "Autumn field — check direction before speed",
+      "detail_kr": "들판을 달리기 전에 방향을 한 번 보는 날입니다. 급하게 결정한 일이 있다면 조건 하나만 다시 확인하고, 무리한 지출은 다음 날로 미루세요.",
+      "detail_en": "Before running the field, check the direction once. If you decided in haste, re-check one term; push heavy spending to the next day.",
+      "point_value": 0,
+      "double_pi": false,
+      "combo_tags": [
+        "pi",
+        "pi_pair"
+      ]
+    },
+    {
+      "id": "m08_gwang",
+      "month": 8,
+      "rank": "gwang",
+      "subtype": "palgwang",
+      "name_kr": "8월 공산 광 (팔광·보름달)",
+      "name_en": "August · Full Moon — Gwang (Palgwang, full moon)",
+      "short_meaning_kr": "보름달 — 결실과 완성, 나눔",
+      "short_meaning_en": "Full moon — fruition, completion and sharing",
+      "detail_kr": "억새벌 위에 둥근 보름달이 뜬 광은 한 해의 결실이 가장 환하게 드러나는 패입니다. 꾸준히 해 온 일의 결과를 정리하고 나눌 때 다음 기회가 열립니다. 달빛에 취해 밤늦은 지출과 약속을 남발하지는 마세요.",
+      "detail_en": "The full moon over silver grass is the brightest showing of the year's harvest. Sort and share the results of steady work and the next opening comes. Do not scatter late-night spending and promises in the moonlight.",
+      "point_value": 20,
+      "double_pi": false,
+      "combo_tags": [
+        "gwang",
+        "gwang_pair",
+        "samgwang",
+        "sagwang",
+        "ogwang"
+      ]
+    },
+    {
+      "id": "m08_yeol",
+      "month": 8,
+      "rank": "yeol",
+      "subtype": "gireogi",
+      "name_kr": "8월 공산 열끗 (기러기 세 마리)",
+      "name_en": "August · Full Moon — Yeol-kkeut (Three wild geese)",
+      "short_meaning_kr": "무리 지어 가는 길 — 함께 가면 멀리 간다",
+      "short_meaning_en": "Flying in formation — together you go far",
+      "detail_kr": "기러기는 가을에 무리 지어 남쪽으로 갑니다. 혼자보다 동료·가족과의 협력에서 결실이 커지며, 고도리(꾀꼬리·두견·기러기)의 한 자리이기도 합니다. 순서를 맞춰 가면 멀리 갈 수 있습니다.",
+      "detail_en": "Geese fly south in formation in autumn. Cooperation with colleagues or family bears more than going alone, and this is one of the godori birds. Keep in step and you go far.",
+      "point_value": 10,
+      "double_pi": false,
+      "combo_tags": [
+        "yeol",
+        "godori"
+      ]
+    },
+    {
+      "id": "m08_pi_1",
+      "month": 8,
+      "rank": "pi",
+      "subtype": "pi",
+      "name_kr": "8월 공산 피 1",
+      "name_en": "August · Full Moon — Plain card 1",
+      "short_meaning_kr": "달 아래 풀 — 결과를 차분히 정리한다",
+      "short_meaning_en": "Grass under the moon — tidy the result calmly",
+      "detail_kr": "보름달 아래 억새만 그려진 기본 패는 결실을 차분히 정리하는 자리입니다. 오늘은 자랑보다 정산·기록·나눔에 시간을 쓰고, 수확을 감사로 마무리하세요.",
+      "detail_en": "Silver grass under the full moon: a place to sort the harvest calmly. Spend time on settling, recording and sharing rather than boasting, and close with thanks.",
+      "point_value": 0,
+      "double_pi": false,
+      "combo_tags": [
+        "pi",
+        "pi_pair"
+      ]
+    },
+    {
+      "id": "m08_pi_2",
+      "month": 8,
+      "rank": "pi",
+      "subtype": "pi",
+      "name_kr": "8월 공산 피 2",
+      "name_en": "August · Full Moon — Plain card 2",
+      "short_meaning_kr": "달빛 그림자 — 밤늦은 지출과 약속을 조심",
+      "short_meaning_en": "Moonshadow — beware late-night spending and promises",
+      "detail_kr": "달빛에 비친 그림자처럼 밤에는 감정과 욕심이 커지기 쉽습니다. 오늘 밤의 충동 결제·약속은 내일 아침에 다시 보고 결정하세요.",
+      "detail_en": "Like a shadow in moonlight, feeling and appetite grow at night. Review tonight's impulse payment or promise tomorrow morning before deciding.",
+      "point_value": 0,
+      "double_pi": false,
+      "combo_tags": [
+        "pi",
+        "pi_pair"
+      ]
+    },
+    {
+      "id": "m09_yeol",
+      "month": 9,
+      "rank": "yeol",
+      "subtype": "gukjin",
+      "name_kr": "9월 국화 열끗 (국진·술잔)",
+      "name_en": "September · Chrysanthemum — Yeol-kkeut (Gukjin, sake cup)",
+      "short_meaning_kr": "술잔의 壽 — 모임, 성찰, 지혜",
+      "short_meaning_en": "The 壽 cup — gathering, reflection, wisdom",
+      "detail_kr": "국화 술잔에 '수(壽)' 자가 새겨진 국진은 장수와 지혜, 모임의 패입니다. 술 한 잔으로 허물이 녹고 선배·조언자의 한마디가 길을 밝힙니다. 전통 놀이에서는 쌍피로도 쓸 수 있는 유연한 패이며, 취기 속 약속과 지출은 조심하세요.",
+      "detail_en": "Gukjin, a chrysanthemum cup marked 壽, is the card of long life, wisdom and gathering. A cup melts awkwardness and a mentor's word lights the way. In play it is flexible enough to serve as double-pi; beware merry promises and heavy tabs.",
+      "point_value": 10,
+      "double_pi": false,
+      "combo_tags": [
+        "yeol",
+        "gukjin_gongsan"
+      ]
+    },
+    {
+      "id": "m09_tti",
+      "month": 9,
+      "rank": "tti",
+      "subtype": "cheongdan",
+      "name_kr": "9월 국화 청단",
+      "name_en": "September · Chrysanthemum — Cheongdan ribbon",
+      "short_meaning_kr": "국화의 푸른 띠 — 지혜로운 약속, 신중한 결정",
+      "short_meaning_en": "Blue chrysanthemum ribbon — wise promises, careful decisions",
+      "detail_kr": "9월 청단은 지성과 신중함을 더하는 띠입니다. 오랜 조언이나 기록을 참고해 중요한 결정을 차분히 내리기 좋으며, 감정보다 사실을 앞세우세요.",
+      "detail_en": "September's cheongdan adds sense and prudence. Draw on old advice or records for an important decision, and put facts ahead of feelings.",
+      "point_value": 5,
+      "double_pi": false,
+      "combo_tags": [
+        "tti",
+        "cheongdan",
+        "same_color_dan"
+      ]
+    },
+    {
+      "id": "m09_pi_1",
+      "month": 9,
+      "rank": "pi",
+      "subtype": "pi",
+      "name_kr": "9월 국화 피 1",
+      "name_en": "September · Chrysanthemum — Plain card 1",
+      "short_meaning_kr": "국화 잎 — 한 잔의 여유, 절제의 미",
+      "short_meaning_en": "Chrysanthemum leaf — the grace of one cup and restraint",
+      "detail_kr": "국화만 그려진 기본 패는 술자리에서도 절제를 지키는 기운입니다. 오늘은 한 잔에서 멈추고, 먹는 즐거움은 함께 나누는 쪽으로 두세요.",
+      "detail_en": "The plain chrysanthemum card is restraint even at the table. Stop at one cup and share the pleasure of eating with others.",
+      "point_value": 0,
+      "double_pi": false,
+      "combo_tags": [
+        "pi",
+        "pi_pair"
+      ]
+    },
+    {
+      "id": "m09_pi_2",
+      "month": 9,
+      "rank": "pi",
+      "subtype": "pi",
+      "name_kr": "9월 국화 피 2",
+      "name_en": "September · Chrysanthemum — Plain card 2",
+      "short_meaning_kr": "가을 국화 — 조언을 기록으로 남긴다",
+      "short_meaning_en": "Autumn chrysanthemum — turn advice into notes",
+      "detail_kr": "오늘 들을 수 있는 조언은 귀한 씨앗입니다. 기억에만 맡기지 말고 한 줄로 적어 두면, 나중에 결정이 필요할 때 길을 밝혀 줍니다.",
+      "detail_en": "Advice you receive today is a precious seed. Do not leave it to memory — write one line and it will light a later decision.",
+      "point_value": 0,
+      "double_pi": false,
+      "combo_tags": [
+        "pi",
+        "pi_pair"
+      ]
+    },
+    {
+      "id": "m10_yeol",
+      "month": 10,
+      "rank": "yeol",
+      "subtype": "saseum",
+      "name_kr": "10월 단풍 열끗 (사슴)",
+      "name_en": "October · Maple — Yeol-kkeut (Deer)",
+      "short_meaning_kr": "물든 계절 — 아름다운 마무리와 변화",
+      "short_meaning_en": "The turning season — a graceful close and change",
+      "detail_kr": "단풍과 사슴은 계절이 바뀌며 아름답게 마무리하는 그림입니다. 변화·이별이 있더라도 새 만남의 자리가 비워지는 과정입니다. 끝내야 할 일 하나를 골라 곱게 마무리하세요.",
+      "detail_en": "Maple and deer picture a season turning to a graceful close. Even change or parting clears a place for a new meeting. Choose one thing to finish and finish it well.",
+      "point_value": 10,
+      "double_pi": false,
+      "combo_tags": [
+        "yeol"
+      ]
+    },
+    {
+      "id": "m10_tti",
+      "month": 10,
+      "rank": "tti",
+      "subtype": "cheongdan",
+      "name_kr": "10월 단풍 청단",
+      "name_en": "October · Maple — Cheongdan ribbon",
+      "short_meaning_kr": "단풍의 푸른 띠 — 차분하게 매듭짓는 약속",
+      "short_meaning_en": "Blue maple ribbon — a promise tied up with care",
+      "detail_kr": "10월 청단은 하던 일을 차분히 매듭짓는 띠입니다. 미뤄 둔 서류·정산·약속을 정리하고, 내려놓을 것은 깔끔하게 내려놓기 좋습니다.",
+      "detail_en": "October's cheongdan ties up what is in progress. Clear delayed papers, settlements and promises; let go cleanly of what must be released.",
+      "point_value": 5,
+      "double_pi": false,
+      "combo_tags": [
+        "tti",
+        "cheongdan",
+        "same_color_dan"
+      ]
+    },
+    {
+      "id": "m10_pi_1",
+      "month": 10,
+      "rank": "pi",
+      "subtype": "pi",
+      "name_kr": "10월 단풍 피 1",
+      "name_en": "October · Maple — Plain card 1",
+      "short_meaning_kr": "단풍 잎 — 걱정을 반으로 줄인다",
+      "short_meaning_en": "Maple leaf — cut the worry in half",
+      "detail_kr": "단풍만 그려진 기본 패는 복잡한 마음을 가라앉히는 자리입니다. 걱정을 종이에 적어 두고, 지금 내가 할 수 있는 것과 없는 것을 나눠 보세요.",
+      "detail_en": "The plain maple card settles a tangled mind. Write the worry down and split it into what you can do now and what you cannot.",
+      "point_value": 0,
+      "double_pi": false,
+      "combo_tags": [
+        "pi",
+        "pi_pair"
+      ]
+    },
+    {
+      "id": "m10_pi_2",
+      "month": 10,
+      "rank": "pi",
+      "subtype": "pi",
+      "name_kr": "10월 단풍 피 2",
+      "name_en": "October · Maple — Plain card 2",
+      "short_meaning_kr": "바람에 든 잎 — 잉여를 정리하는 하루",
+      "short_meaning_en": "Leaf in the wind — a day to trim what is surplus",
+      "detail_kr": "바람에 떨어지는 잎처럼 불필요한 것을 내려놓는 날입니다. 구독·상품권·미정산 건 중 하나만 골라 정리해도 가벼워집니다.",
+      "detail_en": "Like leaves falling in the wind, release what is not needed. Tidying even one subscription, voucher or unsettled item lightens you.",
+      "point_value": 0,
+      "double_pi": false,
+      "combo_tags": [
+        "pi",
+        "pi_pair"
+      ]
+    },
+    {
+      "id": "m11_gwang",
+      "month": 11,
+      "rank": "gwang",
+      "subtype": "bonghwang",
+      "name_kr": "11월 오동 광 (봉황)",
+      "name_en": "November · Paulownia — Gwang (Phoenix)",
+      "short_meaning_kr": "귀인과 재물 — 큰 뜻이 열리는 날",
+      "short_meaning_en": "Benefactor and money — a day a big aim opens",
+      "detail_kr": "오동나무에 봉황이 내려앉는 광은 재물·수입과 귀인의 기운이 가장 크게 열리는 패입니다. 오래 준비한 일의 보수, 승진·발탁·수주 같은 결실이 들어올 수 있습니다. 봉황은 아무 나무에나 앉지 않듯, 자리와 사람을 가려 힘을 모으세요.",
+      "detail_en": "The phoenix alighting on a paulownia opens money, income and benefactor energy at its strongest. Pay for long-prepared work, a promotion, selection or contract may arrive. As the phoenix perches on no ordinary tree, choose the place and people for your effort.",
+      "point_value": 20,
+      "double_pi": false,
+      "combo_tags": [
+        "gwang",
+        "gwang_pair",
+        "samgwang",
+        "sagwang",
+        "ogwang",
+        "bikwang_odong"
+      ]
+    },
+    {
+      "id": "m11_pi_ssang",
+      "month": 11,
+      "rank": "pi",
+      "subtype": "ssangpi",
+      "name_kr": "11월 오동 쌍피",
+      "name_en": "November · Paulownia — Double-pi",
+      "short_meaning_kr": "두 배의 쌓임 — 작은 복이 두 겹",
+      "short_meaning_en": "Double the saving — small luck, two layers",
+      "detail_kr": "색이 다른 오동 피는 피 두 장으로 계산되는 쌍피입니다. 눈에 띄지 않는 작은 이익·작은 호의가 두 배로 돌아오는 기운입니다. 고마운 일은 잊지 말고 기록해 두세요.",
+      "detail_en": "The odd-coloured paulownia plain is a double-pi counting as two. Small gains and small kindnesses return doubled. Record what you are grateful for.",
+      "point_value": 0,
+      "double_pi": true,
+      "combo_tags": [
+        "pi",
+        "pi_pair",
+        "ssangpi"
+      ]
+    },
+    {
+      "id": "m11_pi_1",
+      "month": 11,
+      "rank": "pi",
+      "subtype": "pi",
+      "name_kr": "11월 오동 피 1",
+      "name_en": "November · Paulownia — Plain card 1",
+      "short_meaning_kr": "오동 잎 — 들어온 돈을 갈무리한다",
+      "short_meaning_en": "Paulownia leaf — tidy the money that came in",
+      "detail_kr": "오동잎만 그려진 기본 패는 들어온 재물을 지키는 자리입니다. 수입이 있으면 먼저 저축·정산·상환의 순서를 정하고, 나머지로 지출하세요.",
+      "detail_en": "The plain paulownia leaf guards what came in. When income arrives, set the order — savings, settlement, repayment — and spend from what remains.",
+      "point_value": 0,
+      "double_pi": false,
+      "combo_tags": [
+        "pi",
+        "pi_pair"
+      ]
+    },
+    {
+      "id": "m11_pi_2",
+      "month": 11,
+      "rank": "pi",
+      "subtype": "pi",
+      "name_kr": "11월 오동 피 2",
+      "name_en": "November · Paulownia — Plain card 2",
+      "short_meaning_kr": "겨울 가지 — 아무 데나 힘을 나누지 않는다",
+      "short_meaning_en": "Winter branch — do not scatter your strength",
+      "detail_kr": "봉황은 오동나무에만 앉는다고 합니다. 오늘은 모든 기회를 다 잡으려 하기보다, 나에게 맞는 자리 한 곳을 골라 힘을 모으는 편이 좋습니다.",
+      "detail_en": "The phoenix perches only on the paulownia. Rather than grabbing every chance, choose the one place that fits you and gather your strength there.",
+      "point_value": 0,
+      "double_pi": false,
+      "combo_tags": [
+        "pi",
+        "pi_pair"
+      ]
+    },
+    {
+      "id": "m12_gwang",
+      "month": 12,
+      "rank": "gwang",
+      "subtype": "bigwang",
+      "name_kr": "12월 비 광 (비광)",
+      "name_en": "December · Rain — Gwang (Bigwang)",
+      "short_meaning_kr": "비 속의 사람 — 기다림 끝의 귀인",
+      "short_meaning_en": "Figure in the rain — a benefactor after waiting",
+      "detail_kr": "우산을 받은 인물이 비 속에 서 있는 비광은 찾아오는 손님과 기다림, 그리고 고생 끝에 만나는 귀인을 뜻합니다. 비가 그치면 길이 열립니다. 일정에 여유 한 칸을 두고, 빗속의 결정은 서두르지 마세요.",
+      "detail_en": "Bigwang, a figure under an umbrella in the rain, means a guest coming, a time of waiting, and a benefactor met after hardship. When the rain stops the road opens. Leave a margin in the schedule and do not decide in haste under rain.",
+      "point_value": 20,
+      "double_pi": false,
+      "combo_tags": [
+        "gwang",
+        "gwang_pair",
+        "bisamgwang",
+        "sagwang",
+        "ogwang",
+        "bikwang_odong"
+      ]
+    },
+    {
+      "id": "m12_yeol",
+      "month": 12,
+      "rank": "yeol",
+      "subtype": "jebi",
+      "name_kr": "12월 비 열끗 (제비)",
+      "name_en": "December · Rain — Yeol-kkeut (Swallow)",
+      "short_meaning_kr": "비를 가르는 제비 — 소식이 곧 도착",
+      "short_meaning_en": "A swallow through the rain — news about to arrive",
+      "detail_kr": "비를 가르고 날아드는 제비는 곧 도착할 소식·방문·제안을 알립니다. 오래 기다린 연락이 올 수 있으니 받을 준비를 해 두세요. 다만 감정이 앞서면 말이 날카로워지니 한숨 돌리고 답하세요.",
+      "detail_en": "The swallow flying through rain brings news, a visit or an offer about to arrive. Prepare to receive a long-awaited message. Yet emotion sharpens the tongue — breathe once before replying.",
+      "point_value": 10,
+      "double_pi": false,
+      "combo_tags": [
+        "yeol"
+      ]
+    },
+    {
+      "id": "m12_tti",
+      "month": 12,
+      "rank": "tti",
+      "subtype": "bitti",
+      "name_kr": "12월 비 띠 (비띠)",
+      "name_en": "December · Rain — Bi ribbon",
+      "short_meaning_kr": "단에 들지 않는 띠 — 연결은 되지만 한 박자 여유",
+      "short_meaning_en": "A ribbon in no set — connected, yet with a breath of margin",
+      "detail_kr": "12월 비띠는 초단과 비슷하게 생겼지만 홍단·청단·초단 어느 단에도 들지 않는 띠입니다. 인연과 약속은 이어지되 성급히 묶으려 하지 말고, 한 해의 마지막 약속을 차분히 정리하세요.",
+      "detail_en": "The December ribbon looks like chodan but belongs to no set. Ties and promises go on, yet do not bind them in haste — calmly tidy the year's last commitments.",
+      "point_value": 5,
+      "double_pi": false,
+      "combo_tags": [
+        "tti"
+      ]
+    },
+    {
+      "id": "m12_pi_ssang",
+      "month": 12,
+      "rank": "pi",
+      "subtype": "ssangpi",
+      "name_kr": "12월 비 쌍피 (번개)",
+      "name_en": "December · Rain — Double-pi (Lightning)",
+      "short_meaning_kr": "비 그친 뒤의 빛 — 두 배로 돌아오는 정리",
+      "short_meaning_en": "Light after the rain — tidying returns two-fold",
+      "detail_kr": "번개 무늬의 비 쌍피는 피 두 장으로 계산됩니다. 힘든 겨울을 지나며 정리한 것들이 두 배의 여유로 돌아오는 기운입니다. 빚·미정산·미련을 한 줄씩 지워 보세요.",
+      "detail_en": "The lightning-marked December double-pi counts as two. What you tidy through a hard winter returns as doubled ease. Cross off one line each of debt, unsettled business and lingering regret.",
+      "point_value": 0,
+      "double_pi": true,
+      "combo_tags": [
+        "pi",
+        "pi_pair",
+        "ssangpi"
+      ]
+    }
+  ],
+  "combos": [
+    {
+      "id": "same_month_pair",
+      "name_kr": "같은 달 짝",
+      "name_en": "Same-month pair",
+      "category": "reading",
+      "applies_to": [
+        "daily_pair",
+        "lucky_4"
+      ],
+      "condition": {
+        "type": "same_month_equality",
+        "all_same_month": true,
+        "min_cards": 2,
+        "expr": "cards.length >= 2 && every(c => c.month === cards[0].month)"
+      },
+      "score_bonus": 0,
+      "fortune_bonus": 3,
+      "multiplier": 1.0,
+      "reading_kr": "같은 달 패 두 장이 나란히 서면 그 달의 기운이 두 배로 또렷해집니다. 재수떼기가 '같은 달을 모으는' 놀이인 만큼, 짝이 맞은 달은 오늘 가장 먼저 귀 기울일 화두입니다. 좋고 나쁨이 두 배가 아니라, 메시지가 선명해진다고 읽습니다.",
+      "reading_en": "When two cards of the same month stand together, that month's energy becomes twice as clear. Since the traditional play is all about matching months, the paired month is today's first theme. Not twice as good or bad — simply a sharper message.",
+      "source_type": "folk_reading",
+      "note_kr": "전통 놀이의 '같은 달 맞추기' 원리를 점 풀이에 옮긴 조합.",
+      "note_en": "Transfers the play's same-month matching principle to reading.",
+      "priority": 40
+    },
+    {
+      "id": "same_month_four",
+      "name_kr": "사약(약) — 한 달 넉 장",
+      "name_en": "Yak — all four of one month",
+      "category": "reading",
+      "applies_to": [
+        "lucky_4"
+      ],
+      "condition": {
+        "type": "same_month_equality",
+        "all_same_month": true,
+        "min_cards": 4,
+        "expr": "cards.length >= 4 && every(c => c.month === cards[0].month)"
+      },
+      "score_bonus": 0,
+      "fortune_bonus": 8,
+      "multiplier": 1.0,
+      "reading_kr": "네 장이 모두 같은 달이면 한 계절이 통째로 온 것입니다. 민화투에서 5월 난초·10월 단풍·12월 비 넉 장을 모은 것을 '약'이라 하여 크게 쳤듯, 한 가지 주제가 오늘을 꽉 채웁니다. 그 달이 말하는 분야에만 집중하고, 나머지는 뒤로 미루세요.",
+      "reading_en": "All four cards from one month means a whole season has arrived. As minhwatu prizes taking all four of May iris, October maple or December rain as a 'yak', one theme fills today. Focus on that month's field and postpone the rest.",
+      "source_type": "folklore_play_reference",
+      "note_kr": "민화투의 3약(초약·풍약·비약) 규칙에서 빌려온 보너스. 실제 점수는 참고용.",
+      "note_en": "Bonus borrowed from minhwatu's yak rule (May, October, December); for reference only.",
+      "priority": 5
+    },
+    {
+      "id": "gwang_pair",
+      "name_kr": "광 두 장",
+      "name_en": "Two gwang",
+      "category": "reading",
+      "applies_to": [
+        "daily_pair",
+        "lucky_4",
+        "full_deal"
+      ],
+      "condition": {
+        "type": "rank_count",
+        "rank": "gwang",
+        "min": 2,
+        "expr": "count(rank === 'gwang') >= 2 && !(see samgwang/sagwang/ogwang)"
+      },
+      "score_bonus": 0,
+      "fortune_bonus": 5,
+      "multiplier": 1.0,
+      "reading_kr": "광 두 장은 두 갈래의 큰 기회나 귀인이 동시에 보이는 자리입니다. 둘 다 잡으려다 놓치지 말고, 더 중요한 하나를 먼저 정해 집중하세요. 나머지는 보조로 두면 됩니다.",
+      "reading_en": "Two gwang show two big openings or benefactors at once. Do not lose both by chasing both — choose the more important one first and keep the other as support.",
+      "source_type": "folk_reading",
+      "note_kr": "삼광 이상이 되면 samgwang / bisamgwang / sagwang / ogwang를 우선 적용.",
+      "note_en": "If three or more gwang appear, apply samgwang / bisamgwang / sagwang / ogwang first.",
+      "priority": 20
+    },
+    {
+      "id": "samgwang",
+      "name_kr": "삼광",
+      "name_en": "Samgwang — three gwang without bigwang",
+      "category": "score",
+      "applies_to": [
+        "lucky_4",
+        "full_deal"
+      ],
+      "condition": {
+        "type": "rank_count",
+        "rank": "gwang",
+        "exact": 3,
+        "exclude_cards": [
+          "m12_gwang"
+        ],
+        "expr": "count(rank === 'gwang') === 3 && !has('m12_gwang')"
+      },
+      "score_bonus": 3,
+      "fortune_bonus": 4,
+      "multiplier": 1.0,
+      "reading_kr": "삼광 — 해·달·꽃(또는 봉황)의 세 빛이 나란히 모여 한 해의 큰 흐름이 열립니다. 자신감을 가져도 좋지만, 빛이 강할수록 그림자도 짙어지는 법이니 지출과 약속은 한 번 더 확인하세요.",
+      "reading_en": "Samgwang — three lights (sun, moon and blossom or phoenix) stand together, opening a big current. Confidence is fair, yet strong light casts a deeper shadow: re-check spending and promises.",
+      "source_type": "traditional_score",
+      "note_kr": "전통 놀이: 비광 없는 3광 3점.",
+      "note_en": "Traditional play: three gwang without bigwang = 3 points.",
+      "priority": 10
+    },
+    {
+      "id": "bisamgwang",
+      "name_kr": "비삼광",
+      "name_en": "Bisamgwang — three gwang including bigwang",
+      "category": "score",
+      "applies_to": [
+        "lucky_4",
+        "full_deal"
+      ],
+      "condition": {
+        "type": "rank_count",
+        "rank": "gwang",
+        "exact": 3,
+        "include_cards": [
+          "m12_gwang"
+        ],
+        "expr": "count(rank === 'gwang') === 3 && has('m12_gwang')"
+      },
+      "score_bonus": 2,
+      "fortune_bonus": 2,
+      "multiplier": 1.0,
+      "reading_kr": "비광이 낀 삼광 — 큰 기회이지만 비를 한 번 맞고 나서 열립니다. 서두르지 말고 기다리는 사이에 조건이 정리됩니다. 비가 그치면 길이 보입니다.",
+      "reading_en": "Bisamgwang — three gwang including bigwang: a big opening that comes after you stand in the rain once. Wait and the terms tidy themselves; the road shows when the rain stops.",
+      "source_type": "traditional_score",
+      "note_kr": "전통 놀이: 비광이 섞인 3광은 2점.",
+      "note_en": "Traditional play: three gwang including bigwang = 2 points.",
+      "priority": 11
+    },
+    {
+      "id": "sagwang",
+      "name_kr": "사광",
+      "name_en": "Sagwang — four gwang",
+      "category": "score",
+      "applies_to": [
+        "lucky_4",
+        "full_deal"
+      ],
+      "condition": {
+        "type": "rank_count",
+        "rank": "gwang",
+        "exact": 4,
+        "expr": "count(rank === 'gwang') === 4"
+      },
+      "score_bonus": 4,
+      "fortune_bonus": 6,
+      "multiplier": 1.0,
+      "reading_kr": "사광 — 네 방향에서 빛이 들어옵니다. 일·관계·재물이 함께 움직이므로 기회를 받을 그릇(시간·건강·현금)부터 정비해 두세요. 욕심이 앞서면 빛이 부담이 됩니다.",
+      "reading_en": "Sagwang — light from four directions. Work, ties and money move together, so ready the vessel (time, health, cash) first. Greed turns light into weight.",
+      "source_type": "traditional_score",
+      "note_kr": "전통 놀이: 4광 4점(비광 포함 여부와 무관).",
+      "note_en": "Traditional play: four gwang = 4 points regardless of bigwang.",
+      "priority": 8
+    },
+    {
+      "id": "ogwang",
+      "name_kr": "오광",
+      "name_en": "Ogwang — all five gwang",
+      "category": "score",
+      "applies_to": [
+        "full_deal"
+      ],
+      "condition": {
+        "type": "rank_count",
+        "rank": "gwang",
+        "exact": 5,
+        "expr": "count(rank === 'gwang') === 5"
+      },
+      "score_bonus": 15,
+      "fortune_bonus": 10,
+      "multiplier": 1.0,
+      "reading_kr": "오광 — 다섯 광이 모두 모였습니다. 한 해에 드물게 나오는 큰 흐름으로, 12달이 한자리에 모인 셈입니다. 가장 큰 결정을 내리기 전에 주변에 감사와 나눔을 먼저 베푸세요.",
+      "reading_en": "Ogwang — all five gwang together, a rare big current in which all twelve months gather. Before the biggest decision, give thanks and share first.",
+      "source_type": "traditional_score",
+      "note_kr": "전통 놀이: 5광(오광) 15점. 카드 4장 뽑기에서는 나오지 않고 재수떼기 전체 판에서만 가능.",
+      "note_en": "Traditional play: all five = 15 points. Impossible in a 4-card draw; only in a full-deal reading.",
+      "priority": 1
+    },
+    {
+      "id": "godori",
+      "name_kr": "고도리",
+      "name_en": "Godori — the three birds",
+      "category": "score",
+      "applies_to": [
+        "lucky_4",
+        "full_deal"
+      ],
+      "condition": {
+        "type": "card_set",
+        "card_ids": [
+          "m02_yeol",
+          "m04_yeol",
+          "m08_yeol"
+        ],
+        "match": "all",
+        "expr": "hasAll(['m02_yeol','m04_yeol','m08_yeol'])"
+      },
+      "score_bonus": 5,
+      "fortune_bonus": 5,
+      "multiplier": 1.0,
+      "reading_kr": "고도리 — 꾀꼬리·두견새·기러기 세 새가 한 길로 모였습니다. 봄의 소식(2월), 참는 마음(4월), 함께 가는 길(8월)이 이어져 멀리 가는 흐름입니다. 사람을 통해 길이 열리니 먼저 연락하고 제안하세요.",
+      "reading_en": "Godori — the warbler, cuckoo and geese gather on one path: spring news, patient waiting and travelling together. The road opens through people — reach out and propose first.",
+      "source_type": "traditional_score",
+      "note_kr": "전통 놀이: 새가 그려진 열끗 세 장(2·4·8월)을 모으면 5점.",
+      "note_en": "Traditional play: three bird picture cards (Feb, Apr, Aug) = 5 points.",
+      "priority": 3
+    },
+    {
+      "id": "hongdan",
+      "name_kr": "홍단",
+      "name_en": "Hongdan — red ribbon set",
+      "category": "score",
+      "applies_to": [
+        "lucky_4",
+        "full_deal"
+      ],
+      "condition": {
+        "type": "card_set",
+        "card_ids": [
+          "m01_tti",
+          "m02_tti",
+          "m03_tti"
+        ],
+        "match": "all",
+        "expr": "hasAll(['m01_tti','m02_tti','m03_tti'])"
+      },
+      "score_bonus": 3,
+      "fortune_bonus": 3,
+      "multiplier": 1.0,
+      "reading_kr": "홍단 — 봄의 세 붉은 띠가 모였습니다. 열정·활기·사랑의 기운이 끊기지 않고 이어집니다. 마음이 가는 사람에게 표현하고, 시작한 약속을 끝까지 지키세요.",
+      "reading_en": "Hongdan — the three red ribbons of spring. Warmth, vitality and affection carry through unbroken. Express what you feel and keep the promise you made to the end.",
+      "source_type": "traditional_score",
+      "note_kr": "전통 놀이: 1·2·3월 띠 3점.",
+      "note_en": "Traditional play: months 1–3 ribbons = 3 points.",
+      "priority": 12
+    },
+    {
+      "id": "cheongdan",
+      "name_kr": "청단",
+      "name_en": "Cheongdan — blue ribbon set",
+      "category": "score",
+      "applies_to": [
+        "lucky_4",
+        "full_deal"
+      ],
+      "condition": {
+        "type": "card_set",
+        "card_ids": [
+          "m06_tti",
+          "m09_tti",
+          "m10_tti"
+        ],
+        "match": "all",
+        "expr": "hasAll(['m06_tti','m09_tti','m10_tti'])"
+      },
+      "score_bonus": 3,
+      "fortune_bonus": 3,
+      "multiplier": 1.0,
+      "reading_kr": "청단 — 여름과 가을의 푸른 띠가 모였습니다. 냉정함·지성·신중한 판단의 기운이 더해집니다. 감정보다 사실과 기록을 근거로 결정하세요.",
+      "reading_en": "Cheongdan — the blue ribbons of summer and autumn. Cool sense, intellect and careful judgement are added. Decide on facts and records rather than feeling.",
+      "source_type": "traditional_score",
+      "note_kr": "전통 놀이: 6·9·10월 띠 3점.",
+      "note_en": "Traditional play: months 6, 9, 10 ribbons = 3 points.",
+      "priority": 13
+    },
+    {
+      "id": "chodan",
+      "name_kr": "초단",
+      "name_en": "Chodan — plain red ribbon set",
+      "category": "score",
+      "applies_to": [
+        "lucky_4",
+        "full_deal"
+      ],
+      "condition": {
+        "type": "card_set",
+        "card_ids": [
+          "m04_tti",
+          "m05_tti",
+          "m07_tti"
+        ],
+        "match": "all",
+        "expr": "hasAll(['m04_tti','m05_tti','m07_tti'])"
+      },
+      "score_bonus": 3,
+      "fortune_bonus": 3,
+      "multiplier": 1.0,
+      "reading_kr": "초단 — 글씨 없는 붉은 띠 세 장이 모였습니다. 실천·행동·추진력의 기운입니다. 생각만 하던 일을 오늘 한 동작으로 옮겨 보세요. 작은 실행이 판을 바꿉니다.",
+      "reading_en": "Chodan — three plain red ribbons. Action, practice and drive. Move one long-considered thought into one gesture today; small action changes the board.",
+      "source_type": "traditional_score",
+      "note_kr": "전통 놀이: 4·5·7월 띠 3점. 12월 비띠는 어느 단에도 들지 않는다.",
+      "note_en": "Traditional play: months 4, 5, 7 ribbons = 3 points; the December ribbon joins no set.",
+      "priority": 14
+    },
+    {
+      "id": "gukjin_gongsan",
+      "name_kr": "국진 + 공산 — 달빛 아래 술잔",
+      "name_en": "Gukjin + Gongsan — a cup under the moon",
+      "category": "reading",
+      "applies_to": [
+        "daily_pair",
+        "lucky_4",
+        "full_deal"
+      ],
+      "condition": {
+        "type": "card_set",
+        "card_ids": [
+          "m09_yeol",
+          "m08_gwang"
+        ],
+        "match": "all",
+        "expr": "has('m09_yeol') && has('m08_gwang')"
+      },
+      "score_bonus": 0,
+      "fortune_bonus": 3,
+      "multiplier": 1.0,
+      "reading_kr": "8월 보름달과 9월 국화 술잔이 만나 '달밤의 술자리'를 이룹니다. 오래된 친구·귀인과 한잔 기울이기 좋은 자리이며, 달빛 아래에서 나눈 이야기가 오래 남습니다. 다만 다음 날 일정은 가볍게 두세요.",
+      "reading_en": "The August full moon meets the September chrysanthemum cup: a moonlit gathering. A fine time for one drink with an old friend or benefactor; words shared under the moon last. Keep tomorrow light.",
+      "source_type": "folk_reading",
+      "note_kr": "전통 놀이의 점수 족보가 아닌 민간에서 즐겨 읽는 조합.",
+      "note_en": "A folk reading, not a traditional scoring set.",
+      "priority": 30
+    },
+    {
+      "id": "bikwang_odong",
+      "name_kr": "비광 + 오동 — 비 그친 뒤 봉황",
+      "name_en": "Bigwang + Paulownia — phoenix after rain",
+      "category": "reading",
+      "applies_to": [
+        "daily_pair",
+        "lucky_4",
+        "full_deal"
+      ],
+      "condition": {
+        "type": "card_set",
+        "card_ids": [
+          "m12_gwang"
+        ],
+        "month_any": [
+          11
+        ],
+        "match": "all_and_month",
+        "expr": "has('m12_gwang') && some(c => c.month === 11)"
+      },
+      "score_bonus": 0,
+      "fortune_bonus": 3,
+      "multiplier": 1.0,
+      "reading_kr": "12월 비광과 11월 오동이 만나면 비 그친 뒤 오동나무에 봉황이 깃든 꼴입니다. 고생 끝에 귀인과 재물이 들어오는 흐름이니, 기다림을 견딘 사람에게 길이 열립니다. 마지막까지 조건을 챙기세요.",
+      "reading_en": "December's bigwang with November's paulownia: after the rain, the phoenix settles on the paulownia. A benefactor and money arrive after hardship; the road opens to whoever endured the wait. Check terms to the very end.",
+      "source_type": "folk_reading",
+      "note_kr": "민간에서 즐겨 읽는 조합(전통 점수 족보 아님).",
+      "note_en": "Folk reading (not a traditional scoring set).",
+      "priority": 31
+    },
+    {
+      "id": "yeol7_double",
+      "name_kr": "열끗 일곱 장 — 멍텅구리 따블",
+      "name_en": "Seven yeol — Meongteongguri double",
+      "category": "score",
+      "applies_to": [
+        "lucky_4",
+        "full_deal"
+      ],
+      "condition": {
+        "type": "rank_count",
+        "rank": "yeol",
+        "min": 7,
+        "expr": "count(rank === 'yeol') >= 7"
+      },
+      "score_bonus": 0,
+      "fortune_bonus": 4,
+      "multiplier": 2.0,
+      "reading_kr": "열끗이 일곱 장 이상 모이면 '멍텅구리 따블' — 사람과 기회가 한꺼번에 몰려옵니다. 판을 넓히되 한 곳에 집중하지 않으면 힘이 분산됩니다. 가장 가능성 큰 하나를 골라 밀어붙이세요.",
+      "reading_en": "Seven or more yeol is 'meongteongguri double' — people and opportunities crowd in at once. Widen the board, yet without focus the energy scatters. Pick the most likely one and push.",
+      "source_type": "traditional_score",
+      "note_kr": "전통 놀이: 열끗 7장 이상이면 최종 점수 2배.",
+      "note_en": "Traditional play: seven or more picture cards double the final score.",
+      "priority": 6
+    },
+    {
+      "id": "winter_spring_bridge",
+      "name_kr": "겨울과 봄 — 끝과 시작",
+      "name_en": "Winter meets spring — an end and a beginning",
+      "category": "reading",
+      "applies_to": [
+        "daily_pair",
+        "lucky_4",
+        "full_deal"
+      ],
+      "condition": {
+        "type": "season_mix",
+        "season_groups": [
+          [
+            10,
+            11,
+            12
+          ],
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "min_each": 1,
+        "expr": "some(c => [10,11,12].includes(c.month)) && some(c => [1,2,3].includes(c.month))"
+      },
+      "score_bonus": 0,
+      "fortune_bonus": 2,
+      "multiplier": 1.0,
+      "reading_kr": "한 판에 겨울 달(10~12월)과 봄 달(1~3월)이 함께 나왔습니다. 끝과 시작이 맞닿아 있으니, 정리할 것을 정리하면 새 문이 금세 열립니다. 오늘은 하나를 닫고 하나를 여는 데 쓰세요.",
+      "reading_en": "Winter months (10–12) and spring months (1–3) appear together: an end touching a beginning. Close one thing and a new door opens soon. Use today to end one thing and start one thing.",
+      "source_type": "folk_reading",
+      "note_kr": "계절의 순환을 읽는 민간 조합.",
+      "note_en": "A folk combination reading the turn of seasons.",
+      "priority": 35
+    }
+  ],
+  "spreads": {
+    "daily_pair": {
+      "id": "daily_pair",
+      "name_kr": "오늘의 짝점 (2장)",
+      "name_en": "Today's Pair (2 cards)",
+      "tagline": {
+        "ko": "두 장이 같은 달이면 '짝', 다르면 두 달의 이야기가 이어집니다",
+        "en": "Same month makes a pair; different months weave two stories together"
+      },
+      "card_count": 2,
+      "deck_size": 48,
+      "draw_rule": {
+        "ko": "48장을 섞은 뒤 마음속 질문을 하나 정하고 카드를 두 장 뽑습니다. 앱에서는 날짜를 씨앗(YYYYMMDD)으로 한 결정적 셔플을 쓰면 같은 날 같은 패가 나오고, '다시 뽑기'는 새 난수로 뽑습니다. 질문이 없으면 오늘의 화두를 묻는 것으로 본다.",
+        "en": "Shuffle all 48 cards, hold one question in mind and draw two. In the app, seed the shuffle with the date (YYYYMMDD) so the same day gives the same cards; 'draw again' uses fresh randomness. With no question, ask what today's theme is."
+      },
+      "positions": [
+        {
+          "index": 0,
+          "key": "theme",
+          "label_kr": "첫째 패 — 오늘의 화두",
+          "label_en": "First card — today's theme",
+          "rule_kr": "이 달의 folk_keyword를 오늘의 첫 화두로 읽는다.",
+          "rule_en": "Read this month's folk_keyword as the first theme of the day."
+        },
+        {
+          "index": 1,
+          "key": "tone",
+          "label_kr": "둘째 패 — 오늘의 결",
+          "label_en": "Second card — today's tone",
+          "rule_kr": "이 달의 기운과 등급(광·열끗·띠·피)으로 오늘의 결을 정한다.",
+          "rule_en": "This month's energy with its rank sets the day's tone."
+        }
+      ],
+      "interpretation_steps": [
+        {
+          "step": 1,
+          "kr": "두 패의 달(month)을 확인한다. 같으면 '같은 달 짝' 보너스(+3)를 적용하고 그 달 하나를 중심으로 읽는다.",
+          "en": "Compare months. If equal, apply the same_month_pair bonus (+3) and read that single month as the centre."
+        },
+        {
+          "step": 2,
+          "kr": "달이 다르면 각 달의 folk_keyword를 이어 한 문장 헤드라인을 만든다. 예: 2월(님) + 9월(술) → '님과 술 한잔할 일'.",
+          "en": "If months differ, join both folk_keywords into one headline. E.g. February (sweetheart) + September (drink) → 'a drink with someone dear'."
+        },
+        {
+          "step": 3,
+          "kr": "두 달의 음력 계절(봄 1~3·여름 4~6·가을 7~9·겨울 10~12)을 비교한다. 같은 계절이면 '같은 결', 다음 계절로 나아가면 '흐름이 열림', 앞 계절로 돌아가면 '되돌아보기·점검'으로 읽는다.",
+          "en": "Compare lunar seasons (spring 1–3, summer 4–6, autumn 7–9, winter 10–12): same season = same tone; forward = opening flow; backward = review."
+        },
+        {
+          "step": 4,
+          "kr": "등급 가중치(광 1.6·열끗 1.25·띠 1.0·피 0.65)와 쌍피(×2)를 결에 반영한다. 광이 하나라도 있으면 헤드라인은 '기회·귀인' 어조, 피뿐이면 '쉼·정비' 어조로 쓴다.",
+          "en": "Weight the tone by rank (gwang 1.6, yeol 1.25, tti 1.0, pi 0.65; double-pi ×2). Any gwang sets an 'opening/benefactor' tone; pi only sets a 'rest/tidy' tone."
+        },
+        {
+          "step": 5,
+          "kr": "combos를 검사해 맞는 것을 fortune_bonus와 함께 표시하고, 각 달의 wealth·relationship·career·caution에서 두세 줄을 뽑아 풀이를 만든다.",
+          "en": "Check combos, show matches with their fortune_bonus, and draw two or three lines from each month's wealth, relationship, career and caution."
+        },
+        {
+          "step": 6,
+          "kr": "결과 하단에 '하루 한 번, 마음 가는 대로 다시 뽑지 않기' 안내와 면책 문구를 붙인다.",
+          "en": "Append the 'once a day; do not redraw until you like it' note and the disclaimer."
+        }
+      ],
+      "mood_scale": [
+        {
+          "mood": 0,
+          "key": "rest",
+          "label_kr": "쉼",
+          "label_en": "Rest",
+          "kr": "운이 잠시 막혔다는 뜻이 아니라, 오늘은 크게 벌이지 말고 정비하라는 신호입니다.",
+          "en": "Not a blockage — a signal to tidy and not open anything big today."
+        },
+        {
+          "mood": 1,
+          "key": "steady",
+          "label_kr": "무난",
+          "label_en": "Steady",
+          "kr": "한 가지 일에 집중하고 속도를 조절하기 좋은 날입니다.",
+          "en": "A good day to focus on one thing and pace yourself."
+        },
+        {
+          "mood": 2,
+          "key": "good",
+          "label_kr": "흐름",
+          "label_en": "Flow",
+          "kr": "작은 실행 하나면 충분한 날 — 밀고 나가 보세요.",
+          "en": "One small action is enough — push ahead."
+        },
+        {
+          "mood": 3,
+          "key": "great",
+          "label_kr": "대길",
+          "label_en": "Great",
+          "kr": "큰 흐름이 열린 날 — 기회를 받을 그릇(시간·조건)을 먼저 정비하세요.",
+          "en": "A big current opens — ready the vessel (time, terms) first."
+        }
+      ],
+      "output_schema": {
+        "headline": "string — 예: '님과 술 한잔할 일'",
+        "cards": [
+          {
+            "id": "m02_yeol",
+            "name_kr": "string",
+            "rank": "yeol",
+            "month": 2,
+            "short_meaning_kr": "string"
+          }
+        ],
+        "mood": "0|1|2|3",
+        "mood_label_kr": "string",
+        "lines": {
+          "wealth": "string",
+          "relationship": "string",
+          "career": "string",
+          "caution": "string"
+        },
+        "lucky_note": "string",
+        "combos": [
+          {
+            "id": "same_month_pair",
+            "name_kr": "string",
+            "fortune_bonus": 3,
+            "reading_kr": "string"
+          }
+        ],
+        "fortune_score": "number",
+        "disclaimer": "string (disclaimer.short.ko)"
+      },
+      "example": {
+        "cards": [
+          "m02_yeol",
+          "m09_yeol"
+        ],
+        "headline_kr": "님과 술 한잔할 일",
+        "headline_en": "A drink with someone dear",
+        "notes_kr": "2월(님·인연)과 9월(술·모임)이 모두 열끗이라 사람을 통해 만남이 열리는 결. 같은 계절(봄→가을)은 아니므로 '오늘의 화두는 인연, 이어지는 결은 모임'으로 읽는다.",
+        "notes_en": "February (sweetheart) and September (drink) are both yeol: a meeting opens through people. Not the same season, so read 'theme: a bond — tone: a gathering'."
+      }
+    },
+    "lucky_4": {
+      "id": "lucky_4",
+      "name_kr": "재물·인연·일·주의 4장 펼침",
+      "name_en": "Wealth · Bond · Work · Caution — 4-card spread",
+      "tagline": {
+        "ko": "네 자리에 한 장씩 — 오늘의 재물, 인연, 일, 주의를 한눈에",
+        "en": "One card per seat — money, relationships, work and caution at a glance"
+      },
+      "card_count": 4,
+      "deck_size": 48,
+      "draw_rule": {
+        "ko": "48장을 섞어 4장을 차례로 뽑아 ①재물 ②인연 ③일 ④주의 자리에 놓습니다. 날짜 씨앗 셔플로 같은 날 같은 패를 고정할 수 있습니다.",
+        "en": "Shuffle 48 cards and draw four in order to seats ① wealth ② bond ③ work ④ caution. A date seed fixes the same cards for the same day."
+      },
+      "positions": [
+        {
+          "index": 0,
+          "key": "wealth",
+          "label_kr": "① 재물",
+          "label_en": "① Wealth",
+          "month_field": "wealth",
+          "rule_kr": "그 달의 wealth 문장에 등급 어조를 입힌다: 광='크게 열림', 열끗='사람·기회를 통해', 띠='약속·문서로 이어짐', 피='조용히, 서두르지 않기'(쌍피='작은 복이 두 배').",
+          "rule_en": "Take that month's wealth line and apply the rank tone: gwang 'opens wide', yeol 'through people and chances', tti 'via promises and papers', pi 'quietly, do not rush' (double-pi 'small luck doubled')."
+        },
+        {
+          "index": 1,
+          "key": "relationship",
+          "label_kr": "② 인연",
+          "label_en": "② Bond",
+          "month_field": "relationship",
+          "rule_kr": "그 달의 relationship 문장에 등급 어조를 입힌다. 등급(광>열끗>띠>피)은 '오는 사람의 크기'가 아니라 '표현의 강도'로만 쓴다.",
+          "rule_en": "Take that month's relationship line with the rank tone. Rank is not the size of the person but the strength of expression."
+        },
+        {
+          "index": 2,
+          "key": "career",
+          "label_kr": "③ 일",
+          "label_en": "③ Work",
+          "month_field": "career",
+          "rule_kr": "그 달의 career 문장에 등급 어조를 입힌다. 시험·지원·발표·계약 등 '일' 전반에 적용한다.",
+          "rule_en": "Take that month's career line with the rank tone; applies to exams, applications, presentations, contracts — work broadly."
+        },
+        {
+          "index": 3,
+          "key": "caution",
+          "label_kr": "④ 주의",
+          "label_en": "④ Caution",
+          "month_field": "caution",
+          "rule_kr": "그 달의 caution 문장을 그대로 쓰되, 등급이 광이면 '큰 기회일수록 조건을 확인', 피면 '서두르지 않으면 탈이 없다'는 한 줄을 덧붙인다. 겁주는 말조심 금지.",
+          "rule_en": "Use the month's caution line as is; if the rank is gwang add 'check terms all the more when the opening is big', if pi add 'nothing goes wrong if you do not rush'. Never use fear words."
+        }
+      ],
+      "scoring": {
+        "card_base": {
+          "gwang": 4,
+          "yeol": 3,
+          "tti": 2,
+          "pi": 1,
+          "double_pi_bonus": 1
+        },
+        "formula_kr": "fortune_score = Σ(등급 기본점 + 쌍피 보너스) + Σ(발동한 조합의 fortune_bonus)",
+        "formula_en": "fortune_score = Σ(rank base + double-pi bonus) + Σ(triggered combo fortune_bonus)",
+        "grades": [
+          {
+            "min": 14,
+            "grade": "대길",
+            "grade_en": "Great",
+            "mood": 3
+          },
+          {
+            "min": 9,
+            "grade": "길",
+            "grade_en": "Good",
+            "mood": 3
+          },
+          {
+            "min": 5,
+            "grade": "무난",
+            "grade_en": "Steady",
+            "mood": 2
+          },
+          {
+            "min": 2,
+            "grade": "소길",
+            "grade_en": "Small luck",
+            "mood": 1
+          },
+          {
+            "min": 0,
+            "grade": "쉼",
+            "grade_en": "Rest",
+            "mood": 0
+          }
+        ]
+      },
+      "interpretation_steps": [
+        {
+          "step": 1,
+          "kr": "4장의 id로 combos의 condition을 모두 검사해 발동 조합 목록을 만든다.",
+          "en": "Test every combo condition against the four card ids to build the triggered list."
+        },
+        {
+          "step": 2,
+          "kr": "각 자리의 달·등급으로 wealth / relationship / career / caution 문장을 조립한다.",
+          "en": "Build the four seat lines from each card's month and rank."
+        },
+        {
+          "step": 3,
+          "kr": "fortune_score와 grade·mood를 계산한다.",
+          "en": "Compute fortune_score, grade and mood."
+        },
+        {
+          "step": 4,
+          "kr": "가장 점수가 높은 카드의 달에서 lucky_note를 가져온다.",
+          "en": "Take lucky_note from the month of the highest-scoring card."
+        },
+        {
+          "step": 5,
+          "kr": "상위 조합 1~2개를 reading과 함께 보여 주고, 하단에 '집안마다 다른 풀이·오락용' 문구를 붙인다.",
+          "en": "Show the top one or two combos with their readings, and the 'meanings vary by household · for fun' note at the bottom."
+        }
+      ],
+      "output_schema": {
+        "cards": [
+          {
+            "id": "string",
+            "position": "wealth|relationship|career|caution",
+            "name_kr": "string",
+            "rank": "string",
+            "month": 1,
+            "short_meaning_kr": "string"
+          }
+        ],
+        "lines": {
+          "wealth": "string",
+          "relationship": "string",
+          "career": "string",
+          "caution": "string"
+        },
+        "combos": [
+          {
+            "id": "string",
+            "name_kr": "string",
+            "fortune_bonus": 3,
+            "reading_kr": "string"
+          }
+        ],
+        "fortune_score": "number",
+        "grade": "string",
+        "grade_en": "string",
+        "mood": "0|1|2|3",
+        "lucky_note": "string",
+        "disclaimer": "string (disclaimer.short.ko)"
+      },
+      "example": {
+        "cards": [
+          "m11_gwang",
+          "m08_gwang",
+          "m07_yeol",
+          "m04_pi_1"
+        ],
+        "notes_kr": "재물 자리 11월 오동 광(수입·재물이 크게 열림) + 인연 자리 8월 공산 광(보름달 — 둥글게 모이는 만남) + 일 자리 7월 홍싸리 열끗(밀어붙이기) + 주의 자리 4월 흑싸리 피(구설·다툼 주의, 한 박자 쉬기). 조합: gwang_pair(+5, 광 두 장) → 카드 기본점 4+4+3+1=12, 합계 17 = 대길(mood 3). 겨울(11월)과 봄(1~3월)이 함께 나오지 않아 winter_spring_bridge는 발동하지 않는다.",
+        "notes_en": "Wealth: November gwang (income opens wide) · Bond: August gwang (full moon — a meeting gathers round) · Work: July yeol (push forward) · Caution: April pi (gossip, pause a beat). Combo gwang_pair (+5, two gwang); card base 4+4+3+1 = 12; total 17 = Great (mood 3). No spring month is present, so winter_spring_bridge does not trigger."
+      }
+    }
+  },
+  "svg_palette": {
+    "concept": {
+      "ko": "전통 민화 화투 감성의 현대 미니멀 — 한지 크림 바탕 위에 먹색 선, 인주 붉은 도장, 송록 소나무, 금박 테두리. 사진 질감·번짐·일본 문자 없이 순수 기하 도형과 선으로 그린다.",
+      "en": "Modern minimal hwatu in a folk-painting mood — ink lines on hanji cream, a vermilion seal, pine green and gold-leaf frames. Pure geometry and strokes only: no photo textures, no ink bleed, no Japanese lettering."
+    },
+    "colors": {
+      "paper_base": {
+        "hex": "#fffdf8",
+        "name_kr": "한지 크림",
+        "name_en": "Hanji cream",
+        "role_kr": "카드 앞면 바탕",
+        "role_en": "Card face base",
+        "text_safe_on_paper": true,
+        "contrast_on_paper": 1.0
+      },
+      "paper_warm": {
+        "hex": "#f8f3e8",
+        "name_kr": "양피지",
+        "name_en": "Parchment",
+        "role_kr": "카드 보조 면·내지",
+        "role_en": "Card secondary surface",
+        "text_safe_on_paper": true,
+        "contrast_on_paper": 1.09
+      },
+      "ground_cream": {
+        "hex": "#f6efe1",
+        "name_kr": "화면 바탕",
+        "name_en": "App ground",
+        "role_kr": "앱 배경(--bg와 동일)",
+        "role_en": "App background (same as --bg)",
+        "text_safe_on_paper": true,
+        "contrast_on_paper": 1.13
+      },
+      "ink": {
+        "hex": "#241f18",
+        "name_kr": "먹색",
+        "name_en": "Ink",
+        "role_kr": "주 선·글자",
+        "role_en": "Main lines and text",
+        "text_safe_on_paper": true,
+        "contrast_on_paper": 16.09
+      },
+      "ink_soft": {
+        "hex": "#5f5748",
+        "name_kr": "먹빛 회색",
+        "name_en": "Soft ink",
+        "role_kr": "보조 글자·캡션",
+        "role_en": "Secondary text and captions",
+        "text_safe_on_paper": true,
+        "contrast_on_paper": 7.02
+      },
+      "ink_faint": {
+        "hex": "#8a8071",
+        "name_kr": "연한 먹",
+        "name_en": "Faint ink",
+        "role_kr": "테두리 안쪽 얇은 선·구분선",
+        "role_en": "Hairline inner strokes, dividers",
+        "text_safe_on_paper": false,
+        "contrast_on_paper": 3.82
+      },
+      "vermilion": {
+        "hex": "#c14a3a",
+        "name_kr": "인주(주사)",
+        "name_en": "Seal vermilion",
+        "role_kr": "월 도장·홍단 글자·핵심 강조",
+        "role_en": "Month seal, hongdan text, key accent",
+        "text_safe_on_paper": true,
+        "contrast_on_paper": 4.8
+      },
+      "vermilion_deep": {
+        "hex": "#9e3528",
+        "name_kr": "인주 진한",
+        "name_en": "Deep vermilion",
+        "role_kr": "인주 글자·눌린 도장 그림자",
+        "role_en": "Vermilion text and pressed-seal shadow",
+        "text_safe_on_paper": true,
+        "contrast_on_paper": 6.9
+      },
+      "vermilion_soft": {
+        "hex": "#d98b7c",
+        "name_kr": "인주 연한",
+        "name_en": "Soft vermilion",
+        "role_kr": "초단 띠·벚꽃 포인트",
+        "role_en": "Chodan ribbon, cherry accent",
+        "text_safe_on_paper": false,
+        "contrast_on_paper": 2.6
+      },
+      "pine": {
+        "hex": "#184239",
+        "name_kr": "송록 진한(앱 --teal)",
+        "name_en": "Deep pine",
+        "role_kr": "소나무 줄기·잎, 광택 없는 녹색",
+        "role_en": "Pine trunk and needles, matte green",
+        "text_safe_on_paper": true,
+        "contrast_on_paper": 11.0
+      },
+      "pine_mid": {
+        "hex": "#2c7a5c",
+        "name_kr": "송록",
+        "name_en": "Pine green",
+        "role_kr": "소나무 잎 보조·초록 계열 강조",
+        "role_en": "Pine needle fill, green accent",
+        "text_safe_on_paper": true,
+        "contrast_on_paper": 5.11
+      },
+      "sage": {
+        "hex": "#7d9b84",
+        "name_kr": "연록",
+        "name_en": "Sage",
+        "role_kr": "비띠 UI 태그·보조 기하",
+        "role_en": "Bi-ribbon UI tag, soft geometry",
+        "text_safe_on_paper": false,
+        "contrast_on_paper": 3.0
+      },
+      "indigo": {
+        "hex": "#2c6a94",
+        "name_kr": "청색(청단)",
+        "name_en": "Indigo",
+        "role_kr": "청단 띠·물결·밤",
+        "role_en": "Cheongdan ribbon, water, night",
+        "text_safe_on_paper": true,
+        "contrast_on_paper": 5.74
+      },
+      "indigo_deep": {
+        "hex": "#1f4e6e",
+        "name_kr": "청색 진한",
+        "name_en": "Deep indigo",
+        "role_kr": "비·밤 하늘·본문 파랑",
+        "role_en": "Rain, night sky, blue text",
+        "text_safe_on_paper": true,
+        "contrast_on_paper": 8.7
+      },
+      "gold": {
+        "hex": "#b88b3a",
+        "name_kr": "금박",
+        "name_en": "Gold leaf",
+        "role_kr": "테두리 장식·광 배지(면)",
+        "role_en": "Frame ornament, gwang badge fill",
+        "text_safe_on_paper": false,
+        "contrast_on_paper": 3.04
+      },
+      "gold_deep": {
+        "hex": "#7c5b20",
+        "name_kr": "금박 진한(앱 --gold)",
+        "name_en": "Deep gold",
+        "role_kr": "금색 글자·가는 테두리·광 광채 선",
+        "role_en": "Gold text, thin frame, gwang rays",
+        "text_safe_on_paper": true,
+        "contrast_on_paper": 6.12
+      },
+      "gold_light": {
+        "hex": "#e3c888",
+        "name_kr": "금박 하이라이트",
+        "name_en": "Gold highlight",
+        "role_kr": "보름달·광 배지 광채 그라데이션",
+        "role_en": "Full moon, gwang radial highlight",
+        "text_safe_on_paper": false,
+        "contrast_on_paper": 1.6
+      },
+      "plum": {
+        "hex": "#7a4a63",
+        "name_kr": "자주(매화·등나무)",
+        "name_en": "Plum violet",
+        "role_kr": "매화·등나무 포인트",
+        "role_en": "Plum blossom and wisteria accent",
+        "text_safe_on_paper": true,
+        "contrast_on_paper": 6.92
+      },
+      "line": {
+        "hex": "#dfd4bc",
+        "name_kr": "종이 선",
+        "name_en": "Paper line",
+        "role_kr": "구분선·카드 바깥 테두리",
+        "role_en": "Divider, outer card border",
+        "text_safe_on_paper": false,
+        "contrast_on_paper": 1.45
+      },
+      "moon_glow": {
+        "hex": "#f6e3a8",
+        "name_kr": "달빛",
+        "name_en": "Moon glow",
+        "role_kr": "8월 보름달 후광(저투명)",
+        "role_en": "August moon halo (low opacity)",
+        "text_safe_on_paper": false,
+        "contrast_on_paper": 1.25
+      },
+      "shadow_rgba": "rgba(36,31,24,0.12)"
+    },
+    "gradients": {
+      "gold_leaf": {
+        "type": "linear",
+        "stops": [
+          [
+            "0%",
+            "#e3c888"
+          ],
+          [
+            "55%",
+            "#b88b3a"
+          ],
+          [
+            "100%",
+            "#7c5b20"
+          ]
+        ],
+        "use_kr": "광 테두리·장식 띠",
+        "use_en": "Gwang frames and ornament strips"
+      },
+      "moon_halo": {
+        "type": "radial",
+        "stops": [
+          [
+            "0%",
+            "rgba(246,227,168,0.95)"
+          ],
+          [
+            "70%",
+            "rgba(246,227,168,0.25)"
+          ],
+          [
+            "100%",
+            "rgba(246,227,168,0)"
+          ]
+        ],
+        "use_kr": "8월 광 보름달",
+        "use_en": "August gwang full moon"
+      },
+      "seal_press": {
+        "type": "linear",
+        "stops": [
+          [
+            "0%",
+            "#c14a3a"
+          ],
+          [
+            "100%",
+            "#9e3528"
+          ]
+        ],
+        "use_kr": "인주 도장 은은한 입체",
+        "use_en": "Subtle depth for the vermilion seal"
+      }
+    },
+    "typography": {
+      "font_family_kr": "'Pretendard', 'Noto Sans KR', sans-serif",
+      "font_display_kr": "'Noto Serif KR', 'Nanum Myeongjo', serif",
+      "font_note": {
+        "ko": "월 숫자·한자(光·壽 등)는 세리프 계열, 본문은 산세리프. 앱의 Pretendard와 맞춘다.",
+        "en": "Serif for month numerals and hanja (光, 壽), sans-serif for body — matching the app's Pretendard."
+      },
+      "min_text_px_at_120w": 7,
+      "numerals": "tabular-nums"
+    },
+    "card_layout": {
+      "viewBox": "0 0 120 180",
+      "aspect_ratio": "2:3",
+      "corner_radius": 8,
+      "safe_margin": 8,
+      "zones": [
+        {
+          "key": "bg",
+          "rect": [
+            0,
+            0,
+            120,
+            180
+          ],
+          "fill": "paper_base",
+          "rx": 8
+        },
+        {
+          "key": "frame_outer",
+          "rect": [
+            4,
+            4,
+            112,
+            172
+          ],
+          "stroke": "gold_deep",
+          "stroke_width": 1.1,
+          "rx": 6,
+          "fill": "none"
+        },
+        {
+          "key": "frame_inner",
+          "rect": [
+            7.5,
+            7.5,
+            105,
+            165
+          ],
+          "stroke": "gold",
+          "stroke_width": 0.5,
+          "rx": 4,
+          "fill": "none"
+        },
+        {
+          "key": "month_seal",
+          "rect": [
+            12,
+            12,
+            20,
+            20
+          ],
+          "fill": "vermilion",
+          "rx": 3,
+          "text": "월 숫자(1~12) paper_base 11px serif bold"
+        },
+        {
+          "key": "motif_area",
+          "rect": [
+            18,
+            36,
+            84,
+            82
+          ],
+          "note_kr": "기하 도형만. 선 굵기 1.2~1.8, 최대 5색.",
+          "note_en": "Geometry only; stroke 1.2–1.8; at most 5 colours."
+        },
+        {
+          "key": "name_kr",
+          "anchor": [
+            60,
+            136
+          ],
+          "fill": "ink",
+          "size": 9.5,
+          "align": "middle"
+        },
+        {
+          "key": "name_en",
+          "anchor": [
+            60,
+            146
+          ],
+          "fill": "ink_soft",
+          "size": 6.2,
+          "align": "middle"
+        },
+        {
+          "key": "rank_badge",
+          "rect": [
+            88,
+            150,
+            20,
+            20
+          ]
+        },
+        {
+          "key": "ribbon_tag",
+          "rect": [
+            12,
+            152,
+            5,
+            18
+          ],
+          "note_kr": "띠 패는 띠 색을 세로 띠로 표시(홍단·청단·초단·비띠).",
+          "note_en": "Ribbon cards show a vertical band in their colour."
+        }
+      ],
+      "back_face": {
+        "fill": "vermilion_deep",
+        "pattern": "paper_base 선으로 4mm 격자 + 가운데 금박 원(지름 34) + 원 안에 花 모티프 대신 단순 8각 격자",
+        "note_kr": "뒷면은 앱의 다크 네이비 타로 카드와 구분되는 붉은 등판 — 한국 화투의 붉은 뒷면 전통을 따른다.",
+        "note_en": "Red back, following the Korean hwatu tradition of red backs and distinct from the dark-navy tarot deck."
+      }
+    },
+    "rank_badges": {
+      "gwang": {
+        "bg": "gold_leaf gradient",
+        "ring": "gold_deep 1.4",
+        "glyph": "光 (vermilion_deep, serif, 11px)",
+        "extra": "12개의 짧은 광선(|) 바깥쪽 — 해·달 빛",
+        "label_kr": "광",
+        "label_en": "Gwang"
+      },
+      "yeol": {
+        "bg": "none",
+        "ring": "vermilion 1.2",
+        "glyph": "vermilion 3.2px 원 하나 + 작은 점 두 개",
+        "extra": "동물 그림 대신 추상화하지 말고 월 모티프에 작은 동물 실루엣(2~3 스트로크)",
+        "label_kr": "열끗",
+        "label_en": "Yeol-kkeut"
+      },
+      "tti": {
+        "bg": "none",
+        "glyph": "세로 띠 3.2×16 (색: 홍단 vermilion / 청단 indigo / 초단 vermilion_soft / 비띠 sage 점선)",
+        "extra": "홍단·청단은 띠 위에 아주 작은 가로선 2줄로 '글씨 있음'을 암시",
+        "label_kr": "띠",
+        "label_en": "Tti"
+      },
+      "pi": {
+        "bg": "none",
+        "glyph": "작은 잎 모양 2.5×4 (ink_soft 또는 sage) 1개",
+        "extra": "쌍피는 잎 2개 나란히 + gold_deep 점 하나(두 배 표시)",
+        "label_kr": "피",
+        "label_en": "Pi"
+      }
+    },
+    "ribbon_colors": {
+      "hongdan": {
+        "hex": "#c14a3a",
+        "label_kr": "홍단(1·2·3월)",
+        "label_en": "Hongdan (Jan–Mar)"
+      },
+      "cheongdan": {
+        "hex": "#2c6a94",
+        "label_kr": "청단(6·9·10월)",
+        "label_en": "Cheongdan (Jun, Sep, Oct)"
+      },
+      "chodan": {
+        "hex": "#d98b7c",
+        "label_kr": "초단(4·5·7월, 글씨 없음)",
+        "label_en": "Chodan (Apr, May, Jul; plain)"
+      },
+      "bitti": {
+        "hex": "#7d9b84",
+        "label_kr": "비띠(12월, 어느 단에도 들지 않음 — UI 구분색)",
+        "label_en": "Bi ribbon (Dec; joins no set — UI distinction colour)"
+      }
+    },
+    "month_motifs": [
+      {
+        "month": 1,
+        "key": "pine",
+        "motif_kr": "소나무·학·해",
+        "motif_en": "Pine, crane, sun",
+        "geometry_kr": "세로 줄기 하나 + 위로 뻗은 짧은 잎 선 9개(3단 삼각), 오른쪽 위 원 하나(해, gold_light), 가는 곡선 두 개(학 날개).",
+        "geometry_en": "One vertical trunk with 9 short needle strokes in three tiers, a gold_light sun circle upper right and two thin wing arcs for the crane.",
+        "accent": "pine"
+      },
+      {
+        "month": 2,
+        "key": "plum",
+        "motif_kr": "매화·꾀꼬리",
+        "motif_en": "Plum, warbler",
+        "geometry_kr": "원 5개를 도는 꽃 하나(매화), 꺾은 직선 가지, 위에 작은 점 하나·짧은 선(새).",
+        "geometry_en": "One five-circle blossom, an angular branch line and a dot with a short stroke for the bird.",
+        "accent": "plum"
+      },
+      {
+        "month": 3,
+        "key": "cherry",
+        "motif_kr": "벚꽃·장막",
+        "motif_en": "Cherry blossom, curtain",
+        "geometry_kr": "끝이 살짝 오목한 꽃잎 5장(수학 원 다섯 + 작은 홈), 아래에 가로 사각형 띠(장막, gold).",
+        "geometry_en": "Five slightly notched petals and a low horizontal curtain bar in gold.",
+        "accent": "vermilion_soft"
+      },
+      {
+        "month": 4,
+        "key": "wisteria",
+        "motif_kr": "등나무·두견새",
+        "motif_en": "Wisteria, cuckoo",
+        "geometry_kr": "곡선 줄기에서 아래로 흘러내리는 작은 원 7~9개(포도 모양), 옆에 짧은 V 두 개(새).",
+        "geometry_en": "A curved stem dropping 7–9 small circles like a hanging cluster, with two short V strokes for the bird.",
+        "accent": "plum"
+      },
+      {
+        "month": 5,
+        "key": "iris",
+        "motif_kr": "제비붓꽃·지그재그 다리",
+        "motif_en": "Iris, zigzag bridge",
+        "geometry_kr": "뾰족한 잎 세 장(세로 삼각), 아래 가로 지그재그 선 네 마디(야츠하시).",
+        "geometry_en": "Three pointed upright leaves and a four-step zigzag line below for the bridge.",
+        "accent": "indigo"
+      },
+      {
+        "month": 6,
+        "key": "peony",
+        "motif_kr": "모란·나비",
+        "motif_en": "Peony, butterflies",
+        "geometry_kr": "큰 원에 반원 꽃잎 층 두 겹, 좌우에 작은 날개 두 쌍(나비).",
+        "geometry_en": "A large circle with two layers of petal arcs and two small wing pairs for butterflies.",
+        "accent": "vermilion"
+      },
+      {
+        "month": 7,
+        "key": "bushclover_red",
+        "motif_kr": "홍싸리·멧돼지",
+        "motif_en": "Bush clover, boar",
+        "geometry_kr": "뻗은 가지 세 갈래에 작은 점 꽃, 아래 짧은 등 곡선 하나(멧돼지).",
+        "geometry_en": "Three spreading twigs with dot flowers and a short arched back line for the boar.",
+        "accent": "vermilion"
+      },
+      {
+        "month": 8,
+        "key": "moon",
+        "motif_kr": "보름달·억새·기러기",
+        "motif_en": "Full moon, silver grass, geese",
+        "geometry_kr": "겹 원(달: moon_glow + gold_light), 아래 사선 풀 6개, 위 V자 세 개(기러기).",
+        "geometry_en": "Layered moon circles (moon_glow + gold_light), six slanted grass strokes and three V marks for geese.",
+        "accent": "gold_light"
+      },
+      {
+        "month": 9,
+        "key": "chrysanthemum",
+        "motif_kr": "국화·술잔",
+        "motif_en": "Chrysanthemum, sake cup",
+        "geometry_kr": "동심원 2겹 + 방사선 12개(국화), 아래 작은 사각 컵 하나(술잔).",
+        "geometry_en": "Two concentric circles with 12 radial strokes and a small square cup below.",
+        "accent": "gold_deep"
+      },
+      {
+        "month": 10,
+        "key": "maple",
+        "motif_kr": "단풍·사슴",
+        "motif_en": "Maple, deer",
+        "geometry_kr": "삼각 5개를 합친 단풍 잎 하나, 뾰족한 귀 두 개의 머리 실루엣(사슴).",
+        "geometry_en": "A maple leaf built from five triangles and a head silhouette with two pointed ears for the deer.",
+        "accent": "vermilion"
+      },
+      {
+        "month": 11,
+        "key": "paulownia",
+        "motif_kr": "오동잎·봉황",
+        "motif_en": "Paulownia, phoenix",
+        "geometry_kr": "넓은 타원 잎 세 장을 위로 펼치고, 두 날개 곡선과 꼬리 세 선(봉황).",
+        "geometry_en": "Three broad oval leaves fanned upward and two wing arcs with three tail strokes for the phoenix.",
+        "accent": "gold"
+      },
+      {
+        "month": 12,
+        "key": "willow_rain",
+        "motif_kr": "버드나무·비·제비",
+        "motif_en": "Willow, rain, swallow",
+        "geometry_kr": "늘어지는 곡선 세 줄(버들), 짧은 사선 빗금 7개, 반원 우산 하나, 가는 V 하나(제비).",
+        "geometry_en": "Three drooping willow curves, seven short rain slashes, a half-circle umbrella and a thin V for the swallow.",
+        "accent": "indigo_deep"
+      }
+    ],
+    "do": [
+      "모든 그림은 120×180 그리드 안의 원·선·삼각형·사각형으로 직접 그린다(original geometry).",
+      "선 굵기 3단계(0.5 / 1.2 / 1.8)만 사용하고, 카드당 색은 5개 이하로 제한한다.",
+      "달 도장(인주 사각형 + 월 숫자)과 하단 등급 배지로 패를 즉시 알아볼 수 있게 한다.",
+      "본문 글자는 paper_base 대비 4.5:1 이상인 ink·ink_soft·vermilion_deep·gold_deep만 쓴다.",
+      "다크 모드 변형에서는 바탕 #1d1914, 선 #f3ecdd, 금 #d4ad5a로 반전한다."
+    ],
+    "do_en": [
+      "Draw every picture from scratch with circles, lines, triangles and rectangles inside the 120×180 grid.",
+      "Use only three stroke weights (0.5 / 1.2 / 1.8) and no more than five colours per card.",
+      "Keep the month seal (vermilion square + numeral) and the bottom rank badge so cards are readable at a glance.",
+      "Body text uses only ink, ink_soft, vermilion_deep or gold_deep — all 4.5:1 or better on paper_base.",
+      "Dark variant: ground #1d1914, lines #f3ecdd, gold #d4ad5a."
+    ],
+    "dont": [
+      "화투 제조사(닌텐도 등)의 실제 도안이나 Wikimedia Commons의 CC BY-SA 4.0 화투 SVG(Spenĉjo·Marcus Richert·Louie Mantia Jr. 원작)를 그대로 넣지 않는다 — 쓰려면 저작자 표시·동일조건변경허락(ShareAlike) 의무가 앱 전체에 번진다.",
+      "일본어 문구(あかよろし·みよしの)나 하나후다의 인물 복식을 넣지 않는다. 한국 화투의 '홍단·청단' 글자와 광(光) 표시를 따른다.",
+      "사진 질감·붓 번짐·그라데이션 남발로 '화려한 도박 이미지'를 만들지 않는다.",
+      "패 그림으로 실제 돈·점수·베팅을 연상시키는 칩·동전·판돈 그래픽을 두지 않는다."
+    ],
+    "dont_en": [
+      "Do not embed manufacturer artwork (e.g. Nintendo) or the Wikimedia Commons CC BY-SA 4.0 hwatu SVGs (Spenĉjo, based on Marcus Richert / Louie Mantia Jr.) — attribution and ShareAlike would bind the whole app.",
+      "No Japanese lettering (あかよろし, みよしの) or hanafuda costume figures; follow Korean hwatu marks such as 光 and 홍단·청단.",
+      "No photo texture, ink bleed or heavy gradients that read as a flashy gambling aesthetic.",
+      "No chips, coins or pot graphics that imply betting or real money."
+    ],
+    "dark_variant": {
+      "ground": "#1d1914",
+      "card": "#26211a",
+      "line": "#f3ecdd",
+      "ink": "#f3ecdd",
+      "ink_soft": "#b8ad99",
+      "gold": "#d4ad5a",
+      "gold_deep": "#c89b46",
+      "vermilion": "#e0705f",
+      "pine": "#7d9b84",
+      "indigo": "#7fb0d4"
+    },
+    "wireframe_ref": {
+      "ko": "기존 index.html 타로 카드(.tcard 등) 옆에 같은 비율의 카드 래퍼를 두고, 백을 카드 앞/뒤 회전으로 뒤집는 CSS는 그대로 재사용할 수 있다.",
+      "en": "Place a same-ratio wrapper next to the existing tarot cards; reuse the flip CSS."
+    }
+  },
+  "sources": [
+    {
+      "id": "encykorea_hwatu",
+      "title": "화투(花鬪) — 한국민족문화대백과사전",
+      "publisher": "한국학중앙연구원",
+      "author": "김성배 (1995, 최종수정 2022-10-31)",
+      "date": null,
+      "url": "https://encykorea.aks.ac.kr/Article/E0064919",
+      "type": "encyclopedia",
+      "reliability": "public_encyclopedia",
+      "accessed": "2026-12-29",
+      "used_for": [
+        "48장 구성",
+        "12달 화초",
+        "광 위치",
+        "3단 3약",
+        "재수보기·운수떼기",
+        "유래"
+      ]
+    },
+    {
+      "id": "encykorea_hwatu_taryeong",
+      "title": "화투타령(花鬪打令) — 한국민족문화대백과사전",
+      "publisher": "한국학중앙연구원",
+      "author": "정동화 (1995, 최종수정 2023-02-07)",
+      "date": null,
+      "url": "https://encykorea.aks.ac.kr/Article/E0064920",
+      "type": "encyclopedia",
+      "reliability": "public_encyclopedia",
+      "accessed": "2026-12-29",
+      "used_for": [
+        "달별 화투타령 사설",
+        "월령체 민요"
+      ]
+    },
+    {
+      "id": "folkency_nfm_hwatu",
+      "title": "화투 — 한국민속대백과사전(한국민속예술사전)",
+      "publisher": "국립민속박물관",
+      "author": "조정현",
+      "date": null,
+      "url": "https://folkency.nfm.go.kr/topic/detail/1648",
+      "type": "encyclopedia",
+      "reliability": "public_encyclopedia",
+      "accessed": "2026-12-29",
+      "used_for": [
+        "유래",
+        "한국식 현지화(1950년대)",
+        "하나후다 차이",
+        "화투타령 가사",
+        "재수띠기·운수띠기"
+      ]
+    },
+    {
+      "id": "folkency_nfm_seasonal_hwatu",
+      "title": "화투 — 한국민속대백과사전(한국세시풍속사전)",
+      "publisher": "국립민속박물관",
+      "author": "한양명",
+      "date": null,
+      "url": "https://folkency.nfm.go.kr/topic/detail/5295",
+      "type": "encyclopedia",
+      "reliability": "public_encyclopedia",
+      "accessed": "2026-12-29",
+      "used_for": [
+        "정월 세시풍속",
+        "자족적 놀이(재수떼기)",
+        "영문 명칭"
+      ]
+    },
+    {
+      "id": "folkency_nfm_en_hwatu",
+      "title": "Flower Card Game — Encyclopedia of Korean Folk Culture (EN)",
+      "publisher": "National Folk Museum of Korea",
+      "author": "Han Yangmyung",
+      "date": null,
+      "url": "https://folkency.nfm.go.kr/en/topic/detail/5295",
+      "type": "encyclopedia",
+      "reliability": "public_encyclopedia",
+      "accessed": "2026-12-29",
+      "used_for": [
+        "영문 명칭·설명",
+        "12달 구성"
+      ]
+    },
+    {
+      "id": "folkency_nfm_hwatu_taryeong",
+      "title": "화투타령 — 한국민속대백과사전",
+      "publisher": "국립민속박물관",
+      "author": "박성석",
+      "date": null,
+      "url": "https://folkency.nfm.go.kr/topic/%ED%99%94%ED%88%AC%ED%83%80%EB%A0%B9",
+      "type": "encyclopedia",
+      "reliability": "public_encyclopedia",
+      "accessed": "2026-12-29",
+      "used_for": [
+        "화투타령 사설(경남 밀양)",
+        "월령체 해설"
+      ]
+    },
+    {
+      "id": "khan_2016_hwatu",
+      "title": "[한국이 모르는 일본] (4) 화투의 탄생 — 경향신문",
+      "publisher": "경향신문",
+      "author": "김시덕",
+      "date": "2016-06-17",
+      "url": "https://www.khan.co.kr/article/201606172132005",
+      "type": "news",
+      "reliability": "news",
+      "accessed": "2026-12-29",
+      "used_for": [
+        "하나후다 기원(1791 금지령)",
+        "한국 화투 변형(홍단·청단 글씨)",
+        "11·12월 순서"
+      ]
+    },
+    {
+      "id": "joongang_2007_hwatu",
+      "title": "하나후다, 화투, 그리고 이완용…48장 '동양화의 내력' — 중앙일보",
+      "publisher": "중앙일보",
+      "author": null,
+      "date": "2007-09-23",
+      "url": "https://www.joongang.co.kr/article/2893458",
+      "type": "news",
+      "reliability": "news",
+      "accessed": "2026-12-29",
+      "used_for": [
+        "전래 시기(1894설)",
+        "우키요에 판화",
+        "조선통신사 수투"
+      ]
+    },
+    {
+      "id": "kisti_thesis_kwon2011",
+      "title": "하나후다와 화투에 투영된 문화기호의 구조적 연구 (박사학위논문)",
+      "publisher": "전북대학교 대학원 / KISTI ScienceON",
+      "author": "권현주",
+      "date": "2011",
+      "url": "https://scienceon.kisti.re.kr/srch/selectPORSrchArticle.do?cn=DIKO0012331464",
+      "type": "academic",
+      "reliability": "academic",
+      "accessed": "2026-12-29",
+      "used_for": [
+        "하나후다 도안 형성사",
+        "한국 화투의 문화기호 해석"
+      ]
+    },
+    {
+      "id": "kerd_noh2018",
+      "title": "한국에 있어서 화투의 전래와 변용 — 일어일문학 제80호",
+      "publisher": "한국일어일문학회 / KERD",
+      "author": "노성환",
+      "date": "2018",
+      "url": "https://www.kerd.co.kr/papers/UYCnxWkwN3uS",
+      "type": "academic",
+      "reliability": "academic",
+      "accessed": "2026-12-29",
+      "used_for": [
+        "화투 전래·변용",
+        "투전과의 관계"
+      ]
+    },
+    {
+      "id": "nfm_blog_2014",
+      "title": "<타짜>를 웃고 울리는 패 - 화투 이야기 — 국립민속박물관 공식블로그",
+      "publisher": "국립민속박물관",
+      "author": null,
+      "date": "2014-09-02",
+      "url": "https://m.blog.naver.com/tnfmk/220111163723",
+      "type": "encyclopedia",
+      "reliability": "public_encyclopedia",
+      "accessed": "2026-12-29",
+      "used_for": [
+        "화투 기원설",
+        "민화투·육백·섯다 등 놀이 종류"
+      ]
+    },
+    {
+      "id": "nongmin_2014",
+      "title": "운세보는 법, 이런것도 있다 — 농민신문",
+      "publisher": "농민신문",
+      "author": "강건우",
+      "date": "2014-01-06",
+      "url": "https://www.nongmin.com/article/20140106048100",
+      "type": "news",
+      "reliability": "news",
+      "accessed": "2026-12-29",
+      "used_for": [
+        "화투점(재수보기·운수띠기) 방식",
+        "3월 벚꽃=산책·여행, 9월 국화=술자리"
+      ]
+    },
+    {
+      "id": "opendict_hwatujeom",
+      "title": "화투점 — 국립국어원 우리말샘",
+      "publisher": "국립국어원",
+      "author": null,
+      "date": null,
+      "url": "https://opendict.korean.go.kr/search/searchResult?query=%ED%99%94%ED%88%AC%EC%A0%90",
+      "type": "dictionary",
+      "reliability": "dictionary",
+      "accessed": "2026-12-29",
+      "used_for": [
+        "화투점 정의: 화투장의 짝을 맞추어 운세를 알아보는 일"
+      ]
+    },
+    {
+      "id": "grandculture_gimcheon",
+      "title": "세시 풍속 — 디지털김천문화대전",
+      "publisher": "한국학중앙연구원",
+      "author": null,
+      "date": null,
+      "url": "https://www.grandculture.net/gimcheon/toc/GC03201608",
+      "type": "folk_archive",
+      "reliability": "regional_encyclopedia",
+      "accessed": "2026-12-29",
+      "used_for": [
+        "정초 운수 점(토정비결·윷점·화투점)"
+      ]
+    },
+    {
+      "id": "grandculture_yeosu_hwatu",
+      "title": "화투 타령 — 디지털여수문화대전",
+      "publisher": "한국학중앙연구원",
+      "author": "김준옥",
+      "date": null,
+      "url": "https://yeosu.grandculture.net/yeosu/toc/GC01301312",
+      "type": "folk_archive",
+      "reliability": "regional_encyclopedia",
+      "accessed": "2026-12-29",
+      "used_for": [
+        "화투타령 2종 사설"
+      ]
+    },
+    {
+      "id": "grandculture_uiseong_hwatu",
+      "title": "화투 타령 — 디지털의성문화대전",
+      "publisher": "한국학중앙연구원",
+      "author": "권현주",
+      "date": null,
+      "url": "http://www.grandculture.net/uiseong/toc/GC05201719",
+      "type": "folk_archive",
+      "reliability": "regional_encyclopedia",
+      "accessed": "2026-12-29",
+      "used_for": [
+        "화투타령 사설(경북 의성)"
+      ]
+    },
+    {
+      "id": "grandculture_changwon_hwatu",
+      "title": "화투 타령 — 디지털창원문화대전",
+      "publisher": "한국학중앙연구원",
+      "author": null,
+      "date": null,
+      "url": "https://changwon.grandculture.net/changwon/toc/GC02211023",
+      "type": "folk_archive",
+      "reliability": "regional_encyclopedia",
+      "accessed": "2026-12-29",
+      "used_for": [
+        "화투타령 사설(경남 창원)"
+      ]
+    },
+    {
+      "id": "grandculture_goheung_hwatu",
+      "title": "화투 노래 — 디지털고흥문화대전",
+      "publisher": "한국학중앙연구원",
+      "author": "하미순",
+      "date": null,
+      "url": "http://www.grandculture.net/goheung/toc/GC10101285",
+      "type": "folk_archive",
+      "reliability": "regional_encyclopedia",
+      "accessed": "2026-12-29",
+      "used_for": [
+        "화투 타령·화투 노래 사설",
+        "재수띠기 언급"
+      ]
+    },
+    {
+      "id": "okpedia_hwatu_nori",
+      "title": "화투 놀이 — 세계한민족문화대전",
+      "publisher": "한국학중앙연구원",
+      "author": null,
+      "date": null,
+      "url": "https://www.okpedia.kr/Contents/ContentsView?contentsId=GC05307615",
+      "type": "folk_archive",
+      "reliability": "regional_encyclopedia",
+      "accessed": "2026-12-29",
+      "used_for": [
+        "민화투 약·단 규칙(초약·풍약·비약 20점, 청단·홍단 30점)",
+        "정초 패떼기"
+      ]
+    },
+    {
+      "id": "wiki_ko_hwatu",
+      "title": "화투 — 위키백과 (한국어)",
+      "publisher": "Wikimedia Foundation",
+      "author": null,
+      "date": null,
+      "url": "https://ko.wikipedia.org/wiki/%ED%99%94%ED%88%AC",
+      "type": "encyclopedia",
+      "reliability": "community_encyclopedia",
+      "accessed": "2026-12-29",
+      "used_for": [
+        "12달 패 표(피·쌍피·단·끗·광)",
+        "월별 그림 설명",
+        "화투점 정의"
+      ]
+    },
+    {
+      "id": "namu_hwatu_pae",
+      "title": "화투/패 — 나무위키",
+      "publisher": "나무위키",
+      "author": null,
+      "date": null,
+      "url": "https://namu.wiki/w/%ED%99%94%ED%88%AC/%ED%8C%A8",
+      "type": "encyclopedia",
+      "reliability": "community_encyclopedia",
+      "accessed": "2026-12-29",
+      "used_for": [
+        "48장 세부 그림(9월 국진 쌍피 겸용, 11·12월 쌍피)",
+        "한국·일본 월 순서 차이"
+      ]
+    },
+    {
+      "id": "idomin_2007",
+      "title": "화투 속 사계절 변화가 보인다 — 경남도민일보",
+      "publisher": "경남도민일보",
+      "author": "위성욱",
+      "date": "2007-06-07",
+      "url": "https://www.idomin.com/news/articleView.html?idxno=221074",
+      "type": "news",
+      "reliability": "news",
+      "accessed": "2026-12-29",
+      "used_for": [
+        "월별 식물의 일본 세시풍속 배경",
+        "국화 '壽'자·중양절",
+        "11월 오동 '똥' 유래"
+      ]
+    },
+    {
+      "id": "hangame_gostop_card_names",
+      "title": "고스톱 게임방법 — 각 패의 명칭·광·열끗·띠·피",
+      "publisher": "한게임 고스톱",
+      "author": null,
+      "date": null,
+      "url": "https://hangame-images.toastoven.net/hangame/pc/gostop/introduce/html/ssgostop/guide_ssgostop03_04.html",
+      "type": "game_guide",
+      "reliability": "service_reference",
+      "accessed": "2026-12-29",
+      "used_for": [
+        "등급 정의(광 5장, 열끗 9장, 띠 10장, 피 24장)",
+        "3광·4광·오광·고도리·단 점수"
+      ]
+    },
+    {
+      "id": "hangame_matgo_jokbo",
+      "title": "신맞고 게임방법 — 족보",
+      "publisher": "한게임 신맞고",
+      "author": null,
+      "date": null,
+      "url": "https://hangame-images.toastoven.net/hangame/pc/gostop/introduce/html/msduelgo/guide_msduelgo04_05.html",
+      "type": "game_guide",
+      "reliability": "service_reference",
+      "accessed": "2026-12-29",
+      "used_for": [
+        "족보 점수(3광 3점·비광 2점·오광 15점·고도리 5점·단 3점·멍따)"
+      ]
+    },
+    {
+      "id": "baobtree_gostop_score",
+      "title": "고스톱 점수 계산표 — 게임나무",
+      "publisher": "게임나무",
+      "author": null,
+      "date": null,
+      "url": "https://game.baobtree.com/ko/guide/gostop-score/",
+      "type": "game_guide",
+      "reliability": "service_reference",
+      "accessed": "2026-12-29",
+      "used_for": [
+        "점수표 교차 확인(3광·4광·오광·고도리·홍단·청단·초단)"
+      ]
+    },
+    {
+      "id": "bien_hwawol_rules",
+      "title": "게임 규칙 — 화월회관",
+      "publisher": "화월회관",
+      "author": null,
+      "date": null,
+      "url": "https://gostop.bien.ltd/rules",
+      "type": "game_guide",
+      "reliability": "service_reference",
+      "accessed": "2026-12-29",
+      "used_for": [
+        "비광 포함 3광 2점, 띠·피 점수, 국진 쌍피 겸용"
+      ]
+    },
+    {
+      "id": "kawu_rules",
+      "title": "고스톱 규칙 — kawu",
+      "publisher": "kawu",
+      "author": null,
+      "date": null,
+      "url": "https://kawu.com/ko/gostop/rules",
+      "type": "game_guide",
+      "reliability": "service_reference",
+      "accessed": "2026-12-29",
+      "used_for": [
+        "등급별 카드 목록",
+        "쌍피 위치(11월·12월)",
+        "홍단·청단·초단·비띠"
+      ]
+    },
+    {
+      "id": "moamoang_gostop",
+      "title": "맞고 룰·고스톱 점수 계산 — moamoang",
+      "publisher": "moamoang",
+      "author": null,
+      "date": null,
+      "url": "https://moamoang.co.kr/gostop-rules/",
+      "type": "game_guide",
+      "reliability": "service_reference",
+      "accessed": "2026-12-29",
+      "used_for": [
+        "월별 4장 구성 표(1~12월)",
+        "족보 점수"
+      ]
+    },
+    {
+      "id": "warmissue_minhwatu",
+      "title": "민화투 치는법 2명 3명 4명 5명 점수계산부터 룰",
+      "publisher": "playcard.warmissue.com",
+      "author": null,
+      "date": "2024-09-17",
+      "url": "https://playcard.warmissue.com/2024/09/minhwatu-rules.html",
+      "type": "game_guide",
+      "reliability": "service_reference",
+      "accessed": "2026-12-29",
+      "used_for": [
+        "민화투 점수(광 20·열끗 10·띠 5·피 0)",
+        "초약·풍약·비약·단"
+      ]
+    },
+    {
+      "id": "gukbap_minhwatu",
+      "title": "민화투 점수표·약값 자동 계산 — 국밥툴즈",
+      "publisher": "국밥툴즈",
+      "author": null,
+      "date": null,
+      "url": "https://gukbap-tools.com/minhwatu",
+      "type": "game_guide",
+      "reliability": "service_reference",
+      "accessed": "2026-12-29",
+      "used_for": [
+        "약값 20점·단 30점",
+        "본(인원별 기준점)",
+        "초단·비띠 구분"
+      ]
+    },
+    {
+      "id": "unsenori_play",
+      "title": "화투점 보는 법 — 재수떼기로 화투 운세 치는 순서",
+      "publisher": "화투 재수떼기 (unsenori.com)",
+      "author": null,
+      "date": null,
+      "url": "https://unsenori.com/g/play/",
+      "type": "community_reference",
+      "reliability": "practice_reference",
+      "accessed": "2026-12-29",
+      "used_for": [
+        "재수떼기 절차(4기둥×5장, 28장 손패)",
+        "4장 모인 달 읽기",
+        "하루 한 번 규칙"
+      ]
+    },
+    {
+      "id": "unsenori_origin",
+      "title": "화투의 유래 — 화투점은 어디서 왔나",
+      "publisher": "화투 재수떼기 (unsenori.com)",
+      "author": null,
+      "date": null,
+      "url": "https://unsenori.com/g/origin/",
+      "type": "community_reference",
+      "reliability": "practice_reference",
+      "accessed": "2026-12-29",
+      "used_for": [
+        "유래 서술 교차 확인"
+      ]
+    },
+    {
+      "id": "sajuguide_hwatu",
+      "title": "화투점 보는 법｜운수 떼기 순서와 1~12월 패 뜻",
+      "publisher": "사주가이드",
+      "author": null,
+      "date": "2026-12-05",
+      "url": "https://sajuguide.com/ko/saju-in-korea/hwatu-fortune-telling/",
+      "type": "community_reference",
+      "reliability": "practice_reference",
+      "accessed": "2026-12-29",
+      "used_for": [
+        "12달 민간 풀이표·집안별 차이",
+        "유래 연표",
+        "화투점·타로·사주 비교"
+      ]
+    },
+    {
+      "id": "dvbeetle_hwatu",
+      "title": "화투점 보기 · 오늘의 화투 운세",
+      "publisher": "blog.dvbeetle.com",
+      "author": null,
+      "date": null,
+      "url": "https://blog.dvbeetle.com/utility/hwatu-fortune/",
+      "type": "community_reference",
+      "reliability": "practice_reference",
+      "accessed": "2026-12-29",
+      "used_for": [
+        "12달 뜻 표(소식·님·나들이·구설·국수·기쁨·횡재·달밤·술·근심·돈·손님)",
+        "4더미 5장 재수떼기 변형"
+      ]
+    },
+    {
+      "id": "58dogs_hwatu",
+      "title": "화투점 보는 법, 패 해석까지 — 48장이 건네는 말을 읽는 법",
+      "publisher": "58dogs.com",
+      "author": null,
+      "date": "2026-03-20",
+      "url": "https://58dogs.com/%ED%99%94%ED%88%AC%EC%A0%90-%EB%B3%B4%EB%8A%94-%EB%B2%95-%ED%8C%A8-%ED%95%B4%EC%84%9D%EA%B9%8C%EC%A7%80-48%EC%9E%A5%EC%9D%B4-%EA%B1%B4%EB%84%A4%EB%8A%94-%EB%A7%90%EC%9D%84-%EC%9D%BD%EB%8A%94/",
+      "type": "community_reference",
+      "reliability": "practice_reference",
+      "accessed": "2026-12-29",
+      "used_for": [
+        "등급별 점술 의미(광·열끗·띠·피)",
+        "패 조합 해석 방향",
+        "홍단·청단·초단 색 해석"
+      ]
+    },
+    {
+      "id": "koangsan_hwatu",
+      "title": "화투점 집에서 혼자 보는 방법 — 48장 속에 담긴 열두 달의 이야기",
+      "publisher": "koangsan.com",
+      "author": null,
+      "date": "2026-03-20",
+      "url": "https://www.koangsan.com/2026/03/48.html",
+      "type": "community_reference",
+      "reliability": "practice_reference",
+      "accessed": "2026-12-29",
+      "used_for": [
+        "혼자 보는 3가지 방법(1장·3장·짝맞추기)",
+        "주의사항(반복 금지)"
+      ]
+    },
+    {
+      "id": "useful_trivia_hwatu",
+      "title": "화투, 화투패 유래와 월별 의미, 고스톱 그림 설명",
+      "publisher": "유용하기만한 잡학사전",
+      "author": null,
+      "date": "2024-01-05",
+      "url": "https://useful-trivia-dic.com/%ED%99%94%ED%88%AC-%ED%99%94%ED%88%AC%ED%8C%A8-%EC%9C%A0%EB%9E%98%EC%99%80-%EC%9B%94%EB%B3%84-%EC%9D%98%EB%AF%B8-%EA%B3%A0%EC%8A%A4%ED%86%B1-%EA%B7%B8%EB%A6%BC-%EC%84%A4%EB%AA%85/",
+      "type": "community_reference",
+      "reliability": "practice_reference",
+      "accessed": "2026-12-29",
+      "used_for": [
+        "월별 그림의 일본 시가·세시 배경(2월 매화, 7월 멧돼지, 10월 사슴, 12월 도후)"
+      ]
+    },
+    {
+      "id": "healingmatgo_hwatu48",
+      "title": "화투 48장의 역사와 구성 — 12달 × 4장, 광·열끗·띠·피",
+      "publisher": "힐링맞고",
+      "author": null,
+      "date": "2025-12-07",
+      "url": "https://healingmatgo.com/?p=26765",
+      "type": "community_reference",
+      "reliability": "practice_reference",
+      "accessed": "2026-12-29",
+      "used_for": [
+        "12달 그림 한눈에 보기 표"
+      ]
+    },
+    {
+      "id": "hwatu365_score",
+      "title": "고스톱 점수 계산법 총정리 — 화투365",
+      "publisher": "화투365",
+      "author": null,
+      "date": null,
+      "url": "https://hwatu365.hisoyul.com/gostop-score-calculation.html",
+      "type": "game_guide",
+      "reliability": "service_reference",
+      "accessed": "2026-12-29",
+      "used_for": [
+        "점수표 교차 확인"
+      ]
+    },
+    {
+      "id": "todayon_hwatu",
+      "title": "화투점 — 화투 48장으로 보는 오늘의 운세 | 오늘온",
+      "publisher": "오늘온",
+      "author": null,
+      "date": null,
+      "url": "https://todayon.kr/guide/hwatu",
+      "type": "community_reference",
+      "reliability": "practice_reference",
+      "accessed": "2026-12-29",
+      "used_for": [
+        "현대 서비스의 화투점 문법(같은 날 같은 패, 간편 세 장)"
+      ]
+    },
+    {
+      "id": "dhoh9314_hwatu",
+      "title": "화투 운세떼기 (4장 카드 선택)",
+      "publisher": "dhoh9314.github.io",
+      "author": null,
+      "date": null,
+      "url": "https://dhoh9314.github.io/hwatu-fortune/",
+      "type": "community_reference",
+      "reliability": "practice_reference",
+      "accessed": "2026-12-29",
+      "used_for": [
+        "4장 선택형 화투 운세 UX 사례"
+      ]
+    },
+    {
+      "id": "iptnews_hwatu",
+      "title": "화투놀이, '도박의 전통인가, 놀이의 전통인가' — 평택신문",
+      "publisher": "평택신문",
+      "author": null,
+      "date": "2022-02-11",
+      "url": "http://www.iptnews.kr/news/articleView.html?idxno=20200",
+      "type": "news",
+      "reliability": "news",
+      "accessed": "2026-12-29",
+      "used_for": [
+        "재수띠기·운수띠기 점풍 성격",
+        "민속놀이로서의 가치"
+      ]
+    },
+    {
+      "id": "canee_license",
+      "title": "라이선스 — 하루 꽃패 (화투 SVG 출처·CC BY-SA 4.0 안내)",
+      "publisher": "하루 꽃패·이낙스튜디오",
+      "author": null,
+      "date": "2026-10-16",
+      "url": "https://canee.kr/hwatu/license.html",
+      "type": "artwork_license",
+      "reliability": "license_reference",
+      "accessed": "2026-12-29",
+      "used_for": [
+        "화투 그림 저작권 주의(CC BY-SA 4.0, 저작자 표시·ShareAlike 의무)"
+      ]
+    },
+    {
+      "id": "wikimedia_svg_hwatu",
+      "title": "Category:SVG Hwatu — Wikimedia Commons",
+      "publisher": "Wikimedia Commons",
+      "author": null,
+      "date": null,
+      "url": "https://commons.wikimedia.org/wiki/Category:SVG_Hwatu",
+      "type": "artwork_license",
+      "reliability": "license_reference",
+      "accessed": "2026-12-29",
+      "used_for": [
+        "오픈 라이선스 화투 SVG 존재와 라이선스 조건 확인"
+      ]
+    }
+  ],
+  "integration_notes": {
+    "suggested_public_path": "/data/hwatu-db.json (배포 시 index.html과 같은 출처. research/ 폴더는 .vercelignore 처리 권장)",
+    "current_file_location": "work/fate-zlbu/research/hwatu-db.json (조사 단계 보관)",
+    "existing_ui_keys_to_rename": {
+      "ko": "index.html i18n의 'tarot.title'(현재 '타로 · 점괘카드'), 'tarot.desc', 'tarot.sub.one', 'tarot.sub.three' 문구를 '타로 · 화투점' 계열로 교체",
+      "en": "Replace the tarot.* i18n strings such as 'Tarot · Cards' with the hwatu naming.",
+      "note": "이 작업에서는 index.html을 수정하지 않았다. 변경은 담당 작업(fatelens 로그인·배포)에서 수행."
+    },
+    "tarot_data_shape_reference": "index.html의 TAROT 배열은 {id, num, sym, mood, ko:{name, en, up, rev}, en:{...}} 형태 — 화투 카드는 cards[].id(문자열), month, rank, short_meaning_kr/en, detail_kr/en으로 매핑하면 기존 카드 뒤집기 UI를 재사용할 수 있다.",
+    "frontend_reading_hint": {
+      "daily_pair": "spreads.daily_pair.interpretation_steps 순서대로 구현. 날짜 시드: mulberry32(hash(YYYYMMDD)).",
+      "lucky_4": "spreads.lucky_4.scoring.formula_kr. 각 자리는 positions[].month_field로 months[month-1] 필드를 읽고 등급 어조를 입힘.",
+      "combos": "combos[].condition.expr은 의사 코드. card_ids는 cards[].id와 정확히 일치."
+    }
+  }
+}

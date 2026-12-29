@@ -1,0 +1,4252 @@
+{
+  "schema_version": "1.1.0",
+  "id": "fatelens-dream-omen-db",
+  "title": "FateLens 「꿈·징조」 탭 DB — 꿈해몽 100항목 · 꿈별 행운 숫자 · 오늘의 컬러/숫자/방위 · 피해야 할 행동 12",
+  "updated_at": "2026-12-29",
+  "locale": "ko-KR",
+  "languages": [
+    "ko",
+    "en"
+  ],
+  "disclaimer": {
+    "ko": "꿈해몽·징조·행운 숫자·컬러·방위는 한국과 동아시아의 전승 상징과 민속 관행을 정리한 오락·참고용 콘텐츠입니다. 미래 예측·의학적 진단·투자 권유가 아니며, 추첨·투자·계약·이사의 결과를 보장하지 않습니다.",
+    "en": "Dream readings, omens, lucky numbers, colours and directions are entertainment and reference content drawing on Korean and East Asian traditional symbolism and folk custom. They are not prediction, medical diagnosis or investment advice, and guarantee no outcome in draws, investments, contracts or moves.",
+    "forbidden_claims": [
+      "로또·복권 당첨 보장 또는 확률 왜곡 표현",
+      "투자 수익 보장·특정 종목/물건 매수 권유",
+      "의학적 진단·치료 권유 또는 특정 질병 예측",
+      "특정인의 죽음·사고·불행을 단정하는 표현"
+    ],
+    "ui_label_suggestion": "전통 상징 기반 · 오락·참고용 (당첨·수익 보장 아님)"
+  },
+  "categories": {
+    "wealth": {
+      "label_kr": "재물",
+      "label_en": "Wealth",
+      "emoji": "💰",
+      "desc_kr": "돈·재물·수입·선물에 관한 상징",
+      "desc_en": "Symbols of money, wealth, income and gifts"
+    },
+    "love": {
+      "label_kr": "사랑·관계",
+      "label_en": "Love & ties",
+      "emoji": "💗",
+      "desc_kr": "연애·결혼·가족·인연에 관한 상징",
+      "desc_en": "Symbols of romance, marriage, family and bonds"
+    },
+    "career": {
+      "label_kr": "일·시험",
+      "label_en": "Work & study",
+      "emoji": "💼",
+      "desc_kr": "시험·승진·직장·계약에 관한 상징",
+      "desc_en": "Symbols of exams, promotion, work and contracts"
+    },
+    "health": {
+      "label_kr": "몸·생활",
+      "label_en": "Body & life",
+      "emoji": "🌿",
+      "desc_kr": "몸·생활 습관·기분에 관한 상징",
+      "desc_en": "Symbols of body, daily habits and mood"
+    },
+    "warning": {
+      "label_kr": "경고·주의",
+      "label_en": "Warning",
+      "emoji": "⚠️",
+      "desc_kr": "주의와 경계를 알려 주는 상징",
+      "desc_en": "Symbols that flag caution and boundaries"
+    },
+    "change": {
+      "label_kr": "변화·자연",
+      "label_en": "Change & nature",
+      "emoji": "🌱",
+      "desc_kr": "이동·자연·동물·새로운 시작에 관한 상징",
+      "desc_en": "Symbols of movement, nature, animals and new beginnings"
+    }
+  },
+  "omen_levels": {
+    "길몽": {
+      "en": "Auspicious",
+      "hint": "4~5점",
+      "desc_kr": "좋은 기운·기회·성취를 상징",
+      "desc_en": "Good energy, opportunity or achievement"
+    },
+    "반길반흉": {
+      "en": "Mixed",
+      "hint": "3점",
+      "desc_kr": "좋고 나쁜 면이 함께 있어 보는 각도가 중요",
+      "desc_en": "Both good and bad — the angle matters"
+    },
+    "흉몽": {
+      "en": "Ominous",
+      "hint": "1~2점",
+      "desc_kr": "주의·소모·경계를 알려 주는 상징",
+      "desc_en": "A signal of caution, drain or boundary"
+    }
+  },
+  "dreams": [
+    {
+      "id": "money",
+      "keywords_kr": [
+        "돈",
+        "현금",
+        "돈을 줍다",
+        "돈을 받다",
+        "돈이 굴러오다"
+      ],
+      "keywords_en": [
+        "money",
+        "cash",
+        "finding money"
+      ],
+      "category": "wealth",
+      "omen": "길몽",
+      "omen_en": "Auspicious",
+      "score": 5,
+      "title_kr": "돈을 줍거나 받는 꿈",
+      "title_en": "Finding or receiving money",
+      "meaning_kr": "전통 해석에서 돈은 애정·성과·기회의 상징입니다. 돈을 줍거나 받는 꿈은 뜻밖의 수입이나 도움, 좋은 소식이 들어온다는 신호로 읽습니다.",
+      "meaning_en": "In traditional reading money symbolises affection, achievement and opportunity; finding or receiving it signals unexpected income, help or good news.",
+      "advice_kr": "작은 기회도 기록해 두고, 들어온 소식에 차분히 응답해 보세요.",
+      "advice_en": "Note even small chances and respond calmly to the news that arrives.",
+      "lucky_numbers": [
+        1,
+        4,
+        6,
+        8,
+        9,
+        24
+      ]
+    },
+    {
+      "id": "cash_bundle",
+      "keywords_kr": [
+        "지폐",
+        "돈다발",
+        "돈이 쏟아지다",
+        "돈이 비 오듯"
+      ],
+      "keywords_en": [
+        "banknotes",
+        "wad of cash",
+        "money pouring down"
+      ],
+      "category": "wealth",
+      "omen": "길몽",
+      "omen_en": "Auspicious",
+      "score": 5,
+      "title_kr": "지폐가 쏟아지는 꿈",
+      "title_en": "Banknotes pouring down",
+      "meaning_kr": "지폐가 쏟아지는 꿈은 노력의 결실이나 큰 기회가 한꺼번에 찾아온다는 전승입니다. 들뜬 마음으로 무리한 지출을 하지 않도록 함께 경계합니다.",
+      "meaning_en": "Banknotes pouring down is read as the fruit of effort or a big chance arriving at once — paired with a warning against excited overspending.",
+      "advice_kr": "기회가 와도 조건과 계약을 꼼꼼히 확인하세요.",
+      "advice_en": "Even when the chance comes, check the terms and the contract closely.",
+      "lucky_numbers": [
+        4,
+        6,
+        9,
+        18,
+        24,
+        36
+      ]
+    },
+    {
+      "id": "gold",
+      "keywords_kr": [
+        "금",
+        "금괴",
+        "금반지 줍다",
+        "황금"
+      ],
+      "keywords_en": [
+        "gold",
+        "gold bar",
+        "gold ring"
+      ],
+      "category": "wealth",
+      "omen": "길몽",
+      "omen_en": "Auspicious",
+      "score": 5,
+      "title_kr": "금을 줍는 꿈",
+      "title_en": "Finding gold",
+      "meaning_kr": "금은 가치·성취·재물의 상징입니다. 금을 줍는 꿈은 성과나 값진 인정이 따라오는 길조로 읽습니다.",
+      "meaning_en": "Gold symbolises value, achievement and wealth; finding it is read as a good omen for results and valued recognition.",
+      "advice_kr": "값어치를 인정받을 일을 하나 골라 마무리해 보세요.",
+      "advice_en": "Pick one piece of work that deserves recognition and finish it.",
+      "lucky_numbers": [
+        4,
+        8,
+        9,
+        18,
+        24,
+        36
+      ]
+    },
+    {
+      "id": "treasure",
+      "keywords_kr": [
+        "보물",
+        "보물상자",
+        "보물을 찾다"
+      ],
+      "keywords_en": [
+        "treasure",
+        "treasure chest",
+        "finding treasure"
+      ],
+      "category": "wealth",
+      "omen": "길몽",
+      "omen_en": "Auspicious",
+      "score": 4,
+      "title_kr": "보물을 찾는 꿈",
+      "title_en": "Finding treasure",
+      "meaning_kr": "숨은 보물을 찾는 꿈은 오래 묻혀 있던 재능이나 기회를 되찾는다는 뜻입니다. 다만 욕심보다 발견의 기쁨에 초점을 두세요.",
+      "meaning_en": "Finding hidden treasure means recovering a long-buried talent or chance; keep the focus on the joy of discovery rather than greed.",
+      "advice_kr": "잊고 있던 재능·인연·자료를 한 번 뒤져 보세요.",
+      "advice_en": "Look through an old talent, contact or file you had forgotten.",
+      "lucky_numbers": [
+        3,
+        8,
+        9,
+        21,
+        27,
+        33
+      ]
+    },
+    {
+      "id": "wallet",
+      "keywords_kr": [
+        "지갑",
+        "지갑을 잃다",
+        "지갑을 줍다"
+      ],
+      "keywords_en": [
+        "wallet",
+        "losing a wallet",
+        "finding a wallet"
+      ],
+      "category": "wealth",
+      "omen": "반길반흉",
+      "omen_en": "Mixed",
+      "score": 3,
+      "title_kr": "지갑을 잃거나 줍는 꿈",
+      "title_en": "Losing or finding a wallet",
+      "meaning_kr": "지갑을 잃는 꿈은 지출 관리 소홀이나 소중한 것을 놓칠 수 있다는 신호, 줍는 꿈은 뜻밖의 이득을 뜻하는 전승입니다. 어느 쪽이든 '돈의 흐름'을 살피라는 메시지입니다.",
+      "meaning_en": "Losing a wallet signals careless spending or a risk of losing something precious; finding one means unexpected gain. Either way, it asks you to look at your cash flow.",
+      "advice_kr": "이번 주 카드·계좌 내역을 한 번 점검해 보세요.",
+      "advice_en": "Review this week's card and bank transactions once.",
+      "lucky_numbers": [
+        4,
+        6,
+        9,
+        16,
+        28
+      ]
+    },
+    {
+      "id": "pig",
+      "keywords_kr": [
+        "돼지",
+        "돼지가 안기다",
+        "돼지떼",
+        "돼지가 들어오다"
+      ],
+      "keywords_en": [
+        "pig",
+        "piglet",
+        "herd of pigs"
+      ],
+      "category": "wealth",
+      "omen": "길몽",
+      "omen_en": "Auspicious",
+      "score": 5,
+      "title_kr": "돼지를 보거나 안는 꿈",
+      "title_en": "Seeing or holding a pig",
+      "meaning_kr": "돼지는 다산·재물·풍요의 상징으로 전통 꿈해몽에서 대표적인 길몽입니다. 돼지를 안거나 돼지떼를 보면 재물과 사람이 모인다고 봅니다.",
+      "meaning_en": "The pig symbolises fertility, wealth and plenty — a classic auspicious dream. Holding a pig or seeing a herd is read as money and people gathering.",
+      "advice_kr": "들어온 기회를 성급히 거절하지 말고 차분히 키우세요.",
+      "advice_en": "Do not brush a chance away too fast; grow it calmly.",
+      "lucky_numbers": [
+        1,
+        6,
+        8,
+        12,
+        24,
+        36
+      ]
+    },
+    {
+      "id": "poop",
+      "keywords_kr": [
+        "똥",
+        "대변",
+        "똥을 밟다",
+        "똥이 묻다"
+      ],
+      "keywords_en": [
+        "poop",
+        "feces",
+        "stepping in dung"
+      ],
+      "category": "wealth",
+      "omen": "길몽",
+      "omen_en": "Auspicious",
+      "score": 5,
+      "title_kr": "똥을 밟거나 똥 더미를 보는 꿈",
+      "title_en": "Stepping in dung or seeing a pile of poop",
+      "meaning_kr": "똥은 더러운 것이 아니라 거름이 되어 새싹을 키우는 것 — 한국 꿈해몽의 대표적 재물 길몽입니다. 똥을 밟거나 똥 더미를 보면 돈이 들어온다는 뜻으로 읽어요.",
+      "meaning_en": "Dung is not dirt but fertiliser that grows new shoots — a classic Korean money dream. Stepping in it or seeing a heap is read as money coming in.",
+      "advice_kr": "부끄럽다고 지나치지 말고, 작은 수입·선물을 받아 두세요.",
+      "advice_en": "Do not wave away a small income or gift out of embarrassment — accept it.",
+      "lucky_numbers": [
+        1,
+        2,
+        3,
+        12,
+        24,
+        33
+      ]
+    },
+    {
+      "id": "jewel",
+      "keywords_kr": [
+        "보석",
+        "다이아몬드",
+        "반짝이는 돌"
+      ],
+      "keywords_en": [
+        "jewel",
+        "diamond",
+        "gemstone"
+      ],
+      "category": "wealth",
+      "omen": "길몽",
+      "omen_en": "Auspicious",
+      "score": 4,
+      "title_kr": "보석을 줍는 꿈",
+      "title_en": "Finding a jewel",
+      "meaning_kr": "보석·다이아몬드는 귀한 가치와 숨은 가능성의 상징입니다. 반짝이는 보석을 보면 재능이나 관계의 가치를 다시 알아보게 된다는 전승입니다.",
+      "meaning_en": "Jewels symbolise precious value and hidden potential; seeing them means you will recognise the worth of a talent or relationship again.",
+      "advice_kr": "내가 가진 것의 가치를 한 번 적어 보세요.",
+      "advice_en": "Write down the value of what you already have.",
+      "lucky_numbers": [
+        4,
+        8,
+        9,
+        16,
+        24,
+        32
+      ]
+    },
+    {
+      "id": "lottery",
+      "keywords_kr": [
+        "복권",
+        "당첨",
+        "일확천금"
+      ],
+      "keywords_en": [
+        "lottery",
+        "winning ticket",
+        "jackpot"
+      ],
+      "category": "wealth",
+      "omen": "길몽",
+      "omen_en": "Auspicious",
+      "score": 4,
+      "title_kr": "복권에 당첨되는 꿈",
+      "title_en": "Winning the lottery",
+      "meaning_kr": "복권·당첨 꿈은 기대와 불안이 함께 담긴 상징으로, 꿈이 당첨을 보장하지는 않습니다. 다만 '행운을 붙잡고 싶은 마음'을 읽는 신호입니다.",
+      "meaning_en": "A lottery dream carries hope and anxiety together and does not promise a win; it signals a wish to catch a bit of luck.",
+      "advice_kr": "요행보다 확실한 작은 수입과 계획에 집중하세요.",
+      "advice_en": "Focus on sure small income and plans rather than a windfall.",
+      "lucky_numbers": [
+        7,
+        14,
+        21,
+        28,
+        35,
+        42
+      ]
+    },
+    {
+      "id": "lend_money",
+      "keywords_kr": [
+        "돈을 빌려주다",
+        "돈을 빌리다",
+        "빚",
+        "돈을 떼이다"
+      ],
+      "keywords_en": [
+        "lending money",
+        "borrowing money",
+        "debt"
+      ],
+      "category": "wealth",
+      "omen": "흉몽",
+      "omen_en": "Ominous",
+      "score": 2,
+      "title_kr": "돈을 빌려주거나 빚지는 꿈",
+      "title_en": "Lending or borrowing money",
+      "meaning_kr": "돈을 빌려주거나 빚지는 꿈은 관계와 금전의 경계가 흔들릴 수 있다는 신호로 읽습니다. 사람과 돈을 섞으면 정산이 어려워진다는 경고입니다.",
+      "meaning_en": "Lending or borrowing points to a blurring line between relationships and money — a warning that mixing people and cash makes settling hard.",
+      "advice_kr": "돈을 빌려주기 전에 날짜와 조건을 적어 두세요.",
+      "advice_en": "Before lending, write down the date and the terms.",
+      "lucky_numbers": [
+        2,
+        7,
+        11,
+        23,
+        29
+      ]
+    },
+    {
+      "id": "coin",
+      "keywords_kr": [
+        "동전",
+        "동전을 줍다",
+        "잔돈"
+      ],
+      "keywords_en": [
+        "coin",
+        "picking up a coin",
+        "change"
+      ],
+      "category": "wealth",
+      "omen": "길몽",
+      "omen_en": "Auspicious",
+      "score": 3,
+      "title_kr": "동전을 줍는 꿈",
+      "title_en": "Picking up a coin",
+      "meaning_kr": "동전은 작은 재물·기회·씨앗의 상징입니다. 동전을 줍는 꿈은 소소한 이득과 좋은 소식이 쌓인다는 전승입니다.",
+      "meaning_en": "A coin symbolises small wealth, a chance or a seed; picking one up is read as small gains and good news adding up.",
+      "advice_kr": "작은 성공을 기록해 두면 자신감이 쌓입니다.",
+      "advice_en": "Record small wins and your confidence will stack up.",
+      "lucky_numbers": [
+        1,
+        3,
+        5,
+        10,
+        16,
+        25
+      ]
+    },
+    {
+      "id": "rice",
+      "keywords_kr": [
+        "쌀",
+        "쌀가마",
+        "곡식",
+        "쌀이 쏟아지다"
+      ],
+      "keywords_en": [
+        "rice",
+        "grain",
+        "sack of rice"
+      ],
+      "category": "wealth",
+      "omen": "길몽",
+      "omen_en": "Auspicious",
+      "score": 4,
+      "title_kr": "쌀·곡식이 가득한 꿈",
+      "title_en": "Rice or grain filling the room",
+      "meaning_kr": "쌀·곡식은 식복과 기본기의 상징입니다. 쌀가마가 가득한 꿈은 생활의 기반이 단단해지고 먹을 걱정이 덜어진다는 전승입니다.",
+      "meaning_en": "Rice and grain symbolise food fortune and a solid base; a room full of rice means your daily foundation firms up and worries about food ease.",
+      "advice_kr": "고정비와 식비를 점검해 생활의 기반을 다지세요.",
+      "advice_en": "Check fixed costs and food spending to firm up your base.",
+      "lucky_numbers": [
+        3,
+        5,
+        8,
+        10,
+        24,
+        30
+      ]
+    },
+    {
+      "id": "fruit",
+      "keywords_kr": [
+        "과일",
+        "사과",
+        "복숭아",
+        "감"
+      ],
+      "keywords_en": [
+        "fruit",
+        "apple",
+        "peach",
+        "persimmon"
+      ],
+      "category": "wealth",
+      "omen": "길몽",
+      "omen_en": "Auspicious",
+      "score": 4,
+      "title_kr": "과일을 따거나 받는 꿈",
+      "title_en": "Picking or receiving fruit",
+      "meaning_kr": "과일을 따거나 받는 꿈은 노력의 결실·성장·풍요를 뜻합니다. 잘 익은 과일일수록 결실이 가까워요.",
+      "meaning_en": "Picking or receiving fruit means the fruit of effort, growth and plenty; the riper the fruit, the closer the harvest.",
+      "advice_kr": "오래 키워 온 일을 수확할 시기를 점검해 보세요.",
+      "advice_en": "Check whether a long-tended project is ready to harvest.",
+      "lucky_numbers": [
+        3,
+        7,
+        8,
+        12,
+        24,
+        32
+      ]
+    },
+    {
+      "id": "market",
+      "keywords_kr": [
+        "시장",
+        "장보기",
+        "가게",
+        "물건을 사다"
+      ],
+      "keywords_en": [
+        "market",
+        "shopping",
+        "store"
+      ],
+      "category": "wealth",
+      "omen": "길몽",
+      "omen_en": "Auspicious",
+      "score": 3,
+      "title_kr": "시장에서 장을 보는 꿈",
+      "title_en": "Shopping at a market",
+      "meaning_kr": "시장·장보기 꿈은 일상의 활기와 선택의 기회를 상징합니다. 사는 물건에 따라 관심사가 가리키는 방향을 읽을 수 있어요.",
+      "meaning_en": "A market dream symbolises everyday vitality and the chance to choose; what you buy hints at where your attention is heading.",
+      "advice_kr": "오늘 사려는 물건이 정말 필요한지 한 번 더 확인하세요.",
+      "advice_en": "Before buying today, check once more that you really need it.",
+      "lucky_numbers": [
+        2,
+        5,
+        8,
+        12,
+        18,
+        25
+      ]
+    },
+    {
+      "id": "money_rain",
+      "keywords_kr": [
+        "돈비",
+        "하늘에서 돈이",
+        "돈이 떨어지다"
+      ],
+      "keywords_en": [
+        "money rain",
+        "money falling from the sky"
+      ],
+      "category": "wealth",
+      "omen": "길몽",
+      "omen_en": "Auspicious",
+      "score": 5,
+      "title_kr": "하늘에서 돈이 쏟아지는 꿈",
+      "title_en": "Money falling from the sky",
+      "meaning_kr": "하늘에서 돈이 쏟아지는 꿈은 큰 기회와 풍요의 기대가 담긴 길몽입니다. 다만 나눌 줄 알아야 오래간다는 전승도 함께합니다.",
+      "meaning_en": "Money raining down is a good omen of big chances and plenty — with the old note that it lasts only if you know how to share.",
+      "advice_kr": "들어오는 복을 혼자 쓰지 말고 나누는 계획을 세워 보세요.",
+      "advice_en": "Plan to share some of what comes in rather than keeping it all.",
+      "lucky_numbers": [
+        1,
+        4,
+        6,
+        9,
+        24,
+        44
+      ]
+    },
+    {
+      "id": "wedding",
+      "keywords_kr": [
+        "결혼",
+        "결혼식",
+        "상견례",
+        "웨딩"
+      ],
+      "keywords_en": [
+        "wedding",
+        "marrying",
+        "engagement"
+      ],
+      "category": "love",
+      "omen": "길몽",
+      "omen_en": "Auspicious",
+      "score": 4,
+      "title_kr": "결혼식에 가거나 결혼하는 꿈",
+      "title_en": "Going to a wedding or getting married",
+      "meaning_kr": "결혼식은 관계의 변화·약속·새로운 책임의 상징입니다. 결혼하는 꿈은 삶의 단계가 바뀔 준비가 되었다는 신호로 읽어요.",
+      "meaning_en": "A wedding symbolises a change in ties, a promise and new responsibility; dreaming of marrying signals readiness for a new stage of life.",
+      "advice_kr": "관계의 다음 단계를 솔직하게 이야기해 보세요.",
+      "advice_en": "Talk honestly about the next step of the relationship.",
+      "lucky_numbers": [
+        2,
+        9,
+        11,
+        12,
+        22,
+        33
+      ]
+    },
+    {
+      "id": "breakup",
+      "keywords_kr": [
+        "이별",
+        "헤어지다",
+        "이별 통보",
+        "짐을 싸다"
+      ],
+      "keywords_en": [
+        "breakup",
+        "parting",
+        "leaving"
+      ],
+      "category": "love",
+      "omen": "흉몽",
+      "omen_en": "Ominous",
+      "score": 2,
+      "title_kr": "헤어지거나 이별하는 꿈",
+      "title_en": "Breaking up",
+      "meaning_kr": "이별하는 꿈은 끝과 정리를 뜻하지만, 꼭 실제 이별을 예고하지는 않습니다. 묵은 감정이나 관계의 변화를 정면으로 보라는 신호입니다.",
+      "meaning_en": "A breakup dream means endings and tidying up, not necessarily a real breakup; it asks you to face old feelings or a change in the relationship.",
+      "advice_kr": "오래 미뤄 둔 관계의 이야기를 차분히 꺼내 보세요.",
+      "advice_en": "Calmly raise the conversation you have been putting off.",
+      "lucky_numbers": [
+        4,
+        7,
+        13,
+        22,
+        31
+      ]
+    },
+    {
+      "id": "ring",
+      "keywords_kr": [
+        "반지",
+        "반지를 끼다",
+        "약혼반지",
+        "반지 받다"
+      ],
+      "keywords_en": [
+        "ring",
+        "engagement ring",
+        "receiving a ring"
+      ],
+      "category": "love",
+      "omen": "길몽",
+      "omen_en": "Auspicious",
+      "score": 4,
+      "title_kr": "반지를 선물받거나 끼는 꿈",
+      "title_en": "Receiving or wearing a ring",
+      "meaning_kr": "반지는 약속·결속·책임의 상징입니다. 반지를 끼거나 받는 꿈은 관계가 깊어지거나 약속이 무르익는다는 전승입니다.",
+      "meaning_en": "A ring symbolises promise, bond and duty; wearing or receiving one means a relationship deepening or a commitment ripening.",
+      "advice_kr": "소중한 사람과의 약속을 한 번 확인해 보세요.",
+      "advice_en": "Check in with someone precious about a promise between you.",
+      "lucky_numbers": [
+        1,
+        3,
+        9,
+        10,
+        22,
+        33
+      ]
+    },
+    {
+      "id": "kiss",
+      "keywords_kr": [
+        "키스",
+        "입맞춤",
+        "뽀뽀"
+      ],
+      "keywords_en": [
+        "kiss",
+        "kissing"
+      ],
+      "category": "love",
+      "omen": "길몽",
+      "omen_en": "Auspicious",
+      "score": 4,
+      "title_kr": "키스하는 꿈",
+      "title_en": "Kissing someone",
+      "meaning_kr": "키스는 애정·친밀·화해의 상징입니다. 꿈의 상대가 누구인지에 따라 마음이 향하는 곳을 알려 줍니다.",
+      "meaning_en": "A kiss symbolises affection, intimacy and reconciliation; who it was tells you where your heart is pointing.",
+      "advice_kr": "표현하지 못한 마음을 솔직하게 전해 보세요.",
+      "advice_en": "Say the feeling you have not yet expressed.",
+      "lucky_numbers": [
+        2,
+        6,
+        8,
+        12,
+        20,
+        22
+      ]
+    },
+    {
+      "id": "hug",
+      "keywords_kr": [
+        "포옹",
+        "안다",
+        "껴안다",
+        "포근함"
+      ],
+      "keywords_en": [
+        "hug",
+        "embrace",
+        "holding someone"
+      ],
+      "category": "love",
+      "omen": "길몽",
+      "omen_en": "Auspicious",
+      "score": 4,
+      "title_kr": "누군가를 안거나 안기는 꿈",
+      "title_en": "Hugging or being hugged",
+      "meaning_kr": "포옹은 위로·수용·안정의 상징입니다. 누군가를 안거나 안기는 꿈은 마음에 쉼이 필요하다는 신호입니다.",
+      "meaning_en": "An embrace symbolises comfort, acceptance and safety; dreaming of one is a sign your heart needs rest.",
+      "advice_kr": "오늘 가까운 사람에게 먼저 다정하게 말을 건네 보세요.",
+      "advice_en": "Reach out warmly to someone close today.",
+      "lucky_numbers": [
+        2,
+        5,
+        8,
+        12,
+        22,
+        32
+      ]
+    },
+    {
+      "id": "flower",
+      "keywords_kr": [
+        "꽃",
+        "꽃송이",
+        "꽃밭",
+        "장미"
+      ],
+      "keywords_en": [
+        "flower",
+        "bouquet",
+        "rose"
+      ],
+      "category": "love",
+      "omen": "길몽",
+      "omen_en": "Auspicious",
+      "score": 4,
+      "title_kr": "꽃을 보거나 받는 꿈",
+      "title_en": "Seeing or receiving flowers",
+      "meaning_kr": "꽃은 사랑·기쁨·인정의 상징입니다. 꽃을 보거나 받는 꿈은 좋은 인연과 매력이 피어나는 길조로 읽습니다.",
+      "meaning_en": "Flowers symbolise love, joy and recognition; seeing or receiving them is a good omen for blooming ties and charm.",
+      "advice_kr": "자신을 꾸미고 작은 친절을 나눠 보세요.",
+      "advice_en": "Tidy yourself up a little and pass on a small kindness.",
+      "lucky_numbers": [
+        3,
+        5,
+        8,
+        14,
+        21,
+        33
+      ]
+    },
+    {
+      "id": "ex",
+      "keywords_kr": [
+        "전 연인",
+        "옛 애인",
+        "첫사랑",
+        "재회"
+      ],
+      "keywords_en": [
+        "ex-partner",
+        "first love",
+        "reunion"
+      ],
+      "category": "love",
+      "omen": "반길반흉",
+      "omen_en": "Mixed",
+      "score": 3,
+      "title_kr": "옛 연인을 다시 만나는 꿈",
+      "title_en": "Meeting an ex-partner",
+      "meaning_kr": "옛 연인이 나오는 꿈은 미련보다 과거의 나를 돌아보라는 신호일 때가 많습니다. 그 사람이 아니라 그때의 감정을 읽어 보세요.",
+      "meaning_en": "An ex often appears not out of lingering longing but to prompt a look at your past self — read the feeling of that time, not the person.",
+      "advice_kr": "지난 관계에서 배운 점 한 가지를 적어 보세요.",
+      "advice_en": "Write down one thing you learned from that relationship.",
+      "lucky_numbers": [
+        3,
+        8,
+        11,
+        12,
+        27
+      ]
+    },
+    {
+      "id": "confession",
+      "keywords_kr": [
+        "고백",
+        "사랑 고백",
+        "청혼"
+      ],
+      "keywords_en": [
+        "confession",
+        "proposing",
+        "saying I love you"
+      ],
+      "category": "love",
+      "omen": "길몽",
+      "omen_en": "Auspicious",
+      "score": 4,
+      "title_kr": "좋아한다고 고백하는 꿈",
+      "title_en": "Confessing your feelings",
+      "meaning_kr": "고백하는 꿈은 솔직함과 용기의 상징입니다. 마음이 정리되어 드러낼 때가 되었다는 신호입니다.",
+      "meaning_en": "A confession dream symbolises honesty and courage; it signals your feeling is ready to be told.",
+      "advice_kr": "말해 두고 후회하지 않도록 차분히 솔직하게 전하세요.",
+      "advice_en": "Say it calmly and honestly so you will not regret staying silent.",
+      "lucky_numbers": [
+        1,
+        2,
+        7,
+        8,
+        12,
+        22
+      ]
+    },
+    {
+      "id": "baby",
+      "keywords_kr": [
+        "아기",
+        "갓난아기",
+        "아기를 보다",
+        "아기를 안다"
+      ],
+      "keywords_en": [
+        "baby",
+        "newborn",
+        "holding a baby"
+      ],
+      "category": "love",
+      "omen": "길몽",
+      "omen_en": "Auspicious",
+      "score": 4,
+      "title_kr": "아기를 보거나 안는 꿈",
+      "title_en": "Seeing or holding a baby",
+      "meaning_kr": "아기는 새 시작·희망·돌봄의 상징입니다. 아기를 보거나 안는 꿈은 새 프로젝트나 관계의 출발을 뜻하는 길몽입니다.",
+      "meaning_en": "A baby symbolises a new beginning, hope and care; seeing or holding one is a good omen for a new project or relationship.",
+      "advice_kr": "새로 시작하는 일의 첫걸음을 작게라도 내디뎌 보세요.",
+      "advice_en": "Take even a small first step on something new.",
+      "lucky_numbers": [
+        1,
+        2,
+        3,
+        7,
+        11,
+        22
+      ]
+    },
+    {
+      "id": "pregnancy",
+      "keywords_kr": [
+        "임신",
+        "출산",
+        "아기가 생기다"
+      ],
+      "keywords_en": [
+        "pregnancy",
+        "giving birth",
+        "expecting"
+      ],
+      "category": "love",
+      "omen": "길몽",
+      "omen_en": "Auspicious",
+      "score": 4,
+      "title_kr": "임신하거나 출산하는 꿈",
+      "title_en": "Being pregnant or giving birth",
+      "meaning_kr": "임신·출산 꿈은 잉태된 계획이 결실을 맺는다는 전승입니다. 다만 꿈이 실제 임신을 뜻하지는 않습니다.",
+      "meaning_en": "A pregnancy or birth dream means a plan you have been carrying comes to fruition — though it does not mean an actual pregnancy.",
+      "advice_kr": "준비 중인 일의 일정과 마감을 한 번 정리해 보세요.",
+      "advice_en": "Tidy the schedule and deadlines of what you are preparing.",
+      "lucky_numbers": [
+        2,
+        3,
+        5,
+        10,
+        12,
+        24
+      ]
+    },
+    {
+      "id": "letter",
+      "keywords_kr": [
+        "편지",
+        "손편지",
+        "연애편지"
+      ],
+      "keywords_en": [
+        "letter",
+        "handwritten letter",
+        "love letter"
+      ],
+      "category": "love",
+      "omen": "길몽",
+      "omen_en": "Auspicious",
+      "score": 3,
+      "title_kr": "편지를 받거나 쓰는 꿈",
+      "title_en": "Receiving or writing a letter",
+      "meaning_kr": "편지는 전하고 싶은 마음·기다리는 소식의 상징입니다. 편지를 받으면 좋은 소식, 쓰면 표현의 필요를 뜻합니다.",
+      "meaning_en": "A letter symbolises a message you want to send or news you are waiting for; receiving it means good news, writing it a need to express.",
+      "advice_kr": "미뤄 둔 답장이나 고마움의 표현을 오늘 전해 보세요.",
+      "advice_en": "Send the reply or the thank-you you have been putting off.",
+      "lucky_numbers": [
+        1,
+        4,
+        8,
+        10,
+        16,
+        28
+      ]
+    },
+    {
+      "id": "date",
+      "keywords_kr": [
+        "데이트",
+        "소개팅",
+        "첫 만남"
+      ],
+      "keywords_en": [
+        "date",
+        "blind date",
+        "first meeting"
+      ],
+      "category": "love",
+      "omen": "길몽",
+      "omen_en": "Auspicious",
+      "score": 4,
+      "title_kr": "데이트·소개팅하는 꿈",
+      "title_en": "On a date or blind date",
+      "meaning_kr": "데이트·소개팅 꿈은 새로운 인연과 설렘의 상징입니다. 낯선 설렘이 곧 좋은 기회로 이어진다는 전승입니다.",
+      "meaning_en": "A date dream symbolises a new tie and butterflies; the unfamiliar flutter is read as leading to a good chance.",
+      "advice_kr": "새로운 사람과의 만남에 마음을 열고 나가 보세요.",
+      "advice_en": "Open up to meeting someone new.",
+      "lucky_numbers": [
+        2,
+        6,
+        8,
+        14,
+        18,
+        22
+      ]
+    },
+    {
+      "id": "cheating",
+      "keywords_kr": [
+        "바람",
+        "배신",
+        "외도",
+        "다른 사람"
+      ],
+      "keywords_en": [
+        "cheating",
+        "betrayal",
+        "affair"
+      ],
+      "category": "love",
+      "omen": "흉몽",
+      "omen_en": "Ominous",
+      "score": 2,
+      "title_kr": "배신당하거나 바람을 목격하는 꿈",
+      "title_en": "Being betrayed or witnessing an affair",
+      "meaning_kr": "배신당하거나 바람을 목격하는 꿈은 불안과 신뢰의 흔들림을 나타냅니다. 실제 사실보다는 관계에서 느끼는 두려움을 비춥니다.",
+      "meaning_en": "Dreaming of betrayal or an affair reflects anxiety and shaken trust — more the fear you feel in the relationship than an actual fact.",
+      "advice_kr": "의심보다 대화로 — 상대와 솔직하게 이야기해 보세요.",
+      "advice_en": "Choose a conversation over suspicion — talk it out honestly.",
+      "lucky_numbers": [
+        2,
+        6,
+        13,
+        19,
+        28
+      ]
+    },
+    {
+      "id": "exam",
+      "keywords_kr": [
+        "시험",
+        "시험을 보다",
+        "문제를 풀다",
+        "수능"
+      ],
+      "keywords_en": [
+        "exam",
+        "test",
+        "taking an exam"
+      ],
+      "category": "career",
+      "omen": "반길반흉",
+      "omen_en": "Mixed",
+      "score": 3,
+      "title_kr": "시험을 보는 꿈",
+      "title_en": "Taking an exam",
+      "meaning_kr": "시험 보는 꿈은 평가·긴장·준비의 상징입니다. 문제가 풀리면 자신감이, 시간이 부족하면 준비 부족을 비춥니다.",
+      "meaning_en": "An exam dream symbolises evaluation, tension and preparation; problems solving themselves show confidence, running out of time shows under-preparation.",
+      "advice_kr": "시험이 아니라면, 지금 나를 평가하는 상황을 잘 준비하세요.",
+      "advice_en": "If not an exam, prepare well for whatever is judging you now.",
+      "lucky_numbers": [
+        1,
+        3,
+        7,
+        8,
+        15,
+        21
+      ]
+    },
+    {
+      "id": "pass",
+      "keywords_kr": [
+        "합격",
+        "시험을 잘 보다",
+        "당첨되다"
+      ],
+      "keywords_en": [
+        "passing",
+        "good results",
+        "acceptance"
+      ],
+      "category": "career",
+      "omen": "길몽",
+      "omen_en": "Auspicious",
+      "score": 5,
+      "title_kr": "시험에 합격하거나 좋은 결과를 받는 꿈",
+      "title_en": "Passing an exam or getting good results",
+      "meaning_kr": "합격·좋은 결과 꿈은 노력의 보상과 자신감의 상징입니다. 기쁜 발표·승인·합격 소식을 기대할 수 있다는 길몽입니다.",
+      "meaning_en": "A passing dream symbolises reward for effort and confidence — a good omen for happy announcements or approval.",
+      "advice_kr": "그동안의 노력을 자신 있게 주변에 알려 보세요.",
+      "advice_en": "Let people know with confidence what you have worked on.",
+      "lucky_numbers": [
+        1,
+        3,
+        5,
+        9,
+        21,
+        35
+      ]
+    },
+    {
+      "id": "promotion",
+      "keywords_kr": [
+        "승진",
+        "진급",
+        "자리 이동"
+      ],
+      "keywords_en": [
+        "promotion",
+        "advancement",
+        "new role"
+      ],
+      "category": "career",
+      "omen": "길몽",
+      "omen_en": "Auspicious",
+      "score": 5,
+      "title_kr": "승진하는 꿈",
+      "title_en": "Getting promoted",
+      "meaning_kr": "승진하는 꿈은 인정·성장·책임 상승의 길조입니다. 노력이 결실을 맺고 더 큰 역할을 맡게 된다는 전승입니다.",
+      "meaning_en": "A promotion dream is a good omen for recognition, growth and more responsibility — effort bearing fruit and a bigger role coming.",
+      "advice_kr": "다음 단계에 필요한 역량 한 가지를 골라 준비하세요.",
+      "advice_en": "Pick one skill you need for the next step and prepare it.",
+      "lucky_numbers": [
+        1,
+        3,
+        7,
+        9,
+        12,
+        21
+      ]
+    },
+    {
+      "id": "interview",
+      "keywords_kr": [
+        "면접",
+        "취업",
+        "지원하다"
+      ],
+      "keywords_en": [
+        "interview",
+        "job application",
+        "hiring"
+      ],
+      "category": "career",
+      "omen": "반길반흉",
+      "omen_en": "Mixed",
+      "score": 3,
+      "title_kr": "면접을 보는 꿈",
+      "title_en": "Being interviewed",
+      "meaning_kr": "면접·취업 꿈은 기회 앞에서의 긴장과 기대를 상징합니다. 답이 막히면 준비를, 자신 있게 답하면 좋은 결과를 암시합니다.",
+      "meaning_en": "An interview dream symbolises tension and hope before an opportunity; stumbling hints at preparation, answering well at a good result.",
+      "advice_kr": "나의 강점 3가지를 한 문장씩 정리해 두세요.",
+      "advice_en": "Write your three strengths, one sentence each.",
+      "lucky_numbers": [
+        1,
+        3,
+        6,
+        8,
+        14,
+        21
+      ]
+    },
+    {
+      "id": "boss",
+      "keywords_kr": [
+        "상사",
+        "직장 상사",
+        "윗사람"
+      ],
+      "keywords_en": [
+        "boss",
+        "manager",
+        "superior"
+      ],
+      "category": "career",
+      "omen": "반길반흉",
+      "omen_en": "Mixed",
+      "score": 3,
+      "title_kr": "직장 상사가 나오는 꿈",
+      "title_en": "Your boss appears",
+      "meaning_kr": "상사가 나오는 꿈은 권위·평가·책임의 상징입니다. 상사의 표정에 따라 일의 압박이나 인정에 대한 감정을 비춥니다.",
+      "meaning_en": "A boss in a dream symbolises authority, evaluation and responsibility; their expression mirrors your sense of pressure or recognition at work.",
+      "advice_kr": "업무 스트레스의 원인을 한 가지 적어 보세요.",
+      "advice_en": "Write down one source of your work stress.",
+      "lucky_numbers": [
+        1,
+        4,
+        9,
+        11,
+        21
+      ]
+    },
+    {
+      "id": "graduation",
+      "keywords_kr": [
+        "졸업",
+        "학위",
+        "대학",
+        "학사모"
+      ],
+      "keywords_en": [
+        "graduation",
+        "degree",
+        "cap and gown"
+      ],
+      "category": "career",
+      "omen": "길몽",
+      "omen_en": "Auspicious",
+      "score": 4,
+      "title_kr": "졸업하는 꿈",
+      "title_en": "Graduating",
+      "meaning_kr": "졸업·학위 꿈은 단계의 완성과 다음 출발의 상징입니다. 끝냄이 곧 새로운 문을 연다는 뜻입니다.",
+      "meaning_en": "A graduation dream symbolises finishing a stage and starting the next; an ending opens a new door.",
+      "advice_kr": "끝낸 일을 정리하고 다음 목표를 하나 적어 보세요.",
+      "advice_en": "Tidy what you have finished and write one next goal.",
+      "lucky_numbers": [
+        3,
+        4,
+        8,
+        12,
+        16,
+        24
+      ]
+    },
+    {
+      "id": "contract",
+      "keywords_kr": [
+        "계약서",
+        "도장",
+        "서명",
+        "계약"
+      ],
+      "keywords_en": [
+        "contract",
+        "signature",
+        "seal"
+      ],
+      "category": "career",
+      "omen": "길몽",
+      "omen_en": "Auspicious",
+      "score": 3,
+      "title_kr": "계약서에 서명하거나 도장을 찍는 꿈",
+      "title_en": "Signing or sealing a contract",
+      "meaning_kr": "계약서·도장 꿈은 약속·책임·신뢰의 상징입니다. 서명하는 꿈은 중요한 결정을 앞두고 있다는 신호입니다.",
+      "meaning_en": "A contract or seal dream symbolises promise, duty and trust; signing signals an important decision ahead.",
+      "advice_kr": "서명 전에 조건과 기한을 한 번 더 읽어 보세요.",
+      "advice_en": "Read the terms and deadlines once more before signing.",
+      "lucky_numbers": [
+        1,
+        4,
+        9,
+        10,
+        12,
+        18
+      ]
+    },
+    {
+      "id": "office",
+      "keywords_kr": [
+        "사무실",
+        "회사",
+        "출근",
+        "근무"
+      ],
+      "keywords_en": [
+        "office",
+        "workplace",
+        "going to work"
+      ],
+      "category": "career",
+      "omen": "반길반흉",
+      "omen_en": "Mixed",
+      "score": 3,
+      "title_kr": "회사·사무실에 있는 꿈",
+      "title_en": "Being at the office",
+      "meaning_kr": "회사·사무실 꿈은 일상의 책임과 소속감을 비춥니다. 빈 사무실은 변화에 대한 기대, 붐비는 사무실은 동료와의 관계를 뜻하기도 합니다.",
+      "meaning_en": "An office dream mirrors daily duty and belonging; an empty office can mean hope for change, a crowded one your ties with colleagues.",
+      "advice_kr": "업무 우선순위를 세 개만 골라 정리해 보세요.",
+      "advice_en": "Choose just three work priorities and set them in order.",
+      "lucky_numbers": [
+        4,
+        5,
+        10,
+        12,
+        18,
+        24
+      ]
+    },
+    {
+      "id": "fired",
+      "keywords_kr": [
+        "해고",
+        "사직",
+        "그만두다",
+        "짐을 싸다"
+      ],
+      "keywords_en": [
+        "being fired",
+        "resigning",
+        "quitting"
+      ],
+      "category": "career",
+      "omen": "흉몽",
+      "omen_en": "Ominous",
+      "score": 2,
+      "title_kr": "해고되거나 일을 그만두는 꿈",
+      "title_en": "Being fired or quitting",
+      "meaning_kr": "해고·사직 꿈은 부담에서 벗어나고 싶은 마음이나 변화의 두려움을 비춥니다. 실제 해고를 예고하지는 않습니다.",
+      "meaning_en": "A firing or quitting dream mirrors a wish to escape pressure or a fear of change; it does not forecast actual dismissal.",
+      "advice_kr": "지금 일에서 가장 무거운 부담 하나를 적어 보세요.",
+      "advice_en": "Write down the heaviest burden in your work right now.",
+      "lucky_numbers": [
+        2,
+        5,
+        13,
+        21,
+        28
+      ]
+    },
+    {
+      "id": "book",
+      "keywords_kr": [
+        "책",
+        "책을 읽다",
+        "도서관",
+        "글을 쓰다"
+      ],
+      "keywords_en": [
+        "book",
+        "reading",
+        "library",
+        "writing"
+      ],
+      "category": "career",
+      "omen": "길몽",
+      "omen_en": "Auspicious",
+      "score": 4,
+      "title_kr": "책을 읽거나 쓰는 꿈",
+      "title_en": "Reading or writing a book",
+      "meaning_kr": "책·독서·글쓰기 꿈은 배움·정보·지혜의 상징입니다. 책을 읽으면 새로운 깨달음, 쓰면 표현할 이야기가 있다는 신호입니다.",
+      "meaning_en": "Books, reading and writing symbolise learning, information and wisdom; reading means new insight, writing means a story to tell.",
+      "advice_kr": "읽고 싶던 책을 펴거나, 머릿속 생각을 한 문단 적어 보세요.",
+      "advice_en": "Open the book you have wanted to read, or write one paragraph of your thoughts.",
+      "lucky_numbers": [
+        1,
+        3,
+        4,
+        8,
+        16,
+        24
+      ]
+    },
+    {
+      "id": "paycheck",
+      "keywords_kr": [
+        "월급",
+        "보너스",
+        "성과급",
+        "급여"
+      ],
+      "keywords_en": [
+        "paycheck",
+        "bonus",
+        "salary"
+      ],
+      "category": "career",
+      "omen": "길몽",
+      "omen_en": "Auspicious",
+      "score": 4,
+      "title_kr": "월급·보너스를 받는 꿈",
+      "title_en": "Receiving a paycheck or bonus",
+      "meaning_kr": "월급·보너스 받는 꿈은 노력의 대가와 안정의 상징입니다. 성실히 일한 만큼 보상이 따른다는 전승입니다.",
+      "meaning_en": "A paycheck or bonus dream symbolises the reward for effort and stability — honest work bringing its due.",
+      "advice_kr": "이번 달 수입과 지출을 정리하고 저축 목표를 정해 보세요.",
+      "advice_en": "Tidy this month's income and spending and set a saving goal.",
+      "lucky_numbers": [
+        4,
+        5,
+        8,
+        9,
+        10,
+        25
+      ]
+    },
+    {
+      "id": "presentation",
+      "keywords_kr": [
+        "발표",
+        "회의",
+        "프레젠테이션"
+      ],
+      "keywords_en": [
+        "presentation",
+        "meeting",
+        "public speaking"
+      ],
+      "category": "career",
+      "omen": "반길반흉",
+      "omen_en": "Mixed",
+      "score": 3,
+      "title_kr": "발표하거나 회의하는 꿈",
+      "title_en": "Giving a presentation or joining a meeting",
+      "meaning_kr": "발표·회의 꿈은 드러냄과 평가의 상징입니다. 청중 앞에서 잘하면 좋은 소식, 떨리면 준비를 뜻합니다.",
+      "meaning_en": "A presentation dream symbolises exposure and evaluation; doing well means good news, trembling means preparation.",
+      "advice_kr": "발표할 내용을 세 줄로 요약해 소리 내어 읽어 보세요.",
+      "advice_en": "Summarise your talk in three lines and read them aloud.",
+      "lucky_numbers": [
+        1,
+        3,
+        7,
+        12,
+        15,
+        27
+      ]
+    },
+    {
+      "id": "tooth",
+      "keywords_kr": [
+        "이 빠짐",
+        "이빨 빠짐",
+        "이가 빠지다",
+        "이 흔들리다"
+      ],
+      "keywords_en": [
+        "tooth falling out",
+        "loose tooth",
+        "missing tooth"
+      ],
+      "category": "health",
+      "omen": "흉몽",
+      "omen_en": "Ominous",
+      "score": 2,
+      "title_kr": "이가 빠지거나 흔들리는 꿈",
+      "title_en": "A tooth falling out or loosening",
+      "meaning_kr": "이가 빠지는 꿈은 한국에서 대표적인 흉몽으로 꼽히며, 가족·건강·소중한 것의 상실에 대한 불안을 비춥니다. 스트레스 신호로 읽어 보세요.",
+      "meaning_en": "A falling tooth is a classic Korean bad dream, mirroring anxiety about losing family, health or something precious — read it as a stress signal.",
+      "advice_kr": "미뤄 둔 검진이나 가족과의 연락을 챙겨 보세요.",
+      "advice_en": "Catch up on the check-up you put off or call your family.",
+      "lucky_numbers": [
+        1,
+        4,
+        7,
+        9,
+        13,
+        27
+      ]
+    },
+    {
+      "id": "blood",
+      "keywords_kr": [
+        "피",
+        "피가 나다",
+        "출혈",
+        "피를 보다"
+      ],
+      "keywords_en": [
+        "blood",
+        "bleeding",
+        "seeing blood"
+      ],
+      "category": "health",
+      "omen": "반길반흉",
+      "omen_en": "Mixed",
+      "score": 3,
+      "title_kr": "피를 보거나 피가 나는 꿈",
+      "title_en": "Seeing blood or bleeding",
+      "meaning_kr": "피는 에너지·생명력·강한 감정의 상징입니다. 피가 나는 꿈은 소모와 긴장, 피를 보는 꿈은 강한 감정의 분출이나 변화를 뜻하는 반길반흉입니다.",
+      "meaning_en": "Blood symbolises energy, life force and strong emotion; bleeding means drain and tension, while seeing blood means a surge of feeling or change — mixed.",
+      "advice_kr": "요즘 에너지가 새는 곳이 어디인지 점검해 보세요.",
+      "advice_en": "Check where your energy has been leaking lately.",
+      "lucky_numbers": [
+        2,
+        5,
+        7,
+        9,
+        18,
+        27
+      ]
+    },
+    {
+      "id": "hair",
+      "keywords_kr": [
+        "머리카락",
+        "머리카락이 빠지다",
+        "머리가 긴 꿈"
+      ],
+      "keywords_en": [
+        "hair",
+        "hair falling out",
+        "long hair"
+      ],
+      "category": "health",
+      "omen": "반길반흉",
+      "omen_en": "Mixed",
+      "score": 3,
+      "title_kr": "머리카락이 빠지거나 길어지는 꿈",
+      "title_en": "Hair falling out or growing long",
+      "meaning_kr": "머리카락은 고민·생각·자존감의 상징입니다. 빠지면 소모와 스트레스, 길게 느껴지면 생각이 많다는 신호로 읽습니다.",
+      "meaning_en": "Hair symbolises worry, thought and self-esteem; falling out points to drain and stress, growing long to a busy mind.",
+      "advice_kr": "지금 가장 신경 쓰이는 고민을 하나 적어 보세요.",
+      "advice_en": "Write down the worry that is taking up the most room.",
+      "lucky_numbers": [
+        3,
+        5,
+        8,
+        13,
+        24
+      ]
+    },
+    {
+      "id": "cut_hair",
+      "keywords_kr": [
+        "머리 깎기",
+        "머리 자르다",
+        "이발",
+        "삭발"
+      ],
+      "keywords_en": [
+        "haircut",
+        "cutting hair",
+        "shaving head"
+      ],
+      "category": "health",
+      "omen": "길몽",
+      "omen_en": "Auspicious",
+      "score": 4,
+      "title_kr": "머리를 깎거나 자르는 꿈",
+      "title_en": "Cutting or shaving your hair",
+      "meaning_kr": "머리를 깎거나 자르는 꿈은 정리·변화·재출발의 상징입니다. 옛 것을 털어내고 가벼워진다는 길몽입니다.",
+      "meaning_en": "Cutting your hair symbolises tidying, change and a fresh start — shedding old weight and feeling lighter.",
+      "advice_kr": "정리하고 싶었던 일 하나를 오늘 마무리해 보세요.",
+      "advice_en": "Finish one thing you have wanted to clear today.",
+      "lucky_numbers": [
+        1,
+        3,
+        4,
+        8,
+        21,
+        24
+      ]
+    },
+    {
+      "id": "sick",
+      "keywords_kr": [
+        "아프다",
+        "병",
+        "아픔",
+        "몸이 아프다"
+      ],
+      "keywords_en": [
+        "being sick",
+        "illness",
+        "pain"
+      ],
+      "category": "health",
+      "omen": "흉몽",
+      "omen_en": "Ominous",
+      "score": 2,
+      "title_kr": "몸이 아프거나 병드는 꿈",
+      "title_en": "Being sick or falling ill",
+      "meaning_kr": "몸이 아프거나 병드는 꿈은 몸보다 마음의 피로가 쌓였다는 신호로 읽는 전승이 많습니다. 실제 건강은 꿈이 아니라 검진으로 확인하세요.",
+      "meaning_en": "Dreaming of illness is often read as accumulated mental fatigue rather than the body; check real health with a doctor, not a dream.",
+      "advice_kr": "무리한 일정을 하나 빼고 푹 쉬어 주세요.",
+      "advice_en": "Take one item off an overloaded schedule and rest properly.",
+      "lucky_numbers": [
+        2,
+        4,
+        5,
+        13,
+        23
+      ]
+    },
+    {
+      "id": "hospital",
+      "keywords_kr": [
+        "병원",
+        "진료",
+        "입원"
+      ],
+      "keywords_en": [
+        "hospital",
+        "clinic visit",
+        "being admitted"
+      ],
+      "category": "health",
+      "omen": "반길반흉",
+      "omen_en": "Mixed",
+      "score": 3,
+      "title_kr": "병원에 가거나 입원하는 꿈",
+      "title_en": "Going to a hospital or being admitted",
+      "meaning_kr": "병원·진료 꿈은 회복에 대한 바람과 돌봄의 필요를 상징합니다. 치료받는 꿈은 치유의 기대, 입원은 쉼이 필요하다는 신호입니다.",
+      "meaning_en": "A hospital dream symbolises a wish for recovery and a need for care; being treated means hope of healing, being admitted a need for rest.",
+      "advice_kr": "작은 휴식 계획을 잡아 보세요.",
+      "advice_en": "Plan a small block of rest.",
+      "lucky_numbers": [
+        1,
+        4,
+        5,
+        10,
+        19,
+        24
+      ]
+    },
+    {
+      "id": "medicine",
+      "keywords_kr": [
+        "약",
+        "약을 먹다",
+        "치료"
+      ],
+      "keywords_en": [
+        "medicine",
+        "taking medicine",
+        "treatment"
+      ],
+      "category": "health",
+      "omen": "길몽",
+      "omen_en": "Auspicious",
+      "score": 3,
+      "title_kr": "약을 먹거나 치료받는 꿈",
+      "title_en": "Taking medicine or getting treatment",
+      "meaning_kr": "약·치료 꿈은 위안과 회복의 상징입니다. 약을 먹는 꿈은 문제의 해결책을 찾는다는 길조입니다.",
+      "meaning_en": "Medicine and treatment symbolise comfort and recovery; taking medicine is a good omen for finding the solution to a problem.",
+      "advice_kr": "도움을 요청할 수 있는 사람을 한 명 떠올려 보세요.",
+      "advice_en": "Think of one person you could ask for help.",
+      "lucky_numbers": [
+        3,
+        5,
+        7,
+        9,
+        15,
+        21
+      ]
+    },
+    {
+      "id": "bath",
+      "keywords_kr": [
+        "목욕",
+        "샤워",
+        "씻다",
+        "온천"
+      ],
+      "keywords_en": [
+        "bath",
+        "shower",
+        "washing",
+        "hot spring"
+      ],
+      "category": "health",
+      "omen": "길몽",
+      "omen_en": "Auspicious",
+      "score": 4,
+      "title_kr": "목욕하거나 몸을 씻는 꿈",
+      "title_en": "Taking a bath or washing up",
+      "meaning_kr": "목욕·씻는 꿈은 정화·리셋·새 출발의 상징입니다. 몸과 마음의 묵은 것을 씻어낸다는 길몽입니다.",
+      "meaning_en": "Bathing symbolises cleansing, reset and a fresh start — washing away what has settled on body and mind.",
+      "advice_kr": "미뤄 둔 정리 — 책상·서류·구독 — 을 하나 시작해 보세요.",
+      "advice_en": "Start one bit of tidying — desk, papers or subscriptions.",
+      "lucky_numbers": [
+        1,
+        3,
+        6,
+        8,
+        21,
+        33
+      ]
+    },
+    {
+      "id": "naked",
+      "keywords_kr": [
+        "알몸",
+        "옷 벗다",
+        "벗고 다니다"
+      ],
+      "keywords_en": [
+        "naked",
+        "undressing",
+        "being exposed"
+      ],
+      "category": "health",
+      "omen": "반길반흉",
+      "omen_en": "Mixed",
+      "score": 3,
+      "title_kr": "알몸이거나 옷을 벗는 꿈",
+      "title_en": "Being naked or undressing",
+      "meaning_kr": "알몸·옷 벗는 꿈은 드러남과 취약함의 상징입니다. 당황하면 숨기고 싶은 마음, 편하면 솔직함과 자유의 기대를 뜻합니다.",
+      "meaning_en": "Being naked symbolises exposure and vulnerability; embarrassment shows something you want to hide, ease shows honesty and freedom.",
+      "advice_kr": "솔직하게 말해도 괜찮은 주제를 하나 정해 보세요.",
+      "advice_en": "Pick one topic you can afford to be honest about.",
+      "lucky_numbers": [
+        2,
+        6,
+        8,
+        13,
+        19,
+        28
+      ]
+    },
+    {
+      "id": "death",
+      "keywords_kr": [
+        "죽음",
+        "죽다",
+        "죽는 꿈",
+        "사망"
+      ],
+      "keywords_en": [
+        "death",
+        "dying",
+        "funeral"
+      ],
+      "category": "warning",
+      "omen": "반길반흉",
+      "omen_en": "Mixed",
+      "score": 3,
+      "title_kr": "죽거나 죽는 모습을 보는 꿈",
+      "title_en": "Dying or seeing someone die",
+      "meaning_kr": "죽음 꿈은 끝과 변화의 상징으로, 오히려 새 시작을 뜻하는 전승이 많습니다. 실제 죽음을 예고하지 않습니다.",
+      "meaning_en": "A death dream symbolises endings and change and is often read as a new beginning; it does not forecast an actual death.",
+      "advice_kr": "끝내고 싶었던 일 하나를 의식적으로 마무리해 보세요.",
+      "advice_en": "Deliberately close out one thing you have wanted to end.",
+      "lucky_numbers": [
+        1,
+        3,
+        4,
+        9,
+        12,
+        24
+      ]
+    },
+    {
+      "id": "funeral",
+      "keywords_kr": [
+        "장례",
+        "장례식",
+        "관",
+        "장례식장"
+      ],
+      "keywords_en": [
+        "funeral",
+        "coffin",
+        "memorial"
+      ],
+      "category": "warning",
+      "omen": "반길반흉",
+      "omen_en": "Mixed",
+      "score": 3,
+      "title_kr": "장례식에 가거나 관을 보는 꿈",
+      "title_en": "Going to a funeral or seeing a coffin",
+      "meaning_kr": "장례식·관 꿈은 정리와 이별의 상징입니다. 오래된 습관이나 관계의 한 단계를 내려놓는다는 뜻으로 읽습니다.",
+      "meaning_en": "A funeral or coffin symbolises tidying and parting — laying down an old habit or a stage of a relationship.",
+      "advice_kr": "그만둘 것을 하나 정해 정리해 보세요.",
+      "advice_en": "Choose one thing to stop and clear it away.",
+      "lucky_numbers": [
+        4,
+        5,
+        9,
+        12,
+        24,
+        33
+      ]
+    },
+    {
+      "id": "ghost",
+      "keywords_kr": [
+        "귀신",
+        "유령",
+        "무서운 존재"
+      ],
+      "keywords_en": [
+        "ghost",
+        "spirit",
+        "haunting"
+      ],
+      "category": "warning",
+      "omen": "흉몽",
+      "omen_en": "Ominous",
+      "score": 2,
+      "title_kr": "귀신이나 유령이 나오는 꿈",
+      "title_en": "Seeing a ghost or spirit",
+      "meaning_kr": "귀신·유령 꿈은 해결되지 않은 걱정과 두려움의 상징입니다. 억눌린 감정이 꿈에서 드러난 것으로 봅니다.",
+      "meaning_en": "A ghost dream symbolises unresolved worry and fear; it is read as suppressed feeling surfacing in sleep.",
+      "advice_kr": "잠잘 때의 걱정을 메모로 꺼내 두면 마음이 가벼워집니다.",
+      "advice_en": "Write tonight's worries on paper to set them outside your head.",
+      "lucky_numbers": [
+        3,
+        5,
+        7,
+        13,
+        19,
+        23
+      ]
+    },
+    {
+      "id": "thief",
+      "keywords_kr": [
+        "도둑",
+        "도둑질",
+        "털리다",
+        "소매치기"
+      ],
+      "keywords_en": [
+        "thief",
+        "theft",
+        "pickpocket"
+      ],
+      "category": "warning",
+      "omen": "흉몽",
+      "omen_en": "Ominous",
+      "score": 1,
+      "title_kr": "도둑이 들거나 도둑질하는 꿈",
+      "title_en": "A thief at your door or stealing",
+      "meaning_kr": "도둑 꿈은 잃을 것에 대한 불안이나 빼앗김의 감정을 상징합니다. 도둑질하는 꿈은 자존감이나 소유욕의 흔들림으로 읽습니다.",
+      "meaning_en": "A thief dream symbolises fear of loss or a feeling of being robbed; stealing in a dream reflects shaken self-worth or possessiveness.",
+      "advice_kr": "소중히 여기는 것을 잘 챙기고, 불안의 원인을 적어 보세요.",
+      "advice_en": "Guard what you value and write down the source of the unease.",
+      "lucky_numbers": [
+        2,
+        4,
+        7,
+        11,
+        19,
+        23
+      ]
+    },
+    {
+      "id": "chase",
+      "keywords_kr": [
+        "쫓김",
+        "쫓기다",
+        "도망가다",
+        "누가 쫓아오다"
+      ],
+      "keywords_en": [
+        "being chased",
+        "running away",
+        "pursuit"
+      ],
+      "category": "warning",
+      "omen": "흉몽",
+      "omen_en": "Ominous",
+      "score": 2,
+      "title_kr": "누군가에게 쫓기는 꿈",
+      "title_en": "Being chased",
+      "meaning_kr": "쫓기는 꿈은 압박·회피·풀지 못한 문제의 상징입니다. 쫓는 사람이 누구였는지가 압박의 정체를 알려 줍니다.",
+      "meaning_en": "A chase dream symbolises pressure, avoidance and an unsolved problem; who was chasing you shows what the pressure is.",
+      "advice_kr": "도망치고 싶은 일을 작게 쪼개 하나만 처리해 보세요.",
+      "advice_en": "Break the thing you want to run from into pieces and do one.",
+      "lucky_numbers": [
+        1,
+        2,
+        6,
+        11,
+        14,
+        22
+      ]
+    },
+    {
+      "id": "falling",
+      "keywords_kr": [
+        "추락",
+        "떨어지다",
+        "낭떠러지",
+        "높은 곳에서 떨어지다"
+      ],
+      "keywords_en": [
+        "falling",
+        "falling from a height",
+        "cliff"
+      ],
+      "category": "warning",
+      "omen": "흉몽",
+      "omen_en": "Ominous",
+      "score": 2,
+      "title_kr": "높은 곳에서 떨어지는 꿈",
+      "title_en": "Falling from a height",
+      "meaning_kr": "떨어지는 꿈은 통제감 상실과 불안의 상징입니다. 높이에서 떨어지면 성취에 대한 부담, 깨지 않고 착지하면 회복감을 뜻합니다.",
+      "meaning_en": "A falling dream symbolises loss of control and anxiety; falling from a height means burden around achievement, landing safely a sense of recovery.",
+      "advice_kr": "불안한 일의 최악 시나리오와 대비책을 한 줄씩 적어 보세요.",
+      "advice_en": "Write one line for the worst case and one for your backup plan.",
+      "lucky_numbers": [
+        1,
+        2,
+        4,
+        7,
+        13,
+        28
+      ]
+    },
+    {
+      "id": "fire",
+      "keywords_kr": [
+        "불",
+        "불이 나다",
+        "화재",
+        "불길"
+      ],
+      "keywords_en": [
+        "fire",
+        "burning",
+        "flames"
+      ],
+      "category": "warning",
+      "omen": "길몽",
+      "omen_en": "Auspicious",
+      "score": 4,
+      "title_kr": "불이 나거나 불꽃을 보는 꿈",
+      "title_en": "A fire or flames",
+      "meaning_kr": "불은 열정·정화·재물의 상징입니다. 한국 전통 꿈해몽에서 불은 길몽으로 — 재물운이 오르거나 번창한다고 봅니다. 다만 불에 타면 소모도 함께.",
+      "meaning_en": "Fire symbolises passion, purification and wealth; in Korean tradition it is auspicious, read as rising fortune or prosperity — though burning also means drain.",
+      "advice_kr": "끌리는 일에 에너지를 쏟되 번아웃을 경계하세요.",
+      "advice_en": "Pour energy into what excites you, but watch for burnout.",
+      "lucky_numbers": [
+        2,
+        4,
+        7,
+        9,
+        12,
+        27
+      ]
+    },
+    {
+      "id": "flood",
+      "keywords_kr": [
+        "홍수",
+        "물이 넘치다",
+        "물에 잠기다"
+      ],
+      "keywords_en": [
+        "flood",
+        "overflowing water",
+        "submerged"
+      ],
+      "category": "warning",
+      "omen": "반길반흉",
+      "omen_en": "Mixed",
+      "score": 3,
+      "title_kr": "홍수나 물이 넘치는 꿈",
+      "title_en": "A flood or overflowing water",
+      "meaning_kr": "홍수·물 넘침은 감정이나 상황이 통제를 벗어난 상징입니다. 물이 맑으면 기회, 흙탕물이면 혼란을 뜻합니다.",
+      "meaning_en": "A flood symbolises emotion or circumstances running out of control; clear water means opportunity, muddy water confusion.",
+      "advice_kr": "지금 과한 일이 무엇인지 하나 덜어 보세요.",
+      "advice_en": "Take one thing off your plate that is too much right now.",
+      "lucky_numbers": [
+        1,
+        2,
+        4,
+        6,
+        16,
+        26
+      ]
+    },
+    {
+      "id": "snake",
+      "keywords_kr": [
+        "뱀",
+        "뱀이 나오다",
+        "뱀에게 물리다",
+        "구렁이"
+      ],
+      "keywords_en": [
+        "snake",
+        "being bitten by a snake",
+        "serpent"
+      ],
+      "category": "warning",
+      "omen": "반길반흉",
+      "omen_en": "Mixed",
+      "score": 3,
+      "title_kr": "뱀을 보거나 뱀에게 물리는 꿈",
+      "title_en": "Seeing a snake or being bitten",
+      "meaning_kr": "뱀은 재물·지혜·유혹의 상징입니다. 물리면 배신이나 주의, 뱀이 따라오면 재물운이 온다는 양면의 전승입니다.",
+      "meaning_en": "The snake symbolises wealth, wisdom and temptation; a bite warns of betrayal or caution, while a snake following you signals coming wealth — a two-sided omen.",
+      "advice_kr": "달콤한 유혹일수록 조건을 꼼꼼히 살펴보세요.",
+      "advice_en": "The sweeter the offer, the more closely you should check the terms.",
+      "lucky_numbers": [
+        2,
+        5,
+        6,
+        7,
+        16,
+        27
+      ]
+    },
+    {
+      "id": "dog_bite",
+      "keywords_kr": [
+        "개에게 물리다",
+        "개가 짖다",
+        "사나운 개"
+      ],
+      "keywords_en": [
+        "dog bite",
+        "barking dog",
+        "fierce dog"
+      ],
+      "category": "warning",
+      "omen": "흉몽",
+      "omen_en": "Ominous",
+      "score": 2,
+      "title_kr": "개에게 물리거나 개가 짖는 꿈",
+      "title_en": "Being bitten by a dog or a dog barking",
+      "meaning_kr": "개에게 물리는 꿈은 가까운 관계의 갈등이나 주의해야 할 사람에 대한 경고로 읽습니다. 짖는 개는 말을 조심하라는 신호입니다.",
+      "meaning_en": "A dog bite is read as a warning about conflict with someone close or a person to be careful with; a barking dog says watch your words.",
+      "advice_kr": "요즘 신경 쓰이는 관계의 경계를 한 번 그어 보세요.",
+      "advice_en": "Draw one clear boundary in the relationship that has been on your mind.",
+      "lucky_numbers": [
+        2,
+        8,
+        11,
+        17,
+        23
+      ]
+    },
+    {
+      "id": "war",
+      "keywords_kr": [
+        "전쟁",
+        "전투",
+        "싸움터"
+      ],
+      "keywords_en": [
+        "war",
+        "battle",
+        "battlefield"
+      ],
+      "category": "warning",
+      "omen": "흉몽",
+      "omen_en": "Ominous",
+      "score": 1,
+      "title_kr": "전쟁터에 있거나 싸우는 꿈",
+      "title_en": "Being at war or fighting",
+      "meaning_kr": "전쟁·전투 꿈은 갈등·경쟁·압박의 상징입니다. 큰 싸움 속에서도 피하지 않고 맞서는 마음을 비춥니다.",
+      "meaning_en": "A war dream symbolises conflict, competition and pressure; it mirrors a will to stand your ground rather than flee.",
+      "advice_kr": "경쟁보다 협력할 수 있는 고리를 찾아 보세요.",
+      "advice_en": "Look for a link where you can cooperate rather than compete.",
+      "lucky_numbers": [
+        1,
+        4,
+        9,
+        11,
+        19,
+        29
+      ]
+    },
+    {
+      "id": "earthquake",
+      "keywords_kr": [
+        "지진",
+        "땅이 흔들리다",
+        "땅이 갈라지다"
+      ],
+      "keywords_en": [
+        "earthquake",
+        "shaking ground",
+        "crack in the earth"
+      ],
+      "category": "warning",
+      "omen": "흉몽",
+      "omen_en": "Ominous",
+      "score": 2,
+      "title_kr": "지진이 나거나 땅이 흔들리는 꿈",
+      "title_en": "An earthquake or shaking ground",
+      "meaning_kr": "지진·땅이 흔들리는 꿈은 기반의 흔들림과 큰 변화의 기대를 상징합니다. 삶의 틀이 바뀔 신호일 수 있어요.",
+      "meaning_en": "An earthquake dream symbolises a shaking foundation and anticipation of big change — a sign the frame of life may shift.",
+      "advice_kr": "변할 것과 지킬 것을 나눠 적어 보세요.",
+      "advice_en": "List what will change and what you will keep.",
+      "lucky_numbers": [
+        1,
+        2,
+        5,
+        8,
+        15,
+        25
+      ]
+    },
+    {
+      "id": "drowning",
+      "keywords_kr": [
+        "물에 빠지다",
+        "익사",
+        "물속으로"
+      ],
+      "keywords_en": [
+        "drowning",
+        "sinking",
+        "falling into water"
+      ],
+      "category": "warning",
+      "omen": "흉몽",
+      "omen_en": "Ominous",
+      "score": 2,
+      "title_kr": "물에 빠지는 꿈",
+      "title_en": "Drowning or sinking",
+      "meaning_kr": "물에 빠지는 꿈은 감정의 과부하·통제 상실의 상징입니다. 헤엄쳐 나오면 회복 가능성을 뜻합니다.",
+      "meaning_en": "Dreaming of drowning symbolises emotional overload and loss of control; swimming out means recovery is possible.",
+      "advice_kr": "숨이 막히는 일은 잠시 멈추고 도움을 요청하세요.",
+      "advice_en": "Pause what is suffocating you and ask for help.",
+      "lucky_numbers": [
+        1,
+        4,
+        6,
+        7,
+        16,
+        29
+      ]
+    },
+    {
+      "id": "tomb",
+      "keywords_kr": [
+        "무덤",
+        "해골",
+        "뼈",
+        "묘지"
+      ],
+      "keywords_en": [
+        "tomb",
+        "skeleton",
+        "graveyard"
+      ],
+      "category": "warning",
+      "omen": "반길반흉",
+      "omen_en": "Mixed",
+      "score": 3,
+      "title_kr": "무덤이나 해골을 보는 꿈",
+      "title_en": "Seeing a tomb or skeletons",
+      "meaning_kr": "무덤·해골 꿈은 지난 일의 마무리와 재생을 상징합니다. 조상이 나오면 조언·응원의 메시지로 읽기도 합니다.",
+      "meaning_en": "A tomb or skeleton dream symbolises closing the past and rebirth; an ancestor appearing may be read as advice or encouragement.",
+      "advice_kr": "묻어 둔 과거의 일을 정리하고 새 출발을 적어 보세요.",
+      "advice_en": "Tidy something from the past you buried and write your fresh start.",
+      "lucky_numbers": [
+        4,
+        5,
+        9,
+        12,
+        24,
+        31
+      ]
+    },
+    {
+      "id": "house",
+      "keywords_kr": [
+        "집",
+        "집을 보다",
+        "집을 사다",
+        "새 집"
+      ],
+      "keywords_en": [
+        "house",
+        "home",
+        "buying a house"
+      ],
+      "category": "change",
+      "omen": "길몽",
+      "omen_en": "Auspicious",
+      "score": 4,
+      "title_kr": "집을 보거나 새 집에 들어가는 꿈",
+      "title_en": "Seeing a house or moving into a new home",
+      "meaning_kr": "집은 나·가정·안정의 상징입니다. 새 집에 들어가면 기반이 튼튼해지고, 집이 무너지면 가족·생활의 흔들림을 비춥니다.",
+      "meaning_en": "A house symbolises the self, family and stability; entering a new home means a firmer base, a collapsing house mirrors shaky family or daily life.",
+      "advice_kr": "집 안 대청소나 작은 고치기로 생활의 기반을 다져 보세요.",
+      "advice_en": "Deep-clean or fix something small at home to firm up your base.",
+      "lucky_numbers": [
+        2,
+        5,
+        8,
+        10,
+        12,
+        21
+      ]
+    },
+    {
+      "id": "apartment",
+      "keywords_kr": [
+        "아파트",
+        "아파트를 보다",
+        "분양",
+        "입주"
+      ],
+      "keywords_en": [
+        "apartment",
+        "new flat",
+        "moving in"
+      ],
+      "category": "change",
+      "omen": "길몽",
+      "omen_en": "Auspicious",
+      "score": 4,
+      "title_kr": "아파트를 보거나 입주하는 꿈",
+      "title_en": "Viewing or moving into an apartment",
+      "meaning_kr": "아파트는 현대적 주거·자산·안정의 상징입니다. 밝은 아파트를 보면 기반 상승, 낡은 아파트는 점검을 뜻합니다.",
+      "meaning_en": "An apartment symbolises modern housing, assets and stability; a bright one means a rising base, a shabby one a need to check things over.",
+      "advice_kr": "살고 있는 집의 상태와 주거 계획을 한 번 점검해 보세요.",
+      "advice_en": "Check the state of your home and your housing plan once.",
+      "lucky_numbers": [
+        2,
+        4,
+        10,
+        12,
+        18,
+        25
+      ]
+    },
+    {
+      "id": "moving",
+      "keywords_kr": [
+        "이사",
+        "이사를 가다",
+        "짐을 옮기다",
+        "이삿짐"
+      ],
+      "keywords_en": [
+        "moving house",
+        "relocation",
+        "packing boxes"
+      ],
+      "category": "change",
+      "omen": "길몽",
+      "omen_en": "Auspicious",
+      "score": 4,
+      "title_kr": "이사하는 꿈",
+      "title_en": "Moving house",
+      "meaning_kr": "이사 꿈은 환경 변화·새 출발의 상징입니다. 짐이 가벼우면 좋은 변화, 무거우면 미련을 비춥니다.",
+      "meaning_en": "Moving symbolises a change of surroundings and a fresh start; light luggage means good change, heavy luggage lingering attachment.",
+      "advice_kr": "바꾸고 싶은 환경 한 가지를 작게 시작해 보세요.",
+      "advice_en": "Start small on one thing in your surroundings you want to change.",
+      "lucky_numbers": [
+        2,
+        4,
+        8,
+        12,
+        16,
+        24
+      ]
+    },
+    {
+      "id": "water",
+      "keywords_kr": [
+        "물",
+        "맑은 물",
+        "물이 흐르다",
+        "물을 마시다"
+      ],
+      "keywords_en": [
+        "water",
+        "clear water",
+        "drinking water"
+      ],
+      "category": "change",
+      "omen": "길몽",
+      "omen_en": "Auspicious",
+      "score": 4,
+      "title_kr": "맑은 물을 보거나 마시는 꿈",
+      "title_en": "Seeing or drinking clear water",
+      "meaning_kr": "맑은 물은 생명력·지혜·재물의 상징입니다. 물을 마시거나 흐르는 물을 보면 기운이 맑아지고 일이 순조롭다는 길몽입니다.",
+      "meaning_en": "Clear water symbolises vitality, wisdom and wealth; drinking it or watching it flow is a good omen for clarity and smooth progress.",
+      "advice_kr": "물을 자주 마시고, 머릿속 생각을 흐르게 두세요.",
+      "advice_en": "Drink water often and let your thoughts flow.",
+      "lucky_numbers": [
+        1,
+        6,
+        8,
+        13,
+        16,
+        21
+      ]
+    },
+    {
+      "id": "sea",
+      "keywords_kr": [
+        "바다",
+        "바다를 보다",
+        "해변",
+        "파도"
+      ],
+      "keywords_en": [
+        "sea",
+        "ocean",
+        "beach",
+        "waves"
+      ],
+      "category": "change",
+      "omen": "길몽",
+      "omen_en": "Auspicious",
+      "score": 4,
+      "title_kr": "바다를 보거나 바다에 들어가는 꿈",
+      "title_en": "Seeing the sea or entering it",
+      "meaning_kr": "바다는 큰 가능성·감정·모험의 상징입니다. 잔잔한 바다는 안정, 높은 파도는 큰 변화와 도전을 뜻합니다.",
+      "meaning_en": "The sea symbolises big possibility, emotion and adventure; a calm sea means stability, high waves a big change or challenge.",
+      "advice_kr": "큰 결정은 파도가 잔잔해질 때까지 기다려 보세요.",
+      "advice_en": "Wait for the waves to calm before the big decision.",
+      "lucky_numbers": [
+        1,
+        6,
+        9,
+        16,
+        21,
+        33
+      ]
+    },
+    {
+      "id": "river",
+      "keywords_kr": [
+        "강",
+        "냇물",
+        "시냇물",
+        "물가"
+      ],
+      "keywords_en": [
+        "river",
+        "stream",
+        "riverside"
+      ],
+      "category": "change",
+      "omen": "길몽",
+      "omen_en": "Auspicious",
+      "score": 3,
+      "title_kr": "강이나 냇물을 건너는 꿈",
+      "title_en": "Crossing a river or stream",
+      "meaning_kr": "강·냇물은 흐름·전환·극복의 상징입니다. 강을 건너면 성공, 물이 넘치면 통제 상실을 뜻합니다.",
+      "meaning_en": "A river symbolises flow, transition and overcoming; crossing it means success, overflowing water loss of control.",
+      "advice_kr": "건너고 싶은 단계가 있다면 작은 발판부터 놓아 보세요.",
+      "advice_en": "If there is a stage you want to cross, lay the first stepping stone.",
+      "lucky_numbers": [
+        1,
+        3,
+        6,
+        16,
+        21,
+        27
+      ]
+    },
+    {
+      "id": "rain",
+      "keywords_kr": [
+        "비",
+        "비가 내리다",
+        "소나기",
+        "빗속"
+      ],
+      "keywords_en": [
+        "rain",
+        "downpour",
+        "in the rain"
+      ],
+      "category": "change",
+      "omen": "길몽",
+      "omen_en": "Auspicious",
+      "score": 3,
+      "title_kr": "비가 내리는 꿈",
+      "title_en": "Rain falling",
+      "meaning_kr": "비는 정화·기회·풍요의 상징입니다. 단비는 좋은 소식과 돈이 오른다고 보고, 폭우는 감정의 과잉을 뜻합니다.",
+      "meaning_en": "Rain symbolises cleansing, opportunity and plenty; gentle rain is read as good news and rising money, a downpour as overflowing emotion.",
+      "advice_kr": "우산 하나 챙기듯 작은 준비로 하루를 여유 있게 보내세요.",
+      "advice_en": "Pack one small preparation like an umbrella and take the day at ease.",
+      "lucky_numbers": [
+        1,
+        3,
+        6,
+        12,
+        16,
+        22
+      ]
+    },
+    {
+      "id": "snow",
+      "keywords_kr": [
+        "눈",
+        "눈이 내리다",
+        "눈밭",
+        "눈사람"
+      ],
+      "keywords_en": [
+        "snow",
+        "snowfall",
+        "snowfield"
+      ],
+      "category": "change",
+      "omen": "길몽",
+      "omen_en": "Auspicious",
+      "score": 3,
+      "title_kr": "눈이 내리는 꿈",
+      "title_en": "Snow falling",
+      "meaning_kr": "눈은 정화·휴식·순수의 상징입니다. 소복한 눈은 마음이 정리되고 새 출발이 가까워진다는 뜻입니다.",
+      "meaning_en": "Snow symbolises purification, rest and purity; a thick white cover means a cleared mind and a fresh start near.",
+      "advice_kr": "조용히 쉬며 마음을 정리해 보세요.",
+      "advice_en": "Rest quietly and let your mind settle.",
+      "lucky_numbers": [
+        1,
+        2,
+        6,
+        12,
+        16,
+        24
+      ]
+    },
+    {
+      "id": "rainbow",
+      "keywords_kr": [
+        "무지개",
+        "무지개가 뜨다"
+      ],
+      "keywords_en": [
+        "rainbow"
+      ],
+      "category": "change",
+      "omen": "길몽",
+      "omen_en": "Auspicious",
+      "score": 5,
+      "title_kr": "무지개를 보는 꿈",
+      "title_en": "Seeing a rainbow",
+      "meaning_kr": "무지개는 화해·행운·새 시작의 상징입니다. 꿈에서 무지개를 보면 오래 기다린 일이 결실을 맺는다는 길몽입니다.",
+      "meaning_en": "A rainbow symbolises reconciliation, luck and a new start; seeing one means something long awaited comes to fruit.",
+      "advice_kr": "기다려 온 일의 마무리 날짜를 잡아 보세요.",
+      "advice_en": "Set a finishing date for what you have been waiting on.",
+      "lucky_numbers": [
+        1,
+        3,
+        5,
+        7,
+        12,
+        21
+      ]
+    },
+    {
+      "id": "sky",
+      "keywords_kr": [
+        "하늘",
+        "하늘이 맑다",
+        "하늘로 오르다",
+        "구름"
+      ],
+      "keywords_en": [
+        "sky",
+        "clear sky",
+        "rising into the sky",
+        "clouds"
+      ],
+      "category": "change",
+      "omen": "길몽",
+      "omen_en": "Auspicious",
+      "score": 4,
+      "title_kr": "하늘을 보거나 하늘로 오르는 꿈",
+      "title_en": "Looking at the sky or rising into it",
+      "meaning_kr": "하늘은 자유·비전·가능성의 상징입니다. 맑은 하늘은 마음이 열리고, 하늘로 오르면 큰 목표를 향하는 기대를 뜻합니다.",
+      "meaning_en": "The sky symbolises freedom, vision and possibility; a clear sky means an open mind, rising into it hope toward a big goal.",
+      "advice_kr": "한 달 뒤의 목표를 한 줄로 적어 보세요.",
+      "advice_en": "Write your goal for a month from now in one line.",
+      "lucky_numbers": [
+        1,
+        3,
+        9,
+        12,
+        21,
+        33
+      ]
+    },
+    {
+      "id": "sun",
+      "keywords_kr": [
+        "해",
+        "태양",
+        "해가 뜨다",
+        "햇살"
+      ],
+      "keywords_en": [
+        "sun",
+        "sunrise",
+        "sunshine"
+      ],
+      "category": "change",
+      "omen": "길몽",
+      "omen_en": "Auspicious",
+      "score": 5,
+      "title_kr": "해가 뜨거나 태양을 보는 꿈",
+      "title_en": "Sunrise or seeing the sun",
+      "meaning_kr": "해는 생명력·성공·명예의 상징입니다. 해가 뜨는 꿈은 새로운 시작과 승리의 길조로, 가장 큰 길몽 중 하나입니다.",
+      "meaning_en": "The sun symbolises vitality, success and honour; sunrise is a great omen of a new start and victory — one of the strongest good dreams.",
+      "advice_kr": "새로 시작하는 일에 이름을 붙이고 첫 단계를 정하세요.",
+      "advice_en": "Name the new thing and set its first step.",
+      "lucky_numbers": [
+        1,
+        3,
+        9,
+        12,
+        21,
+        31
+      ]
+    },
+    {
+      "id": "moon",
+      "keywords_kr": [
+        "달",
+        "보름달",
+        "달빛"
+      ],
+      "keywords_en": [
+        "moon",
+        "full moon",
+        "moonlight"
+      ],
+      "category": "change",
+      "omen": "길몽",
+      "omen_en": "Auspicious",
+      "score": 4,
+      "title_kr": "달을 보는 꿈",
+      "title_en": "Seeing the moon",
+      "meaning_kr": "달은 감성·직관·주기와 회복의 상징입니다. 보름달은 성취와 풍요, 초승달은 새 시작을 뜻합니다.",
+      "meaning_en": "The moon symbolises sensibility, intuition, cycles and recovery; a full moon means achievement and plenty, a crescent a new start.",
+      "advice_kr": "감정과 직관의 목소리를 메모해 보세요.",
+      "advice_en": "Note down what your feelings and intuition are saying.",
+      "lucky_numbers": [
+        3,
+        8,
+        12,
+        15,
+        24,
+        27
+      ]
+    },
+    {
+      "id": "star",
+      "keywords_kr": [
+        "별",
+        "별이 빛나다",
+        "별을 따다",
+        "별이 떨어지다"
+      ],
+      "keywords_en": [
+        "star",
+        "stars shining",
+        "picking a star",
+        "shooting star"
+      ],
+      "category": "change",
+      "omen": "길몽",
+      "omen_en": "Auspicious",
+      "score": 4,
+      "title_kr": "별을 보거나 별을 따는 꿈",
+      "title_en": "Seeing stars or picking one",
+      "meaning_kr": "별은 희망·목표·인도의 상징입니다. 별을 따면 목표 달성, 별이 떨어지면 아쉬움과 변화의 신호로 읽습니다.",
+      "meaning_en": "Stars symbolise hope, goals and guidance; picking one means reaching a goal, a falling star a sign of regret and change.",
+      "advice_kr": "오늘의 가장 중요한 목표 하나를 골라 보세요.",
+      "advice_en": "Choose the single most important goal for today.",
+      "lucky_numbers": [
+        1,
+        3,
+        8,
+        9,
+        12,
+        21
+      ]
+    },
+    {
+      "id": "mountain",
+      "keywords_kr": [
+        "산",
+        "산을 오르다",
+        "산을 보다",
+        "산 정상"
+      ],
+      "keywords_en": [
+        "mountain",
+        "climbing a mountain",
+        "mountain view"
+      ],
+      "category": "change",
+      "omen": "길몽",
+      "omen_en": "Auspicious",
+      "score": 3,
+      "title_kr": "산을 보거나 오르는 꿈",
+      "title_en": "Seeing or climbing a mountain",
+      "meaning_kr": "산은 도전·기반·목표의 상징입니다. 높은 산을 오르면 노력 끝의 성취, 산이 막히면 우회를 뜻합니다.",
+      "meaning_en": "A mountain symbolises challenge, foundation and goal; climbing a high one means achievement after effort, a blocked mountain a detour.",
+      "advice_kr": "막힌 길을 돌아갈 대안을 하나 찾아 보세요.",
+      "advice_en": "Find one alternative around whatever is blocked.",
+      "lucky_numbers": [
+        3,
+        5,
+        8,
+        10,
+        12,
+        25
+      ]
+    },
+    {
+      "id": "climb",
+      "keywords_kr": [
+        "정상",
+        "꼭대기",
+        "산에 오르다",
+        "계단을 오르다"
+      ],
+      "keywords_en": [
+        "summit",
+        "top",
+        "reaching the peak"
+      ],
+      "category": "change",
+      "omen": "길몽",
+      "omen_en": "Auspicious",
+      "score": 4,
+      "title_kr": "높은 곳에 오르는 꿈",
+      "title_en": "Reaching a high place",
+      "meaning_kr": "정상·높은 곳에 오르는 꿈은 성공·승진·인정의 길조입니다. 오르기만 하면 마음이 편해지고 더 큰 자리를 향한다는 뜻입니다.",
+      "meaning_en": "Reaching a summit is a good omen for success, promotion and recognition; climbing with ease means aiming for a bigger seat.",
+      "advice_kr": "한 단계 더 오르기 위한 준비를 적어 보세요.",
+      "advice_en": "Write down the preparation for climbing one level higher.",
+      "lucky_numbers": [
+        1,
+        3,
+        8,
+        9,
+        21,
+        33
+      ]
+    },
+    {
+      "id": "fly",
+      "keywords_kr": [
+        "비행",
+        "날다",
+        "하늘을 날다",
+        "날아오르다"
+      ],
+      "keywords_en": [
+        "flying",
+        "flying in the sky",
+        "soaring"
+      ],
+      "category": "change",
+      "omen": "길몽",
+      "omen_en": "Auspicious",
+      "score": 4,
+      "title_kr": "하늘을 나는 꿈",
+      "title_en": "Flying in the sky",
+      "meaning_kr": "하늘을 나는 꿈은 자유·해방·성장의 상징입니다. 자유롭게 날면 자신감과 좋은 기회, 떨어질까 봐 두려우면 불안이 크다는 신호입니다.",
+      "meaning_en": "Flying symbolises freedom, release and growth; flying freely means confidence and good chances, fearing a fall means high anxiety.",
+      "advice_kr": "하고 싶어도 미뤄 둔 일 하나를 시도해 보세요.",
+      "advice_en": "Try one thing you have wanted to do but kept postponing.",
+      "lucky_numbers": [
+        1,
+        3,
+        6,
+        8,
+        9,
+        12
+      ]
+    },
+    {
+      "id": "airplane",
+      "keywords_kr": [
+        "비행기",
+        "비행기를 타다",
+        "여행"
+      ],
+      "keywords_en": [
+        "airplane",
+        "flight",
+        "trip"
+      ],
+      "category": "change",
+      "omen": "길몽",
+      "omen_en": "Auspicious",
+      "score": 3,
+      "title_kr": "비행기를 타는 꿈",
+      "title_en": "Boarding an airplane",
+      "meaning_kr": "비행기 꿈은 도약·목표·여행의 상징입니다. 이륙이 순조로우면 성취, 늦거나 흔들리면 준비를 뜻합니다.",
+      "meaning_en": "An airplane dream symbolises a leap, a goal or a journey; a smooth take-off means achievement, delays or shaking mean preparation.",
+      "advice_kr": "다음 달의 큰 목표를 한 줄로 적어 보세요.",
+      "advice_en": "Write your big goal for next month in one line.",
+      "lucky_numbers": [
+        1,
+        3,
+        7,
+        9,
+        12,
+        21
+      ]
+    },
+    {
+      "id": "train",
+      "keywords_kr": [
+        "기차",
+        "기차를 타다",
+        "지하철"
+      ],
+      "keywords_en": [
+        "train",
+        "subway",
+        "railway"
+      ],
+      "category": "change",
+      "omen": "길몽",
+      "omen_en": "Auspicious",
+      "score": 3,
+      "title_kr": "기차를 타는 꿈",
+      "title_en": "Taking a train",
+      "meaning_kr": "기차 꿈은 인생의 궤도·진행·시간의 상징입니다. 맞는 기차를 타면 순조로움, 놓치면 기회 상실에 대한 두려움을 비춥니다.",
+      "meaning_en": "A train dream symbolises the track, progress and timing of life; catching the right one means smooth going, missing it a fear of lost chances.",
+      "advice_kr": "지금 타고 있는 일의 속도를 점검해 보세요.",
+      "advice_en": "Check the pace of what you are currently on board with.",
+      "lucky_numbers": [
+        1,
+        3,
+        4,
+        7,
+        12,
+        21
+      ]
+    },
+    {
+      "id": "car",
+      "keywords_kr": [
+        "자동차",
+        "차를 타다",
+        "운전"
+      ],
+      "keywords_en": [
+        "car",
+        "driving",
+        "passenger"
+      ],
+      "category": "change",
+      "omen": "길몽",
+      "omen_en": "Auspicious",
+      "score": 3,
+      "title_kr": "자동차를 타거나 운전하는 꿈",
+      "title_en": "Riding in or driving a car",
+      "meaning_kr": "자동차는 통제감·방향·속도의 상징입니다. 내가 운전하면 주도권, 남이 운전하면 영향을 받는 상황을 뜻합니다.",
+      "meaning_en": "A car symbolises control, direction and speed; driving yourself means you hold the wheel, being driven means someone else sets the course.",
+      "advice_kr": "내가 결정할 수 있는 것과 없는 것을 나눠 보세요.",
+      "advice_en": "Separate what you can decide from what you cannot.",
+      "lucky_numbers": [
+        1,
+        4,
+        6,
+        8,
+        12,
+        24
+      ]
+    },
+    {
+      "id": "boat",
+      "keywords_kr": [
+        "배",
+        "배를 타다",
+        "배가 침몰하다"
+      ],
+      "keywords_en": [
+        "boat",
+        "ship",
+        "sinking ship"
+      ],
+      "category": "change",
+      "omen": "길몽",
+      "omen_en": "Auspicious",
+      "score": 3,
+      "title_kr": "배를 타거나 배가 침몰하는 꿈",
+      "title_en": "Riding a boat or a sinking ship",
+      "meaning_kr": "배는 여정·진행·감정의 상징입니다. 잔잔한 물 위의 배는 순조로움, 침몰하는 배는 과부하와 두려움을 비춥니다.",
+      "meaning_en": "A boat symbolises the journey, progress and emotion; a boat on calm water means smooth sailing, a sinking ship overload and fear.",
+      "advice_kr": "무거운 짐을 하나 내려 보세요.",
+      "advice_en": "Set down one heavy load.",
+      "lucky_numbers": [
+        1,
+        3,
+        6,
+        8,
+        12,
+        21
+      ]
+    },
+    {
+      "id": "road",
+      "keywords_kr": [
+        "길",
+        "갈림길",
+        "도로",
+        "길을 걷다"
+      ],
+      "keywords_en": [
+        "road",
+        "crossroads",
+        "walking a path"
+      ],
+      "category": "change",
+      "omen": "길몽",
+      "omen_en": "Auspicious",
+      "score": 3,
+      "title_kr": "길을 걷거나 갈림길에 서는 꿈",
+      "title_en": "Walking a road or standing at a crossroads",
+      "meaning_kr": "길은 인생의 방향·선택의 상징입니다. 밝은 길·갈림길·막힌 길이 각각 기회·결정·정체를 뜻합니다.",
+      "meaning_en": "A road symbolises direction and choice in life; a bright road, a fork or a blocked road mean opportunity, decision or a stall.",
+      "advice_kr": "갈림길이라면 선택지 두 개의 장단점을 적어 보세요.",
+      "advice_en": "At a crossroads, write the pros and cons of two options.",
+      "lucky_numbers": [
+        1,
+        3,
+        4,
+        8,
+        12,
+        24
+      ]
+    },
+    {
+      "id": "stairs",
+      "keywords_kr": [
+        "계단",
+        "계단을 오르다",
+        "계단을 내려가다"
+      ],
+      "keywords_en": [
+        "stairs",
+        "climbing stairs",
+        "going down stairs"
+      ],
+      "category": "change",
+      "omen": "길몽",
+      "omen_en": "Auspicious",
+      "score": 3,
+      "title_kr": "계단을 오르거나 내려가는 꿈",
+      "title_en": "Going up or down stairs",
+      "meaning_kr": "계단은 단계적 성장과 도전의 상징입니다. 오르면 전진과 성취, 내려가면 휴식과 내려놓음을 뜻합니다.",
+      "meaning_en": "Stairs symbolise stepwise growth and challenge; going up means progress and achievement, going down rest and letting go.",
+      "advice_kr": "다음 한 단계만 정해 오늘 해낼 일로 쪼개 보세요.",
+      "advice_en": "Define only the next step and split it into what you can do today.",
+      "lucky_numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        12
+      ]
+    },
+    {
+      "id": "door",
+      "keywords_kr": [
+        "문",
+        "문을 열다",
+        "문이 열리다",
+        "문이 잠기다"
+      ],
+      "keywords_en": [
+        "door",
+        "opening a door",
+        "locked door"
+      ],
+      "category": "change",
+      "omen": "길몽",
+      "omen_en": "Auspicious",
+      "score": 3,
+      "title_kr": "문을 열거나 문이 잠기는 꿈",
+      "title_en": "Opening a door or finding it locked",
+      "meaning_kr": "문은 기회·전환·경계의 상징입니다. 문이 열리면 새로운 기회, 잠기면 준비와 보호의 신호로 읽습니다.",
+      "meaning_en": "A door symbolises opportunity, transition and boundaries; an open door means a new chance, a locked one preparation and protection.",
+      "advice_kr": "열고 싶은 문 하나를 골라 노크해 보세요.",
+      "advice_en": "Pick one door you want open and knock.",
+      "lucky_numbers": [
+        1,
+        2,
+        4,
+        8,
+        12,
+        24
+      ]
+    },
+    {
+      "id": "key",
+      "keywords_kr": [
+        "열쇠",
+        "열쇠를 줍다",
+        "열쇠로 문을 열다",
+        "자물쇠"
+      ],
+      "keywords_en": [
+        "key",
+        "finding a key",
+        "unlocking"
+      ],
+      "category": "change",
+      "omen": "길몽",
+      "omen_en": "Auspicious",
+      "score": 4,
+      "title_kr": "열쇠를 얻거나 문을 여는 꿈",
+      "title_en": "Getting a key or unlocking a door",
+      "meaning_kr": "열쇠는 해결·기회·비밀의 상징입니다. 열쇠를 얻거나 문을 여는 꿈은 막힌 문제의 해법을 찾고 기회가 열린다는 길몽입니다.",
+      "meaning_en": "A key symbolises a solution, a chance or a secret; getting one or unlocking a door means finding the answer to a stuck problem.",
+      "advice_kr": "막힌 문제 하나의 열쇠가 될 질문을 적어 보세요.",
+      "advice_en": "Write the question that could be the key to one stuck problem.",
+      "lucky_numbers": [
+        1,
+        3,
+        4,
+        8,
+        9,
+        16
+      ]
+    },
+    {
+      "id": "mirror",
+      "keywords_kr": [
+        "거울",
+        "거울을 보다",
+        "거울이 깨지다"
+      ],
+      "keywords_en": [
+        "mirror",
+        "looking in a mirror",
+        "broken mirror"
+      ],
+      "category": "change",
+      "omen": "반길반흉",
+      "omen_en": "Mixed",
+      "score": 3,
+      "title_kr": "거울을 보거나 거울이 깨지는 꿈",
+      "title_en": "Looking in a mirror or breaking one",
+      "meaning_kr": "거울은 자기 인식과 성찰의 상징입니다. 깨지는 거울은 관계·자존감의 흔들림, 맑은 거울은 자신을 잘 비추는 시기입니다.",
+      "meaning_en": "A mirror symbolises self-awareness and reflection; a broken mirror means shaken ties or self-worth, a clear one a time of seeing yourself well.",
+      "advice_kr": "지금의 나를 한 문장으로 소개해 보세요.",
+      "advice_en": "Introduce yourself in one sentence as you are now.",
+      "lucky_numbers": [
+        2,
+        3,
+        6,
+        8,
+        12,
+        22
+      ]
+    },
+    {
+      "id": "shoes",
+      "keywords_kr": [
+        "신발",
+        "신발을 잃다",
+        "신발을 벗다",
+        "구두"
+      ],
+      "keywords_en": [
+        "shoes",
+        "losing shoes",
+        "taking off shoes"
+      ],
+      "category": "change",
+      "omen": "반길반흉",
+      "omen_en": "Mixed",
+      "score": 3,
+      "title_kr": "신발을 신거나 잃어버리는 꿈",
+      "title_en": "Wearing or losing shoes",
+      "meaning_kr": "신발은 길·역할·동반자의 상징입니다. 신발을 잃으면 길을 잃는 불안, 새 신발을 신으면 새 출발을 뜻합니다.",
+      "meaning_en": "Shoes symbolise the path, your role and company; losing them means fear of losing the way, new shoes mean a fresh start.",
+      "advice_kr": "가려는 방향과 발이 맞는지 한 번 확인해 보세요.",
+      "advice_en": "Check that your feet are pointed where you actually want to go.",
+      "lucky_numbers": [
+        2,
+        4,
+        8,
+        12,
+        16,
+        24
+      ]
+    },
+    {
+      "id": "clothes",
+      "keywords_kr": [
+        "옷",
+        "옷을 갈아입다",
+        "새 옷",
+        "옷이 젖다"
+      ],
+      "keywords_en": [
+        "clothes",
+        "changing clothes",
+        "new outfit",
+        "wet clothes"
+      ],
+      "category": "change",
+      "omen": "길몽",
+      "omen_en": "Auspicious",
+      "score": 3,
+      "title_kr": "옷을 입거나 갈아입는 꿈",
+      "title_en": "Putting on or changing clothes",
+      "meaning_kr": "옷은 이미지·역할·자신감의 상징입니다. 새 옷·갈아입기는 변화와 새로운 자리, 젖은 옷은 감정의 짐을 뜻합니다.",
+      "meaning_en": "Clothes symbolise image, role and confidence; new or changed clothes mean change and a new position, wet clothes an emotional load.",
+      "advice_kr": "나답게 보이고 싶은 스타일 하나를 정해 보세요.",
+      "advice_en": "Pick one style that feels most like you.",
+      "lucky_numbers": [
+        2,
+        3,
+        5,
+        8,
+        12,
+        24
+      ]
+    },
+    {
+      "id": "phone",
+      "keywords_kr": [
+        "전화",
+        "휴대폰",
+        "연락",
+        "문자"
+      ],
+      "keywords_en": [
+        "phone",
+        "mobile",
+        "text message",
+        "call"
+      ],
+      "category": "change",
+      "omen": "반길반흉",
+      "omen_en": "Mixed",
+      "score": 3,
+      "title_kr": "전화를 받거나 거는 꿈",
+      "title_en": "Making or receiving a phone call",
+      "meaning_kr": "전화·문자 꿈은 소식·관계·연결의 상징입니다. 잘 통하면 좋은 소식, 끊기면 단절에 대한 불안을 뜻합니다.",
+      "meaning_en": "A phone dream symbolises news, connection and relationships; a clear call means good news, a cut line anxiety about disconnection.",
+      "advice_kr": "연락할 사람 한 명에게 먼저 안부를 물어 보세요.",
+      "advice_en": "Ask one person how they are doing first.",
+      "lucky_numbers": [
+        1,
+        2,
+        6,
+        12,
+        16,
+        21
+      ]
+    },
+    {
+      "id": "turtle",
+      "keywords_kr": [
+        "거북이",
+        "거북",
+        "자라"
+      ],
+      "keywords_en": [
+        "turtle",
+        "tortoise"
+      ],
+      "category": "change",
+      "omen": "길몽",
+      "omen_en": "Auspicious",
+      "score": 5,
+      "title_kr": "거북이를 보는 꿈",
+      "title_en": "Seeing a turtle",
+      "meaning_kr": "거북이는 장수·지혜·꾸준함의 상징입니다. 거북이를 보면 오래 가는 일이 이뤄지고 안정과 복이 따른다고 보는 길몽입니다.",
+      "meaning_en": "The turtle symbolises long life, wisdom and steadiness; seeing one is a good omen that lasting work is achieved and calm fortune follows.",
+      "advice_kr": "오래 가고 싶은 일을 골라 꾸준히 이어 가세요.",
+      "advice_en": "Choose the thing you want to last and keep at it steadily.",
+      "lucky_numbers": [
+        1,
+        3,
+        6,
+        8,
+        12,
+        33
+      ]
+    },
+    {
+      "id": "fish",
+      "keywords_kr": [
+        "물고기",
+        "물고기를 잡다",
+        "어항",
+        "물고기떼"
+      ],
+      "keywords_en": [
+        "fish",
+        "catching fish",
+        "school of fish"
+      ],
+      "category": "change",
+      "omen": "길몽",
+      "omen_en": "Auspicious",
+      "score": 4,
+      "title_kr": "물고기를 보거나 잡는 꿈",
+      "title_en": "Seeing or catching fish",
+      "meaning_kr": "물고기는 재물·풍요·기회의 상징입니다. 물고기를 잡으면 성취와 이득, 물고기떼는 큰 기회를 뜻합니다.",
+      "meaning_en": "Fish symbolise wealth, plenty and opportunity; catching them means achievement and gain, a school of fish a big chance.",
+      "advice_kr": "놓치고 싶지 않은 기회의 그물을 한 번 점검해 보세요.",
+      "advice_en": "Check the net you have cast for the chance you do not want to miss.",
+      "lucky_numbers": [
+        1,
+        6,
+        8,
+        12,
+        16,
+        24
+      ]
+    },
+    {
+      "id": "carp",
+      "keywords_kr": [
+        "잉어",
+        "잉어를 보다",
+        "큰 물고기",
+        "용이 되다"
+      ],
+      "keywords_en": [
+        "carp",
+        "big fish",
+        "koi"
+      ],
+      "category": "change",
+      "omen": "길몽",
+      "omen_en": "Auspicious",
+      "score": 5,
+      "title_kr": "잉어를 보거나 잡는 꿈",
+      "title_en": "Seeing or catching a carp",
+      "meaning_kr": "잉어는 출세·성공·변화(물고기가 용이 되듯)의 상징입니다. 큰 잉어일수록 큰 성취를 뜻하는 길몽입니다.",
+      "meaning_en": "The carp symbolises advancement, success and transformation (a fish turning into a dragon); the bigger the carp, the bigger the achievement.",
+      "advice_kr": "오래 키운 목표가 있다면 지금 한 걸음 더 가 보세요.",
+      "advice_en": "If you have a long-tended goal, take one more step now.",
+      "lucky_numbers": [
+        1,
+        6,
+        8,
+        9,
+        12,
+        24
+      ]
+    },
+    {
+      "id": "dragon",
+      "keywords_kr": [
+        "용",
+        "용이 하늘로",
+        "용이 되다",
+        "청룡"
+      ],
+      "keywords_en": [
+        "dragon",
+        "rising dragon",
+        "blue dragon"
+      ],
+      "category": "change",
+      "omen": "길몽",
+      "omen_en": "Auspicious",
+      "score": 5,
+      "title_kr": "용을 보거나 용이 하늘로 오르는 꿈",
+      "title_en": "Seeing a dragon or one rising to the sky",
+      "meaning_kr": "용은 최고의 권위·성공·비상의 상징입니다. 용이 하늘로 오르는 꿈은 큰 성취와 출세, 귀인의 도움을 뜻하는 대길몽입니다.",
+      "meaning_en": "The dragon symbolises the highest authority, success and soaring; a dragon rising to the sky is a great omen of big achievement and help from a benefactor.",
+      "advice_kr": "큰 목표를 향해 오늘 첫 수를 두세요.",
+      "advice_en": "Make today's first move toward the big goal.",
+      "lucky_numbers": [
+        1,
+        3,
+        5,
+        6,
+        9,
+        12
+      ]
+    },
+    {
+      "id": "tiger",
+      "keywords_kr": [
+        "호랑이",
+        "호랑이가 나오다",
+        "범"
+      ],
+      "keywords_en": [
+        "tiger",
+        "facing a tiger"
+      ],
+      "category": "change",
+      "omen": "길몽",
+      "omen_en": "Auspicious",
+      "score": 5,
+      "title_kr": "호랑이를 보거나 마주치는 꿈",
+      "title_en": "Seeing or facing a tiger",
+      "meaning_kr": "호랑이는 권위·용기·보호의 상징입니다. 호랑이를 보거나 마주하면 강한 기운과 리더십, 경쟁에서의 우위를 뜻합니다.",
+      "meaning_en": "The tiger symbolises authority, courage and protection; seeing or facing one means strong energy, leadership and the upper hand in competition.",
+      "advice_kr": "두려운 일 앞에서 용기를 내 한 걸음 떼어 보세요.",
+      "advice_en": "Take one brave step in front of what scares you.",
+      "lucky_numbers": [
+        3,
+        4,
+        7,
+        8,
+        9,
+        12
+      ]
+    },
+    {
+      "id": "dog",
+      "keywords_kr": [
+        "강아지",
+        "개",
+        "강아지가 따르다"
+      ],
+      "keywords_en": [
+        "puppy",
+        "dog",
+        "dog following you"
+      ],
+      "category": "change",
+      "omen": "길몽",
+      "omen_en": "Auspicious",
+      "score": 4,
+      "title_kr": "강아지를 보거나 강아지와 노는 꿈",
+      "title_en": "Seeing or playing with a puppy",
+      "meaning_kr": "강아지는 충성·우정·보호의 상징입니다. 강아지가 따르면 믿을 만한 인연과 좋은 소식이 따라온다는 길몽입니다.",
+      "meaning_en": "A puppy symbolises loyalty, friendship and protection; a puppy following you is a good omen for trustworthy ties and good news.",
+      "advice_kr": "곁에 있는 좋은 사람에게 고마움을 표현해 보세요.",
+      "advice_en": "Tell someone good beside you that you appreciate them.",
+      "lucky_numbers": [
+        2,
+        5,
+        8,
+        11,
+        12,
+        24
+      ]
+    },
+    {
+      "id": "cat",
+      "keywords_kr": [
+        "고양이",
+        "고양이가 나오다",
+        "고양이가 할퀴다"
+      ],
+      "keywords_en": [
+        "cat",
+        "scratched by a cat",
+        "kitten"
+      ],
+      "category": "change",
+      "omen": "반길반흉",
+      "omen_en": "Mixed",
+      "score": 3,
+      "title_kr": "고양이를 보는 꿈",
+      "title_en": "Seeing a cat",
+      "meaning_kr": "고양이는 독립·직관·신비의 상징입니다. 고양이가 할퀴면 관계의 긴장, 얌전하면 평온과 여유를 뜻합니다.",
+      "meaning_en": "The cat symbolises independence, intuition and mystery; a scratch means tension in a relationship, a calm cat peace and leisure.",
+      "advice_kr": "혼자만의 여유 시간을 일부러 잡아 보세요.",
+      "advice_en": "Deliberately block out some quiet time for yourself.",
+      "lucky_numbers": [
+        2,
+        4,
+        8,
+        11,
+        19,
+        27
+      ]
+    },
+    {
+      "id": "bird",
+      "keywords_kr": [
+        "새",
+        "새가 날다",
+        "새를 잡다",
+        "파랑새"
+      ],
+      "keywords_en": [
+        "bird",
+        "birds flying",
+        "catching a bird",
+        "bluebird"
+      ],
+      "category": "change",
+      "omen": "길몽",
+      "omen_en": "Auspicious",
+      "score": 4,
+      "title_kr": "새를 보거나 새가 날아가는 꿈",
+      "title_en": "Seeing birds or one flying away",
+      "meaning_kr": "새는 자유·소식·희망의 상징입니다. 새가 날아가면 기회가 떠남, 내 곁에 머물면 좋은 소식이 온다는 뜻입니다.",
+      "meaning_en": "Birds symbolise freedom, news and hope; one flying away means a chance departing, one staying near means good news coming.",
+      "advice_kr": "좋은 소식을 기다리며 작은 연락을 먼저 해 보세요.",
+      "advice_en": "While waiting for good news, send a small message first.",
+      "lucky_numbers": [
+        1,
+        3,
+        6,
+        8,
+        12,
+        21
+      ]
+    },
+    {
+      "id": "butterfly",
+      "keywords_kr": [
+        "나비",
+        "나비를 보다",
+        "나비가 날다"
+      ],
+      "keywords_en": [
+        "butterfly",
+        "butterflies"
+      ],
+      "category": "change",
+      "omen": "길몽",
+      "omen_en": "Auspicious",
+      "score": 4,
+      "title_kr": "나비를 보는 꿈",
+      "title_en": "Seeing a butterfly",
+      "meaning_kr": "나비는 변화·변신·아름다움의 상징입니다. 애벌레가 나비가 되듯 큰 변화와 성장이 가까워졌다는 길몽입니다.",
+      "meaning_en": "The butterfly symbolises change, transformation and beauty; like a caterpillar becoming a butterfly, big change and growth are near.",
+      "advice_kr": "변화의 첫 단계를 하나 정해 시작해 보세요.",
+      "advice_en": "Pick one first step of the change and begin it.",
+      "lucky_numbers": [
+        2,
+        3,
+        5,
+        8,
+        12,
+        16
+      ]
+    }
+  ],
+  "number_symbol_lexicon": {
+    "note_kr": "민속 '꿈 숫자' 관행은 지역·시대·매체마다 달라 단일 정답이 없습니다. 이 DB는 다음 네 규칙을 일관되게 적용했습니다: ① 오행 하도 수리(목 3·8, 화 2·7, 토 5·10, 금 4·9, 수 1·6) ② 12지지 순번(자 1 … 해 12) ③ 전통 길수(삼 3, 칠 7, 팔 8, 구 9, 십이 12, 이십사 24 등) ④ 상징의 확장수(예: 13·14·16·18·21·22·27·28·33·36·44).",
+    "note_en": "Folk dream-number customs differ by region, era and source, so there is no single answer. This DB applies four consistent rules: (1) Hado element numbers (Wood 3·8, Fire 2·7, Earth 5·10, Metal 4·9, Water 1·6), (2) earthly-branch ordinal (Zi 1 … Hai 12), (3) traditional auspicious numbers (3, 7, 8, 9, 12, 24 …), (4) symbol extension numbers (13, 14, 16, 18, 21, 22, 27, 28, 33, 36, 44).",
+    "element_numbers": {
+      "water": [
+        1,
+        6
+      ],
+      "fire": [
+        2,
+        7
+      ],
+      "wood": [
+        3,
+        8
+      ],
+      "metal": [
+        4,
+        9
+      ],
+      "earth": [
+        5,
+        10
+      ]
+    },
+    "earthly_branch_numbers": {
+      "子": 1,
+      "丑": 2,
+      "寅": 3,
+      "卯": 4,
+      "辰": 5,
+      "巳": 6,
+      "午": 7,
+      "未": 8,
+      "申": 9,
+      "酉": 10,
+      "戌": 11,
+      "亥": 12
+    },
+    "zodiac_animal_numbers": {
+      "쥐": 1,
+      "소": 2,
+      "호랑이": 3,
+      "토끼": 4,
+      "용": 5,
+      "뱀": 6,
+      "말": 7,
+      "양": 8,
+      "원숭이": 9,
+      "닭": 10,
+      "개": 11,
+      "돼지": 12
+    },
+    "auspicious_numbers": [
+      3,
+      7,
+      8,
+      9,
+      12,
+      21,
+      24,
+      27,
+      33,
+      36,
+      44
+    ]
+  },
+  "lucky_six_rules": {
+    "range": [
+      1,
+      45
+    ],
+    "count": 6,
+    "unique": true,
+    "sort": "ascending",
+    "inputs": {
+      "dream_lucky_numbers": "선택한 꿈 항목의 lucky_numbers (1~45, 3~6개, 오름차순)",
+      "today": "오늘 양력 날짜 Y, M, D",
+      "dmElIdx": "사용자 일간(천간) 오행 인덱스: wood 0, fire 1, earth 2, metal 3, water 4",
+      "yongElIdx": "사용자 용신 오행 인덱스(없으면 일간 오행과 동일하게 사용)",
+      "variant": "0 = 기본 조합, 1·2·3… = '다시 조합' 변형 시드"
+    },
+    "element_numbers": {
+      "water": [
+        1,
+        6
+      ],
+      "fire": [
+        2,
+        7
+      ],
+      "wood": [
+        3,
+        8
+      ],
+      "metal": [
+        4,
+        9
+      ],
+      "earth": [
+        5,
+        10
+      ]
+    },
+    "auspicious_pool": [
+      3,
+      7,
+      8,
+      9,
+      12,
+      21,
+      24,
+      27,
+      33
+    ],
+    "seed_formula": "seed = (Y * M * D + dmElIdx * 11 + variant * 17) % 45",
+    "stream_formula": "stream[i] = ((seed + i * 7) % 45) + 1   (i = 0,1,2,…; 7과 45는 서로소라 45개를 모두 돈다)",
+    "steps_kr": [
+      "① 선택한 꿈의 lucky_numbers를 우선 채택합니다(variant 0은 전부, variant ≥ 1은 앞의 최대 3개만 앵커로 유지).",
+      "② 6개가 다 차지 않으면 '채움 풀'을 시드만큼 회전시켜 부족분을 채웁니다. 풀 = 일간 오행 수리(2개) + 용신 오행 수리(2개) + 길수 풀 [3,7,8,9,12,21,24,27,33].",
+      "③ 그래도 부족하면 시드 스트림 stream[i]에서 중복을 건너뛰며 채웁니다.",
+      "④ 1~45 범위, 중복 0, 오름차순 정렬해 6개를 돌려줍니다.",
+      "⑤ '다시 조합'은 variant를 1씩 올려 다시 계산합니다 — 같은 꿈이라도 새 조합이 나옵니다."
+    ],
+    "steps_en": [
+      "1. Adopt the chosen dream's lucky_numbers first (all of them for variant 0; for variant ≥ 1 keep only the first up to 3 as anchors).",
+      "2. If fewer than 6, fill the gap from the 'fill pool' rotated by the seed: pool = day-master element numbers (2) + yong element numbers (2) + auspicious pool [3,7,8,9,12,21,24,27,33].",
+      "3. If still short, fill from the seeded stream stream[i], skipping duplicates.",
+      "4. Return 6 unique numbers in 1–45 sorted ascending.",
+      "5. 'Reshuffle' increments variant by 1 and recomputes — the same dream yields a new combination."
+    ],
+    "js_snippet": "const ELN={wood:[3,8],fire:[2,7],earth:[5,10],metal:[4,9],water:[1,6]};\nconst ORD=['wood','fire','earth','metal','water'];\nconst AUSP=[3,7,8,9,12,21,24,27,33];\nfunction luckySix(dreamNums,o){\n  const seed=((o.Y*o.M*o.D)+o.dmElIdx*11+o.variant*17)%45;\n  const picked=[];\n  const add=n=>{if(n>=1&&n<=45&&!picked.includes(n)&&picked.length<6)picked.push(n);};\n  if(o.variant===0)dreamNums.forEach(add);\n  else dreamNums.slice(0,Math.min(3,dreamNums.length)).forEach(add);\n  const pool=ELN[ORD[o.dmElIdx]].concat(ELN[ORD[o.yongElIdx]],AUSP);\n  const rot=seed%pool.length;\n  pool.slice(rot).concat(pool.slice(0,rot)).forEach(add);\n  for(let i=0;picked.length<6&&i<200;i++)add(((seed+i*7)%45)+1);\n  for(let n=1;picked.length<6&&n<=45;n++)add(n);\n  return picked.sort((a,b)=>a-b);\n}",
+    "examples": [
+      {
+        "label_kr": "기본 조합 — 꿈 '지갑'(5개) + 2026-12-29 + 일간/용신 목(木)",
+        "label_en": "Default — dream 'wallet' (5 numbers) + 2026-12-29 + day-master/yong Wood",
+        "input": {
+          "dream_id": "wallet",
+          "dream_lucky_numbers": [
+            4,
+            6,
+            9,
+            16,
+            28
+          ],
+          "Y": 2026,
+          "M": 12,
+          "D": 29,
+          "dmElIdx": 0,
+          "yongElIdx": 0,
+          "variant": 0
+        },
+        "seed": 33,
+        "result": [
+          4,
+          6,
+          9,
+          12,
+          16,
+          28
+        ]
+      },
+      {
+        "label_kr": "다시 조합 — 같은 꿈, variant 1",
+        "label_en": "Reshuffle — same dream, variant 1",
+        "input": {
+          "dream_id": "wallet",
+          "Y": 2026,
+          "M": 12,
+          "D": 29,
+          "dmElIdx": 0,
+          "yongElIdx": 0,
+          "variant": 1
+        },
+        "seed": 5,
+        "result": [
+          4,
+          6,
+          7,
+          8,
+          9,
+          12
+        ]
+      },
+      {
+        "label_kr": "6개 완성 예 — 꿈 '돼지'(6개)",
+        "label_en": "Already complete — dream 'pig' (6 numbers)",
+        "input": {
+          "dream_id": "pig",
+          "dream_lucky_numbers": [
+            1,
+            6,
+            8,
+            12,
+            24,
+            36
+          ],
+          "Y": 2026,
+          "M": 12,
+          "D": 29,
+          "dmElIdx": 0,
+          "yongElIdx": 0,
+          "variant": 0
+        },
+        "seed": 33,
+        "result": [
+          1,
+          6,
+          8,
+          12,
+          24,
+          36
+        ]
+      },
+      {
+        "label_kr": "다시 조합 변형 예 — 꿈 '돈', variant 2",
+        "label_en": "Reshuffle example — dream 'money', variant 2",
+        "input": {
+          "dream_id": "money",
+          "Y": 2026,
+          "M": 12,
+          "D": 29,
+          "dmElIdx": 0,
+          "yongElIdx": 0,
+          "variant": 2
+        },
+        "seed": 22,
+        "result": [
+          1,
+          4,
+          6,
+          21,
+          24,
+          27
+        ]
+      }
+    ]
+  },
+  "number_usage_guides": [
+    {
+      "id": "fun_draw",
+      "emoji": "🎲",
+      "title_kr": "재미·추첨 참고 (로또 1~45 형식)",
+      "title_en": "Just for fun — a 1–45 draw",
+      "how_to_use_kr": [
+        "오늘 본 꿈을 고르면 그 꿈의 lucky_numbers가 먼저 담기고, 부족한 자리는 오늘 날짜와 내 일간 오행 숫자로 채워 6개가 됩니다.",
+        "결과는 1~45, 중복 없이 오름차순 6개입니다. '다시 조합'을 누르면 같은 꿈이라도 새 조합이 나옵니다.",
+        "마음에 들지 않으면 여러 번 다시 조합해 보세요. 숫자는 놀이와 참고를 위한 것입니다."
+      ],
+      "how_to_use_en": [
+        "Pick the dream you had today: its lucky_numbers are taken first, and any gap is filled from today's date and your day-master element numbers to make six.",
+        "The result is six unique numbers in 1–45, sorted ascending. 'Reshuffle' produces a new combination for the same dream.",
+        "Reshuffle as often as you like; the numbers are for play and reference."
+      ],
+      "matching_tips_kr": [
+        "꿈의 lucky_numbers가 6개면 그대로 완성 — 이때 날짜·일간 숫자는 쓰이지 않습니다.",
+        "숫자를 임의로 바꾸고 싶으면 '다시 조합'을 사용하세요(앵커 3개 + 새 시드)."
+      ],
+      "matching_tips_en": [
+        "If the dream already has 6 lucky_numbers, the set is complete — date and element numbers are not needed.",
+        "To vary the set, use 'Reshuffle' (3 anchors + a new seed)."
+      ],
+      "disclaimer_kr": "당첨을 보장하지 않는 오락·참고용입니다.",
+      "disclaimer_en": "For entertainment and reference only — no guarantee of winning."
+    },
+    {
+      "id": "moving_date",
+      "emoji": "🚚",
+      "title_kr": "이사일 선택 참고",
+      "title_en": "Choosing a moving date",
+      "how_to_use_kr": [
+        "뽑힌 6개 중 1~31 사이 숫자를 다음 달(또는 이번 달 남은 날)의 날짜 후보로 읽습니다. 예: 6 → 6일.",
+        "후보 날짜가 '손 없는 날'(음력 끝자리 9·0)이면 우선 후보, 내 일지와 충(冲)하는 날이면 제외합니다.",
+        "실제 이삿짐·전입신고·관리비 정산 일정이 먼저이며, 숫자는 후보를 좁히는 참고로만 쓰세요."
+      ],
+      "how_to_use_en": [
+        "Read numbers 1–31 among the six as candidate dates next month (or later this month). e.g. 6 → the 6th.",
+        "Prefer a candidate that is a 'son-free day' (lunar date ending in 9 or 0); drop one that clashes (冲) with your day branch.",
+        "Real moving, address-report and utility-settlement schedules come first; use the numbers only to narrow candidates."
+      ],
+      "matching_tips_kr": [
+        "32~45 숫자는 31을 빼서 1~14일로 읽습니다.",
+        "6개 중 손 없는 날에 걸리는 날이 없으면 가장 가까운 손 없는 날을 후보에 추가하세요.",
+        "숫자에 7을 더하거나 뺀 같은 요일 날짜도 두 번째 후보로 둘 수 있습니다."
+      ],
+      "matching_tips_en": [
+        "Read 32–45 as dates by subtracting 31 (1–14).",
+        "If none of the six lands on a son-free day, add the nearest son-free day as a candidate.",
+        "A date ±7 days away (same weekday) can be your second candidate."
+      ],
+      "disclaimer_kr": "택일은 문화적 참고이며, 실제 계약·이사 일정은 집주인·법무사·입주 일정을 우선하세요.",
+      "disclaimer_en": "Date selection here is cultural reference only; real contract and move dates follow the landlord, lawyer and handover schedule."
+    },
+    {
+      "id": "exam_interview_date",
+      "emoji": "📝",
+      "title_kr": "시험·면접일 참고",
+      "title_en": "Choosing an exam or interview date",
+      "how_to_use_kr": [
+        "뽑힌 숫자 중 1~31인 숫자를 시험·면접·지원 마감이 있는 달의 날짜 후보로 봅니다.",
+        "그 날이 내 일지와 충·형이면 피하고, 합(육합·삼합)에 해당하는 날이면 우선 후보로 둡니다.",
+        "실제 시험일은 공고가 우선입니다 — 숫자는 준비 시작일·모의고사 날·면접 예약일처럼 내가 고를 수 있는 날에만 쓰세요."
+      ],
+      "how_to_use_en": [
+        "Read numbers 1–31 among the six as candidate dates in the month of the exam, interview or application deadline.",
+        "Avoid a date that clashes (冲) or punishes (刑) your day branch; prefer one that combines (六合·三合) with it.",
+        "The official notice comes first for the real exam date — use the numbers only for dates you can choose, like your study start day, mock test or interview booking."
+      ],
+      "matching_tips_kr": [
+        "32~45 숫자는 31을 빼서 1~14일로 읽습니다.",
+        "같은 숫자에 7을 더한 날(같은 요일)을 두 번째 후보로 두면 일정이 유연해집니다."
+      ],
+      "matching_tips_en": [
+        "Read 32–45 as dates by subtracting 31 (1–14).",
+        "A day +7 away (same weekday) makes a flexible second candidate."
+      ],
+      "disclaimer_kr": "숫자는 참고용이며, 시험 일정·공고는 반드시 공식 기관 안내를 확인하세요.",
+      "disclaimer_en": "Numbers are reference only; always check official announcements for exam dates."
+    },
+    {
+      "id": "investment_contract_bid_date",
+      "emoji": "📑",
+      "title_kr": "투자·계약·입찰일 참고",
+      "title_en": "Choosing an investment, contract or bid date",
+      "how_to_use_kr": [
+        "숫자 1~31을 계약·입찰·매매 검토 날짜 후보로 봅니다. 손 없는 날과 합일(육합·삼합)을 함께 보면 우선순위가 생깁니다.",
+        "충(冲)·형(刑)에 해당하는 날과 입찰 마감일이 겹치면 한 주 미루거나, 사전 점검일을 먼저 잡으세요.",
+        "경매 입찰처럼 법원 일정이 정해진 경우는 법원 일정이 우선이며, 숫자는 권리분석·자금 준비를 시작할 날을 고르는 데 쓰세요."
+      ],
+      "how_to_use_en": [
+        "Read numbers 1–31 as candidate dates to review a contract, bid or sale; combine with son-free days and harmony days (六合·三合) to rank them.",
+        "If a clash (冲) or punishment (刑) day coincides with a bid deadline, move it a week or set an earlier preparation day.",
+        "Where the court sets the date (e.g. an auction bid), the court date comes first; use the numbers to pick the day you begin title analysis and funding prep."
+      ],
+      "matching_tips_kr": [
+        "1~31 숫자 → 날짜, 32~45 → 31을 뺀 날짜.",
+        "투자 판단은 숫자가 아니라 실사·현금 흐름·권리분석으로 하세요."
+      ],
+      "matching_tips_en": [
+        "Numbers 1–31 → dates; 32–45 → subtract 31.",
+        "Base investment decisions on due diligence, cash flow and title analysis — not on numbers."
+      ],
+      "disclaimer_kr": "투자 권유·수익 보장이 아닙니다. 매매·입찰·대출 결정은 본인 판단과 전문가 검토로 하세요.",
+      "disclaimer_en": "Not investment advice and no guarantee of returns. Make sale, bid and loan decisions with your own judgement and professional advice."
+    }
+  ],
+  "lucky": {
+    "colors": {
+      "count": 10,
+      "rule_kr": "용신(부족한 오행)의 대표색을 메인 컬러로, 오늘 일진(지지) 오행의 색을 서브 컬러로 추천합니다. 일진 오행이 용신을 극(克)하면 서브 컬러는 용신을 생하는 오행의 색으로 바꿉니다. 용신을 극하는 오행의 색은 메인 컬러로 피합니다.",
+      "rule_en": "Use the yong element's first colour as the main colour and today's day-branch element colour as the secondary. If the day element controls your yong, swap the secondary to the colour of the element that generates your yong. Avoid using the colour of the element that controls your yong as the main colour.",
+      "palette_by_element": {
+        "wood": [
+          "wood_jade",
+          "wood_lime"
+        ],
+        "fire": [
+          "fire_vermilion",
+          "fire_coral"
+        ],
+        "earth": [
+          "earth_ochre",
+          "earth_beige"
+        ],
+        "metal": [
+          "metal_white",
+          "metal_grey"
+        ],
+        "water": [
+          "water_cobalt",
+          "water_navy"
+        ]
+      },
+      "generation_cycle": {
+        "wood": "fire",
+        "fire": "earth",
+        "earth": "metal",
+        "metal": "water",
+        "water": "wood"
+      },
+      "control_cycle": {
+        "wood": "earth",
+        "earth": "water",
+        "water": "fire",
+        "fire": "metal",
+        "metal": "wood"
+      },
+      "formula": {
+        "primary": "colors.palette_by_element[yong][0]",
+        "secondary": "palette_by_element[dayBranchElement][0]; if controls[dayBranchElement] == yong → palette_by_element[generates.yong][0]",
+        "avoid": "palette_by_element[element_that_controls_yong][0]"
+      },
+      "items": [
+        {
+          "id": "wood_jade",
+          "name_kr": "청록",
+          "name_en": "Jade Teal",
+          "hex": "#2F8F6B",
+          "element": "wood",
+          "element_kr": "목(木)",
+          "element_en": "Wood",
+          "meaning_kr": "성장·새 시작·충전",
+          "meaning_en": "Growth, new beginnings, recharging",
+          "use_kr": "새 프로젝트·학습·아침 산책",
+          "use_en": "New projects, study, a morning walk"
+        },
+        {
+          "id": "wood_lime",
+          "name_kr": "연두",
+          "name_en": "Fresh Lime",
+          "hex": "#A5C95A",
+          "element": "wood",
+          "element_kr": "목(木)",
+          "element_en": "Wood",
+          "meaning_kr": "회복·유연함·관계",
+          "meaning_en": "Recovery, flexibility, relationships",
+          "use_kr": "약속·산책·가벼운 운동",
+          "use_en": "Appointments, walks, light exercise"
+        },
+        {
+          "id": "fire_vermilion",
+          "name_kr": "주홍",
+          "name_en": "Vermilion",
+          "hex": "#E2553D",
+          "element": "fire",
+          "element_kr": "화(火)",
+          "element_en": "Fire",
+          "meaning_kr": "열정·표현·집중",
+          "meaning_en": "Passion, expression, focus",
+          "use_kr": "발표·홍보·면접·고백",
+          "use_en": "Presentations, marketing, interviews, confessions"
+        },
+        {
+          "id": "fire_coral",
+          "name_kr": "산호빛 분홍",
+          "name_en": "Coral Pink",
+          "hex": "#F28C8C",
+          "element": "fire",
+          "element_kr": "화(火)",
+          "element_en": "Fire",
+          "meaning_kr": "친밀·매력·위로",
+          "meaning_en": "Intimacy, charm, comfort",
+          "use_kr": "데이트·응원·손편지",
+          "use_en": "Dates, cheering someone on, handwritten notes"
+        },
+        {
+          "id": "earth_ochre",
+          "name_kr": "황토·골드",
+          "name_en": "Ochre Gold",
+          "hex": "#C9962E",
+          "element": "earth",
+          "element_kr": "토(土)",
+          "element_en": "Earth",
+          "meaning_kr": "중심·신뢰·축적",
+          "meaning_en": "Centre, trust, accumulation",
+          "use_kr": "계약·가계부·자산 점검",
+          "use_en": "Contracts, budgeting, reviewing assets"
+        },
+        {
+          "id": "earth_beige",
+          "name_kr": "베이지·크림",
+          "name_en": "Warm Beige",
+          "hex": "#E7D7B9",
+          "element": "earth",
+          "element_kr": "토(土)",
+          "element_en": "Earth",
+          "meaning_kr": "안정·기반·휴식",
+          "meaning_en": "Stability, foundation, rest",
+          "use_kr": "집 정리·집중 작업·가족 시간",
+          "use_en": "Tidying home, deep work, family time"
+        },
+        {
+          "id": "metal_white",
+          "name_kr": "화이트·실버",
+          "name_en": "White Silver",
+          "hex": "#E8ECEF",
+          "element": "metal",
+          "element_kr": "금(金)",
+          "element_en": "Metal",
+          "meaning_kr": "결단·정리·정산",
+          "meaning_en": "Decision, order, settling",
+          "use_kr": "정산·서류 정리·연말 결산",
+          "use_en": "Settling accounts, clearing paperwork, year-end review"
+        },
+        {
+          "id": "metal_grey",
+          "name_kr": "스틸 그레이",
+          "name_en": "Steel Grey",
+          "hex": "#6C7A89",
+          "element": "metal",
+          "element_kr": "금(金)",
+          "element_en": "Metal",
+          "meaning_kr": "규율·집중·마감",
+          "meaning_en": "Discipline, focus, deadlines",
+          "use_kr": "업무 마감·시험 준비·단식 정리",
+          "use_en": "Work deadlines, exam prep, a clear-out"
+        },
+        {
+          "id": "water_cobalt",
+          "name_kr": "코발트 블루",
+          "name_en": "Cobalt Blue",
+          "hex": "#2F6FB0",
+          "element": "water",
+          "element_kr": "수(水)",
+          "element_en": "Water",
+          "meaning_kr": "지혜·흐름·유연",
+          "meaning_en": "Wisdom, flow, flexibility",
+          "use_kr": "공부·독서·전략 회의",
+          "use_en": "Study, reading, strategy meetings"
+        },
+        {
+          "id": "water_navy",
+          "name_kr": "미드나잇 네이비",
+          "name_en": "Midnight Navy",
+          "hex": "#1C2A44",
+          "element": "water",
+          "element_kr": "수(水)",
+          "element_en": "Water",
+          "meaning_kr": "직관·휴식·수면",
+          "meaning_en": "Intuition, rest, sleep",
+          "use_kr": "수면 준비·일기·조용한 정리",
+          "use_en": "Bedtime routine, journaling, quiet tidying"
+        }
+      ]
+    },
+    "numbers": {
+      "rule_kr": "① 메인 숫자 = 용신 오행의 수리 쌍 중 오늘 날짜(일) 홀짝에 맞는 하나(짝수 날 → 첫 번째, 홀수 날 → 두 번째). ② 서브 숫자 = 용신을 생하는 오행의 수리 쌍 중 반대 홀짝의 하나. ③ 피할 숫자 = 용신을 극하는 오행의 수리 쌍 두 개.",
+      "rule_en": "① Main number = the yong element's number pair, picked by the day parity (even day → first, odd day → second). ② Secondary = the pair of the element that generates your yong, opposite parity. ③ Avoid = both numbers of the element that controls your yong.",
+      "haeng_numbers": {
+        "water": [
+          1,
+          6
+        ],
+        "fire": [
+          2,
+          7
+        ],
+        "wood": [
+          3,
+          8
+        ],
+        "metal": [
+          4,
+          9
+        ],
+        "earth": [
+          5,
+          10
+        ]
+      },
+      "source_note_kr": "하도 수리(河圖 數理): 1·6 水, 2·7 火, 3·8 木, 4·9 金, 5·10 土. 0은 10으로 표기합니다.",
+      "source_note_en": "Hado numerology: 1·6 Water, 2·7 Fire, 3·8 Wood, 4·9 Metal, 5·10 Earth (zero written as 10).",
+      "formula": {
+        "primary": "haeng_numbers[yong][day % 2]",
+        "secondary": "haeng_numbers[generator_of_yong][(day + 1) % 2]",
+        "avoid": "haeng_numbers[controller_of_yong] (both)"
+      },
+      "example": {
+        "date": "2026-12-29",
+        "yong": "water",
+        "day": 29,
+        "primary": 6,
+        "secondary": 4,
+        "avoid": [
+          5,
+          10
+        ],
+        "note_kr": "예시(용신 水, 29일): 메인 6, 서브 4, 피할 숫자 5·10.",
+        "note_en": "Example (yong Water, day 29): main 6, secondary 4, avoid 5·10."
+      }
+    },
+    "directions": {
+      "count": 8,
+      "rule_kr": "용신 오행의 방위가 오늘의 길방입니다: 목→동·남동, 화→남, 토→북동·남서, 금→서·북서, 수→북. 오늘 일진 지지와 충(冲)하는 방위(예: 午일이면 子=북)는 피합니다.",
+      "rule_en": "Today's favourable directions are those of your yong element: Wood → East/Southeast, Fire → South, Earth → Northeast/Southwest, Metal → West/Northwest, Water → North. Avoid the direction that clashes (冲) with today's day branch (e.g. on a Wu 午 day, avoid North 子).",
+      "element_to_directions": {
+        "wood": [
+          "E",
+          "SE"
+        ],
+        "fire": [
+          "S"
+        ],
+        "earth": [
+          "NE",
+          "SW"
+        ],
+        "metal": [
+          "W",
+          "NW"
+        ],
+        "water": [
+          "N"
+        ]
+      },
+      "items": [
+        {
+          "id": "N",
+          "name_kr": "북",
+          "name_en": "North",
+          "deg": 0,
+          "trigram_code": "010",
+          "trigram_hanja": "坎",
+          "trigram_kr": "감",
+          "trigram_en": "Water",
+          "element": "water",
+          "element_kr": "수(水)",
+          "element_en": "Water",
+          "meaning_kr": "휴식·지혜·흐름·깊은 생각",
+          "meaning_en": "Rest, wisdom, flow, deep thought",
+          "good_for_kr": [
+            "휴식",
+            "공부",
+            "저축",
+            "조용한 정리"
+          ],
+          "good_for_en": [
+            "rest",
+            "study",
+            "saving",
+            "quiet tidying"
+          ],
+          "caution_kr": "너무 오래 머물면 침체·생각 과잉",
+          "caution_en": "Lingering too long can bring stagnation or overthinking",
+          "color_kr": "파랑·검정",
+          "color_en": "blue / black"
+        },
+        {
+          "id": "NE",
+          "name_kr": "북동",
+          "name_en": "Northeast",
+          "deg": 45,
+          "trigram_code": "001",
+          "trigram_hanja": "艮",
+          "trigram_kr": "간",
+          "trigram_en": "Mountain",
+          "element": "earth",
+          "element_kr": "토(土)",
+          "element_en": "Earth",
+          "meaning_kr": "멈춤·기반·출발 전 정비",
+          "meaning_en": "Pausing, foundation, sorting before a start",
+          "good_for_kr": [
+            "새 출발 준비",
+            "부동산 계약 검토",
+            "정리"
+          ],
+          "good_for_en": [
+            "preparing a new start",
+            "reviewing a property deal",
+            "tidying"
+          ],
+          "caution_kr": "단절·고립·지나친 고집",
+          "caution_en": "Isolation and stubbornness",
+          "color_kr": "황토·베이지",
+          "color_en": "ochre / beige"
+        },
+        {
+          "id": "E",
+          "name_kr": "동",
+          "name_en": "East",
+          "deg": 90,
+          "trigram_code": "100",
+          "trigram_hanja": "震",
+          "trigram_kr": "진",
+          "trigram_en": "Thunder",
+          "element": "wood",
+          "element_kr": "목(木)",
+          "element_en": "Wood",
+          "meaning_kr": "성장·시작·활동",
+          "meaning_en": "Growth, beginning, activity",
+          "good_for_kr": [
+            "새 일",
+            "면접",
+            "운동",
+            "아침 활동"
+          ],
+          "good_for_en": [
+            "new work",
+            "interviews",
+            "exercise",
+            "morning activity"
+          ],
+          "caution_kr": "성급한 출발·충동",
+          "caution_en": "Hasty starts and impulsiveness",
+          "color_kr": "청록·연두",
+          "color_en": "jade / lime"
+        },
+        {
+          "id": "SE",
+          "name_kr": "남동",
+          "name_en": "Southeast",
+          "deg": 135,
+          "trigram_code": "011",
+          "trigram_hanja": "巽",
+          "trigram_kr": "손",
+          "trigram_en": "Wind",
+          "element": "wood",
+          "element_kr": "목(木)",
+          "element_en": "Wood",
+          "meaning_kr": "확장·소통·재물",
+          "meaning_en": "Expansion, communication, wealth",
+          "good_for_kr": [
+            "영업",
+            "계약 협상",
+            "인연·소개"
+          ],
+          "good_for_en": [
+            "sales",
+            "negotiation",
+            "introductions"
+          ],
+          "caution_kr": "우유부단·결정 미루기",
+          "caution_en": "Indecision and postponing",
+          "color_kr": "청록·연두",
+          "color_en": "jade / lime"
+        },
+        {
+          "id": "S",
+          "name_kr": "남",
+          "name_en": "South",
+          "deg": 180,
+          "trigram_code": "101",
+          "trigram_hanja": "離",
+          "trigram_kr": "리",
+          "trigram_en": "Fire",
+          "element": "fire",
+          "element_kr": "화(火)",
+          "element_en": "Fire",
+          "meaning_kr": "명예·표현·열정",
+          "meaning_en": "Honour, expression, passion",
+          "good_for_kr": [
+            "발표",
+            "홍보",
+            "고백",
+            "사진"
+          ],
+          "good_for_en": [
+            "presentations",
+            "marketing",
+            "confessions",
+            "photos"
+          ],
+          "caution_kr": "과열·번아웃",
+          "caution_en": "Overheating and burnout",
+          "color_kr": "주홍·분홍",
+          "color_en": "vermilion / coral"
+        },
+        {
+          "id": "SW",
+          "name_kr": "남서",
+          "name_en": "Southwest",
+          "deg": 225,
+          "trigram_code": "000",
+          "trigram_hanja": "坤",
+          "trigram_kr": "곤",
+          "trigram_en": "Earth",
+          "element": "earth",
+          "element_kr": "토(土)",
+          "element_en": "Earth",
+          "meaning_kr": "포용·가정·안정",
+          "meaning_en": "Receptivity, home, stability",
+          "good_for_kr": [
+            "가족",
+            "부동산",
+            "저축"
+          ],
+          "good_for_en": [
+            "family",
+            "property",
+            "saving"
+          ],
+          "caution_kr": "지나친 순응·휩쓸림",
+          "caution_en": "Over-compliance and being swept along",
+          "color_kr": "황토·베이지",
+          "color_en": "ochre / beige"
+        },
+        {
+          "id": "W",
+          "name_kr": "서",
+          "name_en": "West",
+          "deg": 270,
+          "trigram_code": "110",
+          "trigram_hanja": "兌",
+          "trigram_kr": "태",
+          "trigram_en": "Lake",
+          "element": "metal",
+          "element_kr": "금(金)",
+          "element_en": "Metal",
+          "meaning_kr": "기쁨·대화·결실",
+          "meaning_en": "Joy, conversation, harvest",
+          "good_for_kr": [
+            "만남",
+            "협상",
+            "미팅",
+            "수확"
+          ],
+          "good_for_en": [
+            "meetings",
+            "negotiation",
+            "harvest"
+          ],
+          "caution_kr": "말로 인한 실수·달콤한 말",
+          "caution_en": "Words that misfire and sweet talk",
+          "color_kr": "화이트·실버",
+          "color_en": "white / silver"
+        },
+        {
+          "id": "NW",
+          "name_kr": "북서",
+          "name_en": "Northwest",
+          "deg": 315,
+          "trigram_code": "111",
+          "trigram_hanja": "乾",
+          "trigram_kr": "건",
+          "trigram_en": "Heaven",
+          "element": "metal",
+          "element_kr": "금(金)",
+          "element_en": "Metal",
+          "meaning_kr": "리더십·결단·권위",
+          "meaning_en": "Leadership, decision, authority",
+          "good_for_kr": [
+            "계약 서명",
+            "승진",
+            "결단",
+            "중요한 발표"
+          ],
+          "good_for_en": [
+            "signing",
+            "promotion",
+            "decision",
+            "key presentations"
+          ],
+          "caution_kr": "독선·고집",
+          "caution_en": "High-handedness and stubbornness",
+          "color_kr": "화이트·실버",
+          "color_en": "white / silver"
+        }
+      ]
+    },
+    "avoid_actions": {
+      "count": 12,
+      "rule_kr": "오늘 일진·오행에 따라 12가지 중 2~3개를 골라 보여줍니다: 일진이 내 일지와 충·형이면 2·6·10, 화(火)가 과하면 1·6·9·12, 수(水)가 과하면 3·8, 금(金)이 과하면 4·11, 토(土)가 과하면 10·11, 목(木)이 과하면 7·9.",
+      "rule_en": "Show 2–3 of the 12 based on today's day branch and elements: clash/punishment with your day branch → 2·6·10; excess Fire → 1·6·9·12; excess Water → 3·8; excess Metal → 4·11; excess Earth → 10·11; excess Wood → 7·9.",
+      "items": [
+        {
+          "id": "impulse_buy",
+          "title_kr": "충동 결제·과소비",
+          "title_en": "Impulse buying and overspending",
+          "trigger_kr": "화(火) 기운이 과하거나 일진이 巳·午일 때",
+          "trigger_en": "When Fire energy is high or the day branch is Si 巳 / Wu 午",
+          "why_kr": "들뜬 기운에 지갑이 열리기 쉽습니다.",
+          "why_en": "A lifted mood opens the wallet too easily.",
+          "instead_kr": "장바구니에 담고 24시간 뒤 결정하세요.",
+          "instead_en": "Leave it in the cart and decide 24 hours later.",
+          "related_elements": [
+            "fire"
+          ]
+        },
+        {
+          "id": "big_contract",
+          "title_kr": "중요한 계약·서명",
+          "title_en": "Signing an important contract",
+          "trigger_kr": "일진이 내 일지와 충(冲)할 때",
+          "trigger_en": "When the day branch clashes (冲) with your day branch",
+          "why_kr": "말이 엇갈려 조건이 틀어지기 쉽습니다.",
+          "why_en": "Words cross and terms easily slip.",
+          "instead_kr": "초안 검토 후 다른 날 서명하세요.",
+          "instead_en": "Review the draft and sign on another day.",
+          "related_elements": []
+        },
+        {
+          "id": "late_text",
+          "title_kr": "밤늦은 감정 문자·연락",
+          "title_en": "Late-night emotional messages",
+          "trigger_kr": "수(水) 기운이 밤에 차오르는 시간(23시~2시)",
+          "trigger_en": "Late hours (23:00–02:00) when Water energy rises",
+          "why_kr": "감정이 부풀어 오해를 만듭니다.",
+          "why_en": "Feelings swell and create misunderstanding.",
+          "instead_kr": "메모만 해두고 아침에 다시 읽고 보내세요.",
+          "instead_en": "Write a note, re-read it in the morning, then decide.",
+          "related_elements": [
+            "water"
+          ]
+        },
+        {
+          "id": "big_invest",
+          "title_kr": "큰 금액 투자·이체",
+          "title_en": "Large investments or transfers",
+          "trigger_kr": "일진이 破日이거나 내 일지와 형·충일 때",
+          "trigger_en": "On a 'break' day (破) or a day that clashes or punishes your day branch",
+          "why_kr": "충동적 베팅으로 새기 쉽습니다.",
+          "why_en": "Impulsive betting leaks money.",
+          "instead_kr": "소액 테스트 후 재검토하세요.",
+          "instead_en": "Test with a small amount, then review.",
+          "related_elements": [
+            "metal"
+          ]
+        },
+        {
+          "id": "drunk_drive",
+          "title_kr": "음주 후 운전",
+          "title_en": "Driving after drinking",
+          "trigger_kr": "술자리·불(火) 과다일",
+          "trigger_en": "After drinks or on a Fire-heavy day",
+          "why_kr": "판단력이 흐려져 돌이킬 수 없는 사고 위험이 큽니다.",
+          "why_en": "Judgement blurs and the risk is irreversible.",
+          "instead_kr": "대리·택시를 미리 예약하세요.",
+          "instead_en": "Book a driver or a taxi in advance.",
+          "related_elements": [
+            "fire"
+          ]
+        },
+        {
+          "id": "instant_reply",
+          "title_kr": "화난 상태의 즉답",
+          "title_en": "Replying while angry",
+          "trigger_kr": "일진 충·형 또는 화(火) 기운 과다",
+          "trigger_en": "Clash/punishment day or excess Fire",
+          "why_kr": "한마디가 관계를 깨뜨립니다.",
+          "why_en": "One line can break a relationship.",
+          "instead_kr": "세 문장 쓰고 절반만 보내세요.",
+          "instead_en": "Write three sentences and send only half.",
+          "related_elements": [
+            "fire"
+          ]
+        },
+        {
+          "id": "big_promise",
+          "title_kr": "즉흥적인 큰 약속",
+          "title_en": "Big impromptu promises",
+          "trigger_kr": "일진이 開日이거나 충일 때",
+          "trigger_en": "On an 'open' day (開) or a clash day",
+          "why_kr": "기분 좋을 때 한 약속이 부담이 됩니다.",
+          "why_en": "A promise made in high spirits becomes a burden.",
+          "instead_kr": "날짜·조건을 적어 다음 날 확정하세요.",
+          "instead_en": "Write the date and terms, confirm the next day.",
+          "related_elements": []
+        },
+        {
+          "id": "dawn_decision",
+          "title_kr": "새벽 의사결정",
+          "title_en": "Decisions at dawn",
+          "trigger_kr": "23시~4시, 수(水) 기운 과다 시간",
+          "trigger_en": "23:00–04:00, when Water energy is high",
+          "why_kr": "불안이 판단을 왜곡합니다.",
+          "why_en": "Anxiety distorts judgement.",
+          "instead_kr": "해가 뜬 뒤 같은 질문으로 다시 결정하세요.",
+          "instead_en": "Decide again after sunrise with the same question.",
+          "related_elements": [
+            "water"
+          ]
+        },
+        {
+          "id": "quick_judge",
+          "title_kr": "사람을 급하게 판단",
+          "title_en": "Judging someone too fast",
+          "trigger_kr": "화(火) 기운이 강한 날",
+          "trigger_en": "On a strongly Fire day",
+          "why_kr": "첫인상에 속기 쉽습니다.",
+          "why_en": "First impressions mislead easily.",
+          "instead_kr": "한 번 더 만나거나 이틀 뒤 판단하세요.",
+          "instead_en": "Meet once more or decide two days later.",
+          "related_elements": [
+            "fire"
+          ]
+        },
+        {
+          "id": "force_move",
+          "title_kr": "공사·이사·수리 강행",
+          "title_en": "Forcing a move, repair or renovation",
+          "trigger_kr": "손 없는 날이 아니거나 일진 충일",
+          "trigger_en": "Not a son-free day, or a clash day",
+          "why_kr": "예상치 못한 지연·파손·다툼이 생기기 쉽습니다.",
+          "why_en": "Delays, breakages and quarrels come easily.",
+          "instead_kr": "손 없는 날로 일정을 조정하세요.",
+          "instead_en": "Move the date to a son-free day.",
+          "related_elements": [
+            "earth"
+          ]
+        },
+        {
+          "id": "guarantee",
+          "title_kr": "보증·대출 서명",
+          "title_en": "Co-signing or loan signatures",
+          "trigger_kr": "금(金) 기운 과다·일진 破日",
+          "trigger_en": "Excess Metal or a 'break' day (破)",
+          "why_kr": "책임이 오래 따라옵니다.",
+          "why_en": "The obligation follows you for a long time.",
+          "instead_kr": "상환 계획을 문서로 확인한 뒤 결정하세요.",
+          "instead_en": "Check the repayment plan in writing first.",
+          "related_elements": [
+            "metal"
+          ]
+        },
+        {
+          "id": "online_fight",
+          "title_kr": "SNS·온라인 논쟁",
+          "title_en": "Online arguments",
+          "trigger_kr": "일진 충·화(火) 기운 과다일",
+          "trigger_en": "A clash day or excess Fire",
+          "why_kr": "기록이 남아 오래 괴롭힙니다.",
+          "why_en": "The record stays and haunts you.",
+          "instead_kr": "초안만 쓰고 답은 하지 마세요.",
+          "instead_en": "Write the draft and do not post it.",
+          "related_elements": [
+            "fire"
+          ]
+        }
+      ]
+    }
+  }
+}
