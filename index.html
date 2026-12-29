@@ -2424,6 +2424,59 @@ body.gloss-open { overflow: hidden; }
 .hub-logout:hover { background: #1f5448; }
 .hub-logout:focus-visible { outline: 2px solid #7c5b20; outline-offset: 2px; }
 
+/* ===== v2.7 — 로그인 버튼 + 간편 로그인 시트 (카카오·네이버·구글 직접 로그인) ===== */
+.login-btn {
+  display: inline-flex; align-items: center; gap: 6px;
+  min-height: 32px; padding: 7px 13px; border-radius: 999px;
+  border: 1px solid #184239; background: #184239; color: #f7e4b4;
+  font-family: Pretendard, -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 12.5px; font-weight: 800; letter-spacing: 0.01em; white-space: nowrap; cursor: pointer;
+  transition: background 0.18s ease, border-color 0.18s ease;
+}
+.login-btn:hover { background: #1f5448; }
+.login-btn:focus-visible { outline: 2px solid #7c5b20; outline-offset: 2px; }
+.login-btn svg { width: 14px; height: 14px; flex: none; }
+.login-btn[hidden] { display: none !important; }
+
+.login-sheet { position: fixed; inset: 0; z-index: 160; display: flex; align-items: flex-end; justify-content: center; }
+.login-sheet[hidden] { display: none !important; }
+.login-sheet-backdrop { position: absolute; inset: 0; background: rgba(40, 30, 15, 0.45); -webkit-backdrop-filter: blur(2px); backdrop-filter: blur(2px); }
+.login-sheet-card {
+  position: relative; width: min(420px, 100%); box-sizing: border-box;
+  background: #fffdf8; color: #1d1914; border: 1px solid #d4be8e;
+  border-radius: 18px 18px 0 0; padding: 16px 16px calc(16px + env(safe-area-inset-bottom));
+  box-shadow: 0 -14px 40px rgba(0, 0, 0, 0.42); animation: glossUp 0.18s ease;
+}
+@media (min-width: 600px) { .login-sheet { align-items: center; } .login-sheet-card { border-radius: 18px; } }
+.ls-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; margin-bottom: 12px; }
+.ls-head-txt { min-width: 0; }
+.ls-title { margin: 0 0 3px; font-family: Hahmlet, Georgia, serif; font-size: 19px; font-weight: 700; color: #173430; line-height: 1.25; }
+.ls-sub { margin: 0; font-size: 12px; color: #5f5748; line-height: 1.45; word-break: keep-all; }
+.ls-x { flex: none; width: 32px; height: 32px; border: 1px solid #d4be8e; border-radius: 999px; background: #fffaf0; color: #6b4a12; font-size: 18px; line-height: 1; cursor: pointer; }
+.ls-x:hover { background: #f6ead0; }
+.ls-providers { display: flex; flex-direction: column; gap: 8px; }
+.ls-provider {
+  display: flex; align-items: center; justify-content: center; gap: 8px; position: relative;
+  min-height: 46px; padding: 10px 14px; border-radius: 12px;
+  font-family: Pretendard, -apple-system, BlinkMacSystemFont, sans-serif; font-size: 14px; font-weight: 800;
+  text-decoration: none; letter-spacing: -0.01em; cursor: pointer;
+  transition: filter 0.15s ease; -webkit-tap-highlight-color: transparent;
+}
+.ls-provider:hover { filter: brightness(0.97); }
+.ls-provider:focus-visible { outline: 2px solid #7c5b20; outline-offset: 2px; }
+.ls-provider[aria-busy="true"] { opacity: 0.7; pointer-events: none; }
+.ls-ico {
+  display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px;
+  border-radius: 999px; font-size: 12px; font-weight: 900; line-height: 1; flex: none;
+}
+.ls-kakao { background: #fee500; color: #191919; }
+.ls-kakao .ls-ico { background: #191919; color: #fee500; }
+.ls-naver { background: #03c75a; color: #fff; }
+.ls-naver .ls-ico { background: #fff; color: #03c75a; }
+.ls-google { background: #fff; color: #1f1f1f; border: 1px solid #d9d2c2; }
+.ls-google .ls-ico { background: #f1f3f4; color: #4285f4; }
+.ls-note { margin: 12px 0 0; font-size: 11px; color: #6f6452; line-height: 1.5; word-break: keep-all; text-align: center; }
+
 </style>
 </head>
 <body>
@@ -2441,6 +2494,11 @@ body.gloss-open { overflow: hidden; }
           <span data-i18n="stats.btn">방문자 통계</span>
         </button>
       </div>
+      <!-- v2.7 — 비로그인 방문자용 로그인 버튼(로그인되면 숨고 hub-bar 가 보인다) -->
+      <button type="button" class="login-btn" id="btn-login" aria-haspopup="dialog" aria-controls="login-sheet" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6"/></svg>
+        <span data-i18n="login.btn">로그인</span>
+      </button>
       <div class="lang-toggle" role="group" aria-label="Language">
         <button type="button" id="btn-lang-ko" data-lang-btn="ko" lang="ko" aria-pressed="true">KR</button>
         <button type="button" id="btn-lang-en" data-lang-btn="en" lang="en" aria-pressed="false">EN</button>
@@ -2883,6 +2941,26 @@ body.gloss-open { overflow: hidden; }
 </div>
 <div class="toast" id="toast" data-i18n="toast.copyHint">길게 눌러 복사하세요</div>
 
+<!-- v2.7 — 간편 로그인 시트: 카카오·네이버·구글 직접 로그인(기존 repo-api OAuth 콜백 재사용 → fate.zlbu.kr/?auth_code=… 복귀) -->
+<div class="login-sheet" id="login-sheet" hidden role="dialog" aria-modal="true" aria-labelledby="login-sheet-title">
+  <div class="login-sheet-backdrop" id="login-sheet-backdrop"></div>
+  <div class="login-sheet-card" role="document">
+    <div class="ls-head">
+      <div class="ls-head-txt">
+        <h3 class="ls-title" id="login-sheet-title" data-i18n="login.title">간편 로그인</h3>
+        <p class="ls-sub" data-i18n="login.sub">즐부허브 계정으로 바로 시작하세요.</p>
+      </div>
+      <button type="button" class="ls-x" id="login-sheet-close" aria-label="닫기" data-i18n-aria="login.close">×</button>
+    </div>
+    <div class="ls-providers">
+      <a class="ls-provider ls-kakao" id="login-kakao" data-provider="kakao" href="https://zlbu-auction-api.vercel.app/api/auth/kakao?origin=fate"><span class="ls-ico" aria-hidden="true">K</span><span data-i18n="login.kakao">카카오로 시작하기</span></a>
+      <a class="ls-provider ls-naver" id="login-naver" data-provider="naver" href="https://zlbu-auction-api.vercel.app/api/auth/naver?origin=fate"><span class="ls-ico" aria-hidden="true">N</span><span data-i18n="login.naver">네이버로 시작하기</span></a>
+      <a class="ls-provider ls-google" id="login-google" data-provider="google" href="https://zlbu-auction-api.vercel.app/api/auth/google?origin=fate"><span class="ls-ico" aria-hidden="true">G</span><span data-i18n="login.google">Google로 시작하기</span></a>
+    </div>
+    <p class="ls-note" data-i18n="login.note">즐부허브(zlbu.kr)와 같은 계정으로 연동됩니다. 생년월일·사진은 자동 저장하지 않습니다.</p>
+  </div>
+</div>
+
 <script>
 /* ============================================================
    FateLens v2.0 — strings (static UI + core data, KR/EN)
@@ -3110,6 +3188,20 @@ const S = {
   'hub.logout': { ko: '로그아웃', en: 'Log out' },
   'hub.logoutToast': { ko: '로그아웃했습니다. 즐부허브 로그인은 그대로입니다.', en: 'Logged out of FateLens. Your ZLBU Hub sign-in is unchanged.' },
   'hub.linkedToast': { ko: '즐부허브와 연동되었습니다.', en: 'Linked to ZLBU Hub.' },
+
+  /* ---------- v2.7: 직접 로그인 (카카오·네이버·구글) 간편 로그인 시트 ---------- */
+  'login.btn': { ko: '로그인', en: 'Log in' },
+  'login.title': { ko: '간편 로그인', en: 'Quick sign-in' },
+  'login.sub': { ko: '즐부허브 계정으로 바로 시작하세요.', en: 'Continue with your ZLBU Hub account.' },
+  'login.close': { ko: '닫기', en: 'Close' },
+  'login.kakao': { ko: '카카오로 시작하기', en: 'Continue with Kakao' },
+  'login.naver': { ko: '네이버로 시작하기', en: 'Continue with Naver' },
+  'login.google': { ko: 'Google로 시작하기', en: 'Continue with Google' },
+  'login.note': { ko: '즐부허브(zlbu.kr)와 같은 계정으로 연동됩니다. 생년월일·사진은 자동 저장하지 않습니다.', en: 'Signs in with the same account as ZLBU Hub (zlbu.kr). Birth dates and photos are not saved automatically.' },
+  'login.error': { ko: '로그인에 실패했습니다. 다시 시도해 주세요.', en: 'Sign-in failed. Please try again.' },
+  'login.errOff': { ko: '이 로그인은 아직 준비 중입니다. 다른 방법으로 시도해 주세요.', en: 'This sign-in method is not ready yet. Please try another one.' },
+  'login.errNaver': { ko: '네이버 로그인은 아직 준비 중입니다. 카카오 또는 Google로 시작해 주세요.', en: 'Naver sign-in is not ready yet. Please use Kakao or Google.' },
+  'login.moving': { ko: '로그인 화면으로 이동 중…', en: 'Taking you to sign in…' },
 
   /* ---------- v2.4: home tabs · hero shortcuts · share · install guides ---------- */
   'home.tabsAria': { ko: '홈 기능 탭', en: 'Home feature tabs' },
@@ -6499,14 +6591,18 @@ function initOwnerStatsUi() {
 
 
 /* ============================================================
-   FateLens v2.6 — 즐부허브(zlbu.kr) 자동 로그인 연동 (1회용 핸드오프 코드)
-   - zlbu.kr 에 로그인한 사람이 「운세」를 누르면 즐부허브가 60초·1회용 코드를 발급해
-     https://fate.zlbu.kr/?auth_code=<코드> 로 보내 준다.
+   FateLens v2.7 — 로그인(카카오·네이버·구글 직접 로그인) + 즐부허브(zlbu.kr) 자동 로그인 연동
+   - 비로그인 방문자: 상단 `로그인` 버튼 → 간편 로그인 시트(카카오·네이버·구글).
+     · 각 버튼은 기존 repo-api OAuth 시작 주소(?origin=fate)로 이동하고, 콜백은
+       개발자 콘솔에 이미 등록된 기존 주소(zlbu-auction-api.vercel.app 의 /api/auth (제공자)/callback)를 그대로 쓴다.
+     · 서버가 state 서명으로 FateLens 복귀를 확인한 뒤 60초·1회용 auth_code 를 발급해
+       https://fate.zlbu.kr/?auth_code=<코드> 로 돌려보낸다.
+   - zlbu.kr 에 로그인한 사람이 「운세」를 누르면 즐부허브가 같은 핸드오프 코드를 발급해 보내 준다.
      · 받은 코드는 URL 에서 즉시 지우고(history.replaceState), 서버에서만 확인한다.
        POST {FATE_API_BASE}/api/auth/fate-exchange { code }
      · 성공하면 FateLens 전용 서명 세션(30일)을 localStorage 에 두고
        상단에 '즐부허브 연동 · {닉네임}' 배지 + 로그아웃 버튼을 보인다.
-   - 비로그인 방문자: 아무 표시도 없고 교환·확인 요청도 보내지 않는다.
+   - 비로그인 방문자: 연동 배지는 숨김 · 교환·확인 요청 0.
    - 저장하는 개인정보: 닉네임(표시용)과 세션 토큰뿐 — 생년월일·사진 등은 수집·저장하지 않는다.
    ============================================================ */
 
@@ -6541,17 +6637,81 @@ function clearFateHubSession() {
   try { localStorage.removeItem(FATE_HUB_SESSION_KEY); } catch (_) {}
 }
 
-/* 상단 띠 — 연동된 사람만 보인다. 비로그인 방문자는 hidden 그대로(0px). */
+/* 상단 띠 — 연동된 사람만 보인다. 비로그인 방문자는 hidden 그대로(0px), 대신 `로그인` 버튼을 보인다. */
 function syncFateHubBar() {
   var bar = document.getElementById('hub-bar');
-  if (!bar) return;
   var on = !!(fateHubSession && fateHubSession.token);
-  bar.hidden = !on;
+  if (bar) bar.hidden = !on;
   var nm = document.getElementById('hub-name');
   var sep = document.getElementById('hub-sep');
   var name = on ? String(fateHubSession.name || '') : '';
   if (nm) nm.textContent = name;
   if (sep) sep.hidden = !name;
+  var lb = document.getElementById('btn-login');
+  if (lb) lb.hidden = on;
+}
+
+/* ---------- 간편 로그인 시트 (카카오·네이버·구글) ---------- */
+function fateLoginSheetOpen() {
+  var m = document.getElementById('login-sheet');
+  if (!m || !m.hidden) return;
+  m.hidden = false;
+  var x = document.getElementById('login-sheet-close');
+  if (x && x.focus) { try { x.focus(); } catch (_) {} }
+}
+
+function fateLoginSheetClose() {
+  var m = document.getElementById('login-sheet');
+  if (m) m.hidden = true;
+}
+
+/* ?login=error&reason=… — 로그인 실패로 돌아오면 URL 에서 지우고 이유에 맞는 안내를 띄운다. */
+function fateLoginTakeError() {
+  try {
+    var usp = new URLSearchParams(location.search);
+    if (!usp.has('login')) return '';
+    var reason = String(usp.get('reason') || 'error');
+    usp.delete('login');
+    usp.delete('reason');
+    var qs = usp.toString();
+    history.replaceState(null, '', location.pathname + (qs ? '?' + qs : '') + location.hash);
+    return reason || 'error';
+  } catch (_) { return ''; }
+}
+
+function fateLoginErrorToast(reason) {
+  /* initApp 이 저장된 언어(lang)와 정적 번역을 채운 뒤에 띄운다 */
+  setTimeout(function () {
+    if (typeof toast !== 'function' || typeof Sget !== 'function') return;
+    if (reason === 'naver_off') { toast(Sget('login.errNaver')); return; }
+    if (/_off$/.test(reason)) { toast(Sget('login.errOff')); return; }
+    toast(Sget('login.error'));
+  }, 80);
+}
+
+function initFateLoginSheet() {
+  var btn = document.getElementById('btn-login');
+  if (btn) btn.addEventListener('click', fateLoginSheetOpen);
+  ['login-sheet-close', 'login-sheet-backdrop'].forEach(function (id) {
+    var el = document.getElementById(id);
+    if (el) el.addEventListener('click', fateLoginSheetClose);
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') {
+      var m = document.getElementById('login-sheet');
+      if (m && !m.hidden) fateLoginSheetClose();
+    }
+  });
+  /* 세 제공자 링크 — 기존 repo-api OAuth 시작 주소(?origin=fate)로 이동 */
+  ['kakao', 'naver', 'google'].forEach(function (p) {
+    var a = document.getElementById('login-' + p);
+    if (!a) return;
+    a.setAttribute('href', fateHubUrl(p) + '?origin=fate');
+    a.addEventListener('click', function () {
+      a.setAttribute('aria-busy', 'true');
+      if (typeof toast === 'function' && typeof Sget === 'function') toast(Sget('login.moving'));
+    });
+  });
 }
 
 /* URL 에서 auth_code 만 즉시 떼어 낸다(다른 파라미터 lang·mode·owner 는 그대로 둔다). */
@@ -6632,8 +6792,11 @@ function fateHubLogout() {
 function initFateHubLink() {
   var btn = document.getElementById('btn-hub-logout');
   if (btn) btn.addEventListener('click', fateHubLogout);
+  initFateLoginSheet();
   fateHubSession = readFateHubSession();
   syncFateHubBar();
+  var errReason = fateLoginTakeError();
+  if (errReason) fateLoginErrorToast(errReason);
   var code = fateHubTakeAuthCode();
   if (code) {
     fateHubExchange(code).then(function (ok) {
