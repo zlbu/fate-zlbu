@@ -2284,17 +2284,7 @@ body.gloss-open { overflow: hidden; }
   border: 1px solid #c9a255; background: linear-gradient(180deg, #fbf1d6, #f2dfb0);
   color: #6b4a12; font-size: 11.5px; font-weight: 800; letter-spacing: 0.01em; white-space: nowrap;
 }
-.owner-stats-btn {
-  display: inline-flex; align-items: center; gap: 5px; min-height: 31px; padding: 6px 12px;
-  border: 1px solid #184239; border-radius: 999px; background: #184239; color: #f7e4b4;
-  font-family: Pretendard, -apple-system, sans-serif; font-size: 12px; font-weight: 800;
-  letter-spacing: 0.01em; white-space: nowrap; cursor: pointer;
-  transition: background 0.18s ease, border-color 0.18s ease;
-}
-.owner-stats-btn:hover { background: #1f5448; }
-.owner-stats-btn:focus-visible { outline: 2px solid #7c5b20; outline-offset: 2px; }
-.owner-stats-btn svg { width: 13px; height: 13px; flex: none; }
-.owner-stats-btn[hidden] { display: none !important; }
+/* v2.9.1 — 별도 「방문자 통계」 버튼(.owner-stats-btn) 삭제: 같은 자리에 방문자 배지(#visitStat) 하나만 둔다 */
 
 .owner-stats-modal { position: fixed; inset: 0; z-index: 150; display: flex; align-items: flex-end; justify-content: center; }
 .owner-stats-modal[hidden] { display: none !important; }
@@ -2963,23 +2953,24 @@ body.gloss-open { overflow: hidden; }
 .photo-consent-note { margin: 4px 0 0 24px; font-size: 10.8px; color: #8a8071; line-height: 1.45; }
 .photo-del-btn { margin-top: 7px; width: 100%; font-size: 12px; padding: 8px 10px; }
 
-/* ===== v2.9 — 방문자 배지(오늘 N · 누적 M, 즐부허브 통일) ===== */
-.visit-bar { display: flex; justify-content: flex-end; margin: -8px 0 8px; }
+/* ===== v2.9 — 방문자 배지(오늘 N · 누적 M, 즐부허브 통일) — v2.9.1부터 우측 상단(topbar-right) 1곳에만 ===== */
 .visitstat {
-  display: inline-flex; align-items: center; gap: 4px; padding: 4px 10px; border-radius: 999px;
-  border: 1px solid #d4be8e; background: #fbf6ea; color: #7c5b20;
-  font-size: 10.8px; font-weight: 700; line-height: 1.1; letter-spacing: 0; white-space: nowrap;
+  display: inline-flex; align-items: center; gap: 4px; min-height: 30px; padding: 5px 11px; border-radius: 999px;
+  border: 1px solid #c9a255; background: #fbf6ea; color: #7c5b20;
+  font-size: 11.2px; font-weight: 700; line-height: 1.1; letter-spacing: 0; white-space: nowrap;
   cursor: pointer; -webkit-tap-highlight-color: transparent;
   transition: transform .15s ease, border-color .2s ease;
 }
 .visitstat:active { transform: scale(.97); }
 .visitstat:focus-visible { outline: 2px solid #7c5b20; outline-offset: 2px; }
 .visitstat__row { display: inline-flex; align-items: center; gap: 3px; }
-.visitstat__k { color: #8a8071; font-size: 9.8px; font-weight: 700; }
-.visitstat__v { font-size: 11.4px; font-weight: 800; color: #184239; font-variant-numeric: tabular-nums; }
+.visitstat__k { color: #8a8071; font-size: 10.2px; font-weight: 700; }
+.visitstat__v { font-size: 11.8px; font-weight: 800; color: #184239; font-variant-numeric: tabular-nums; }
 .visitstat__sep { color: #c0ab84; font-size: 10px; }
 
-/* ===== v2.9 — 결과 하단 즐부 실전 강의 사전 모집 후킹 카드 (3개 사이트 통일) ===== */
+/* ===== v2.9.1 — 페이지 맨 아래(푸터 격 about 블록 바로 위) 즐부 실전 강의 사전 모집 카드 1곳 (3개 사이트 통일) ===== */
+.page-lecture-hook { margin-top: 26px; }
+.page-lecture-hook .lec-hook { margin-top: 0; }
 .lec-hook {
   margin-top: 12px; border: 1px solid #d4be8e; border-radius: 14px;
   background: linear-gradient(160deg, #fffdf8 0%, #f8efdb 100%); padding: 10px 12px 11px;
@@ -3012,11 +3003,13 @@ body.gloss-open { overflow: hidden; }
     <div class="topbar-right">
       <div class="owner-top" id="owner-top" hidden>
         <span class="owner-top-badge"><span class="owner-dot" aria-hidden="true">◆</span><span data-i18n="owner.topBadge">오너 모드</span></span>
-        <button type="button" class="owner-stats-btn" id="btn-owner-stats" aria-haspopup="dialog" aria-controls="owner-stats-modal">
-          <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10"/><path d="M10 20V4"/><path d="M16 20v-7"/><path d="M22 20H2"/></svg>
-          <span data-i18n="stats.btn">방문자 통계</span>
-        </button>
       </div>
+      <!-- v2.9.1 — 방문자 배지: 우측 상단 1곳(구 「방문자 통계」 버튼 자리). 오너 클릭 → 상세 통계 모달, 비오너 클릭 → 관리자 전용 안내 토스트 -->
+      <button type="button" class="visitstat" id="visitStat" aria-haspopup="dialog" aria-controls="owner-stats-modal" aria-label="방문자 수 · 통계" data-i18n-aria="visit.aria">
+        <span class="visitstat__row"><span class="visitstat__k" data-i18n="visit.today">오늘</span><b class="visitstat__v" id="visitToday">–</b></span>
+        <span class="visitstat__sep" aria-hidden="true">·</span>
+        <span class="visitstat__row"><span class="visitstat__k" data-i18n="visit.total">누적</span><b class="visitstat__v" id="visitTotal">–</b></span>
+      </button>
       <!-- v2.7 — 비로그인 방문자용 로그인 버튼(로그인되면 숨고 hub-bar 가 보인다) -->
       <button type="button" class="login-btn" id="btn-login" aria-haspopup="dialog" aria-controls="login-sheet" hidden>
         <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6"/></svg>
@@ -3046,15 +3039,6 @@ body.gloss-open { overflow: hidden; }
   <div class="hub-bar" id="hub-bar" hidden>
     <span class="hub-badge" id="hub-badge"><span class="hub-dot" aria-hidden="true">◆</span><span class="hub-label" data-i18n="hub.linked">즐부허브 연동</span><span class="hub-sep" id="hub-sep" aria-hidden="true">·</span><span class="hub-name" id="hub-name"></span></span>
     <button type="button" class="hub-logout" id="btn-hub-logout" data-i18n="hub.logout">로그아웃</button>
-  </div>
-
-  <!-- v2.9 — 방문자 배지 (즐부허브·trend 통일): 일반 방문자도 오늘 N · 누적 M 숫자만 노출, 클릭 시 오너만 상세 통계 -->
-  <div class="visit-bar" id="visit-bar">
-    <button type="button" class="visitstat" id="visitStat" aria-haspopup="dialog" aria-controls="owner-stats-modal" aria-label="방문자 수 · 통계" data-i18n-aria="visit.aria">
-      <span class="visitstat__row"><span class="visitstat__k" data-i18n="visit.today">오늘</span><b class="visitstat__v" id="visitToday">–</b></span>
-      <span class="visitstat__sep" aria-hidden="true">·</span>
-      <span class="visitstat__row"><span class="visitstat__k" data-i18n="visit.total">누적</span><b class="visitstat__v" id="visitTotal">–</b></span>
-    </button>
   </div>
 
   <nav class="home-tabs home-tabs-6" id="home-tabs" role="tablist" aria-label="홈 기능 탭" data-i18n-aria="home.tabsAria">
@@ -3570,6 +3554,9 @@ body.gloss-open { overflow: hidden; }
       <p class="fs-disc" data-i18n="v28.fs.disc">전통 풍수·택일 기반 · 문화적 참고용 (투자 권유·수익 보장 아님)</p>
     </section>
   </div><!-- /mode-fengshui -->
+
+  <!-- v2.9.1 — 「즐부 실전 강의 사전 모집」 카드: 페이지 맨 아래(푸터 격 about 블록 바로 위) 딱 1곳 -->
+  <div class="page-lecture-hook" id="page-lecture-hook"></div>
 
   <!-- About · comparison · FAQ (static entity block — readable before JS runs) -->
   <section class="about-geo" id="about" aria-labelledby="about-title">
@@ -5984,6 +5971,7 @@ function applyStaticI18n() {
   refreshPhotoLabels();
   relabelDateSelects();
   if (typeof relabelCompatSelects === 'function') relabelCompatSelects();
+  if (typeof v28RenderPageLectureHook === 'function') v28RenderPageLectureHook();
 }
 
 function refreshPhotoLabels() {
@@ -8183,7 +8171,6 @@ function hwatuPairResultHtml(db, st) {
     detailHtml +
     v28WisdomBlock('hwatu', 'hwatu_pair', 'general') +
     v28ShareBtn('hwatu-pair') +
-    v28LectureHook() +
   '</div>';
 }
 
@@ -8259,7 +8246,6 @@ function hwatuFourResultHtml(db, st) {
     detailHtml +
     v28WisdomBlock('hwatu', 'hwatu_four', hwatuFourTopic(cards)) +
     v28ShareBtn('hwatu-four') +
-    v28LectureHook() +
   '</div>';
 }
 function hwatuFourTopic(cards) {
@@ -8541,7 +8527,6 @@ function trumpOneResultHtml(db, st) {
     detailHtml +
     v28WisdomBlock('trump', 'trump_one', card.suit === 'hearts' ? 'love' : card.suit === 'diamonds' ? 'wealth' : card.suit === 'clubs' ? 'work' : 'general') +
     v28ShareBtn('trump-one') +
-    v28LectureHook() +
   '</div>';
 }
 function comboReadsHtml(combos) {
@@ -8624,7 +8609,6 @@ function trumpFourResultHtml(db, st) {
     detailHtml +
     v28WisdomBlock('trump', 'trump_four', trumpFourTopic(cards)) +
     v28ShareBtn('trump-four') +
-    v28LectureHook() +
   '</div>';
 }
 function trumpFourTopic(cards) {
@@ -8855,7 +8839,6 @@ function ichingRenderResult() {
     detailHtml +
     v28WisdomBlock('iching', 'iching', hex.decision.pair === 'buy' ? 'wealth' : hex.decision.pair === 'contact' ? 'love' : 'work') +
     v28ShareBtn('iching') +
-    v28LectureHook() +
   '</div>';
 }
 
@@ -8901,7 +8884,7 @@ function ichingRenderPastlife() {
       (lang === 'ko' ? '<div class="pl-en">' + escapeHtml(card.name_en) + '</div>' : '') +
       '<p class="pl-tagline">' + escapeHtml(v28F(card, 'tagline')) + '</p>' +
       '<div class="pl-kw">' + kw.map(k => '<span class="ich-kwc">' + escapeHtml(k) + '</span>').join('') + '</div>' +
-    '</div>' + detailHtml + v28WisdomBlock('iching', 'pastlife', 'general') + v28ShareBtn('pastlife') + v28LectureHook();
+    '</div>' + detailHtml + v28WisdomBlock('iching', 'pastlife', 'general') + v28ShareBtn('pastlife');
 }
 function sharePastlife() {
   const card = ICH.pl;
@@ -9531,7 +9514,7 @@ function dreamRenderDetail() {
   const dNums = dreamBalls().join(', ');
   v28SetShare('dream', 'FateLens 꿈해몽 · ' + dTitle,
     '🌙 ' + v28T('FateLens 꿈해몽 — ', 'FateLens dream reading — ') + dTitle + ' (' + om + ')\n' + v28T('행운 숫자 6개: ', 'Six lucky numbers: ') + dNums, 'dream');
-  el.innerHTML += v28WisdomBlock('dream', 'dream', wTopic) + v28ShareBtn('dream') + v28LectureHook();
+  el.innerHTML += v28WisdomBlock('dream', 'dream', wTopic) + v28ShareBtn('dream');
 }
 
 function dreamRenderBalls() {
@@ -9659,7 +9642,7 @@ function dreamRenderOmen() {
   v28SetShare('omen', 'FateLens 오늘의 징조',
     '🍀 ' + v28T('FateLens 오늘의 징조 — ', 'FateLens today’s omens — ') + v28T('컬러 ', 'colour ') + (lang === 'ko' ? o.mainCol.name_kr : o.mainCol.name_en) +
     ' · ' + v28T('숫자 ', 'number ') + o.mainNum + ' · ' + v28T('방위 ', 'direction ') + (lang === 'ko' ? o.dirItem.name_kr : o.dirItem.name_en), 'dream');
-  el.innerHTML = colorBlock + numBlock + dirBlock + avoidTitles + detail + v28WisdomBlock('dream', 'omen', 'general') + v28ShareBtn('omen') + v28LectureHook();
+  el.innerHTML = colorBlock + numBlock + dirBlock + avoidTitles + detail + v28WisdomBlock('dream', 'omen', 'general') + v28ShareBtn('omen');
 }
 
 
@@ -9771,7 +9754,6 @@ function fengshuiRenderHome() {
     detail +
     v28WisdomBlock('fengshui', 'fengshui_home', FS.el === 'wood' ? 'work' : FS.el === 'fire' ? 'love' : FS.el === 'metal' ? 'wealth' : 'general') +
     v28ShareBtn('fs-home') +
-    v28LectureHook() +
   '</div>';
 }
 
@@ -9950,7 +9932,6 @@ function fengshuiRenderDates() {
     detail +
     v28WisdomBlock('fengshui', 'fengshui_date', purpose.id === 'move' ? 'general' : purpose.id === 'opening' ? 'work' : 'wealth') +
     v28ShareBtn('fs-date') +
-    v28LectureHook() +
   '</div>';
 }
 
@@ -10015,7 +9996,8 @@ function v28WisdomBlock(scope, ctx, topic) {
 }
 
 /* ============================================================
-   v2.9 — 결과 하단 「즐부 실전 강의 사전 모집」 오픈채팅 후킹 카드
+   v2.9.1 — 「즐부 실전 강의 사전 모집」 카드: 페이지 맨 아래(푸터 격 about 블록 바로 위) 1곳에만.
+   · 결과(화투·트럼프·주역·전생·꿈·징조·풍수·사주 리포트) 하단 반복 삽입은 전부 제거함
    · zlbu.kr · trend.zlbu.kr 과 같은 문구/링크로 통일
    · 넣는 수치는 실제 경력 두 개뿐: 셀프등기 290건 · 경매·공매·명도 110건
      (학력·저서·영업비밀·일정·가격 등 다른 수치는 넣지 않는다)
@@ -10035,16 +10017,24 @@ function v28LectureHook() {
     '</div></div>';
 }
 
+/* 페이지 맨 아래 단일 자리(#page-lecture-hook)에만 렌더 — 초기화·언어 전환 때마다 다시 그린다. */
+function v28RenderPageLectureHook() {
+  var host = document.getElementById('page-lecture-hook');
+  if (!host) return;
+  host.innerHTML = v28LectureHook();
+}
+
 
 /* ============================================================
    FateLens v2.9 — 방문자 배지(공개: 오늘 N · 누적 M) + 오너 전용 상세 통계 (즐부허브 통일)
-   - 일반 방문자: 작은 「오늘 N · 누적 M」 배지가 보인다(GET ?mode=summary — 숫자 두 개만).
-       배지를 누르면 "관리자 전용 상세 통계입니다" 안내만 — 상세 데이터는 받지 않는다(401).
-   - 오너 모드: 상단 「방문자 통계」 버튼 또는 배지 클릭 → 상세 통계 모달(최근 7일 일별·6개 모드별·결제/공유/설치 클릭).
+   - 일반 방문자: 우측 상단의 작은 「오늘 N · 누적 M」 배지 1곳에 숫자만 보인다(GET ?mode=summary — 숫자 두 개만).
+       배지를 누르면 "관리자 전용 상세 통계입니다" 안내 토스트만 — 상세 데이터는 받지 않는다(401).
+   - 오너 모드: 우측 상단 「오너 모드」 표시 옆의 같은 배지 클릭 → 상세 통계 모달(최근 7일 일별·6개 모드별·결제/공유/설치 클릭).
+       (v2.9.1부터 별도 「방문자 통계」 버튼은 삭제 — 그 자리에 이 배지 하나만 둔다.)
    - 오너 모드(?owner=… 로 해제 / localStorage.fatelens_owner_unlocked === '1'):
        · 오너 코드는 한 번만 서버(/api/fate-status?mode=owner)로 보내 90일 서명 토큰으로 바꿔 둔다
          (localStorage.fatelens_owner_token — 평문 코드는 저장하지 않는다)
-       · 「방문자 통계」 버튼 → GET /api/fate-status?mode=stats (Authorization: Bearer <토큰>)
+       · 배지 → GET /api/fate-status?mode=stats (Authorization: Bearer <토큰>)
    - 집계(개인정보 0건): 페이지 진입 세션당 1회 visit · 세션에서 처음 연 모드 1회 mode ·
        결제·공유·설치 클릭 payClick/shareClick/installClick. 오너 모드에서는 집계를 보내지 않는다.
    ============================================================ */
@@ -10194,7 +10184,7 @@ function onFateVisitBadgeClick() {
   if (typeof toast === 'function' && typeof Sget === 'function') toast(Sget('visit.adminOnly'));
 }
 
-/* ---------- 오너 상단 배지 + 「방문자 통계」 버튼 (오너 모드에서만) ---------- */
+/* ---------- 오너 상단 표시(「오너 모드」 배지) — 방문자 배지 클릭은 onFateVisitBadgeClick ---------- */
 function syncOwnerTopBar() {
   var wrap = document.getElementById('owner-top');
   if (!wrap) return;
@@ -10316,8 +10306,6 @@ function renderOwnerStats(d) {
 }
 
 function initOwnerStatsUi() {
-  var btn = document.getElementById('btn-owner-stats');
-  if (btn) btn.addEventListener('click', openOwnerStatsModal);
   var vstat = document.getElementById('visitStat');
   if (vstat) vstat.addEventListener('click', onFateVisitBadgeClick);
   loadFateVisitSummary();
@@ -12135,7 +12123,7 @@ function renderReport(d) {
       'Saju, zodiac, MBTI, tarot, physiognomy and palmistry are interpretive frames for personality, strengths and timing — not fixed predictions.<br>Month pillars use approximate solar-term dates; births near a term boundary should be checked against a precise almanac. Photos are never stored on a server.')}
   </div>`;
 
-  $('report-sheet').innerHTML = ownerBarHtml + paidBarHtml + heroHtml + tabsHtml + panelsHtml + disclaimerHtml + (typeof v28LectureHook === 'function' ? v28LectureHook() : '');
+  $('report-sheet').innerHTML = ownerBarHtml + paidBarHtml + heroHtml + tabsHtml + panelsHtml + disclaimerHtml;
   decorateGlossary($('report-sheet'));
 
   d._insightMap = insightMap;

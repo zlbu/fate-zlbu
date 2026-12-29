@@ -1,4 +1,4 @@
-/* FateLens service worker — v9 (PWA installable)
+/* FateLens service worker — v10 (PWA installable)
    Rule:
    · App shell, HTML, icons: straight to the network — never cached here.
    · /data/*.json (화투·트럼프·결단·전생·꿈·징조·풍수·택일 DB) 와
@@ -6,8 +6,8 @@
      cache-first + background refresh (stale-while-revalidate) — small static assets,
      speeds up repeat tab opens and keeps card art usable offline.
    · /api/*, payments, POST, cross-origin: never touched or cached. */
-const SW_VERSION = 'fatelens-sw-v9';
-const DATA_CACHE = 'fatelens-data-v9';
+const SW_VERSION = 'fatelens-sw-v10';
+const DATA_CACHE = 'fatelens-data-v10';
 
 self.addEventListener('install', () => {
   self.skipWaiting();

@@ -28,12 +28,12 @@
   <rect x="75" y="75" width="50" height="50" rx="2" fill="url(#holeDarkB)"/>
   <path d="M75 75h50v6H81v44h-6z" fill="#000" opacity="0.35"/>
   <!-- engraving: ZLBU (top ZL / bottom BU rotated) -->
-  <g font-family="Georgia,'Times New Roman',serif" font-weight="700" font-size="27" letter-spacing="1.5" text-anchor="middle">
-    <text x="101" y="60" fill="#ffeab2" fill-opacity="0.42">ZL</text>
-    <text x="100" y="59" fill="#382207">ZL</text>
+  <g font-family="Georgia,'Times New Roman',serif" font-weight="700" font-size="16" letter-spacing="1.5" text-anchor="middle">
+    <text x="101" y="62.1" fill="#ffeab2" fill-opacity="0.42">ZL</text>
+    <text x="100" y="61.1" fill="#382207">ZL</text>
     <g transform="rotate(180 100 100)">
-      <text x="101" y="60" fill="#ffeab2" fill-opacity="0.42">BU</text>
-      <text x="100" y="59" fill="#382207">BU</text>
+      <text x="101" y="62.1" fill="#ffeab2" fill-opacity="0.42">BU</text>
+      <text x="100" y="61.1" fill="#382207">BU</text>
     </g>
   </g>
   <g fill="#42280a" opacity="0.72">
