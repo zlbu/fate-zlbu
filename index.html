@@ -2335,6 +2335,68 @@ body.gloss-open { overflow: hidden; }
 .realty-lock .paywall-overlay p { font-size: 11px; }
 .realty-lock .paywall-btn { min-height: 40px; padding: 8px 16px; font-size: 13px; }
 
+/* ===== v2.5 — 오너 전용 방문자 통계 (오너 모드에서만 보이는 상단 배지·버튼·모달) ===== */
+.owner-top { display: inline-flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.owner-top[hidden] { display: none !important; }
+.owner-top-badge {
+  display: inline-flex; align-items: center; gap: 5px; padding: 6px 10px; border-radius: 999px;
+  border: 1px solid #c9a255; background: linear-gradient(180deg, #fbf1d6, #f2dfb0);
+  color: #6b4a12; font-size: 11.5px; font-weight: 800; letter-spacing: 0.01em; white-space: nowrap;
+}
+.owner-stats-btn {
+  display: inline-flex; align-items: center; gap: 5px; min-height: 31px; padding: 6px 12px;
+  border: 1px solid #184239; border-radius: 999px; background: #184239; color: #f7e4b4;
+  font-family: Pretendard, -apple-system, sans-serif; font-size: 12px; font-weight: 800;
+  letter-spacing: 0.01em; white-space: nowrap; cursor: pointer;
+  transition: background 0.18s ease, border-color 0.18s ease;
+}
+.owner-stats-btn:hover { background: #1f5448; }
+.owner-stats-btn:focus-visible { outline: 2px solid #7c5b20; outline-offset: 2px; }
+.owner-stats-btn svg { width: 13px; height: 13px; flex: none; }
+.owner-stats-btn[hidden] { display: none !important; }
+
+.owner-stats-modal { position: fixed; inset: 0; z-index: 150; display: flex; align-items: flex-end; justify-content: center; }
+.owner-stats-modal[hidden] { display: none !important; }
+.owner-stats-backdrop { position: absolute; inset: 0; background: rgba(40, 30, 15, 0.45); -webkit-backdrop-filter: blur(2px); backdrop-filter: blur(2px); }
+.owner-stats-card {
+  position: relative; width: min(520px, 100%); max-height: min(86vh, 700px); overflow-y: auto;
+  box-sizing: border-box; background: #fffdf8; color: #1d1914; border: 1px solid #d4be8e;
+  border-radius: 18px 18px 0 0; padding: 16px 16px calc(14px + env(safe-area-inset-bottom));
+  box-shadow: 0 -14px 40px rgba(0, 0, 0, 0.42); animation: glossUp 0.18s ease;
+}
+@media (min-width: 600px) { .owner-stats-modal { align-items: center; } .owner-stats-card { border-radius: 18px; padding-bottom: 14px; } }
+.osm-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; margin-bottom: 12px; }
+.osm-head-txt { min-width: 0; }
+.osm-title { margin: 0 0 3px; font-family: Hahmlet, Georgia, serif; font-size: 19px; font-weight: 700; color: #173430; line-height: 1.25; }
+.osm-sub { margin: 0; font-size: 11.5px; color: #5f5748; line-height: 1.45; word-break: keep-all; }
+.osm-x { flex: none; width: 32px; height: 32px; border: 1px solid #d4be8e; border-radius: 999px; background: #fffaf0; color: #6b4a12; font-size: 18px; line-height: 1; cursor: pointer; }
+.osm-x:hover { background: #f6ead0; }
+.osm-body { min-height: 120px; }
+.osm-loading, .osm-empty { padding: 26px 8px; text-align: center; font-size: 12.5px; color: #5f5748; line-height: 1.6; word-break: keep-all; }
+.osm-top { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.osm-big { border: 1px solid #e3d2ae; border-radius: 14px; background: linear-gradient(180deg, #fffaf0, #f8efdc); padding: 10px 12px; min-width: 0; }
+.osm-big span { display: block; font-size: 11.5px; font-weight: 700; color: #7c5b20; }
+.osm-big b { display: block; font-family: Hahmlet, Georgia, serif; font-size: 26px; line-height: 1.15; color: #184239; }
+.osm-h { margin: 13px 0 6px; font-size: 12.5px; font-weight: 800; color: #184239; }
+.osm-days { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; align-items: end; }
+.osm-day { display: flex; flex-direction: column; align-items: center; gap: 3px; min-width: 0; }
+.osm-bar { width: 100%; max-width: 26px; height: 62px; display: flex; align-items: flex-end; border-radius: 6px; background: #f1e7d2; overflow: hidden; }
+.osm-bar i { display: block; width: 100%; background: linear-gradient(180deg, #2e6b5e, #184239); border-radius: 6px 6px 0 0; }
+.osm-day b { font-size: 11.5px; color: #184239; }
+.osm-day span { font-size: 9.5px; color: #6f6452; white-space: nowrap; }
+.osm-grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
+.osm-cell { border: 1px solid #e7d8b8; border-radius: 10px; background: #fffdf8; padding: 7px 5px; text-align: center; min-width: 0; }
+.osm-cell span { display: block; font-size: 10.8px; font-weight: 700; color: #6a5c46; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.osm-cell b { display: block; font-size: 18px; color: #184239; }
+.osm-foot { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; margin-top: 14px; padding-top: 10px; border-top: 1px solid #ece0c8; }
+.osm-stamp { font-size: 10.8px; color: #6f6452; }
+.osm-actions { display: inline-flex; gap: 6px; }
+.osm-btn { min-height: 38px; padding: 8px 14px; border-radius: 10px; font-family: Pretendard, -apple-system, sans-serif; font-size: 12.5px; font-weight: 800; cursor: pointer; white-space: nowrap; }
+.osm-btn-ghost { border: 1px solid #c9a255; background: #fffaf0; color: #7c5b20; }
+.osm-btn-ghost:hover { background: #f6ead0; }
+.osm-btn-primary { border: 1px solid #173430; background: #173430; color: #f0d79e; }
+.osm-btn:focus-visible { outline: 2px solid #7c5b20; outline-offset: 2px; }
+
 </style>
 </head>
 <body>
@@ -2345,6 +2407,13 @@ body.gloss-open { overflow: hidden; }
       <p class="brand-sub" data-i18n="brand.sub">만세력 · 서양 점성술 · MBTI · 타로 3장 통합 분석</p>
     </div>
     <div class="topbar-right">
+      <div class="owner-top" id="owner-top" hidden>
+        <span class="owner-top-badge"><span class="owner-dot" aria-hidden="true">◆</span><span data-i18n="owner.topBadge">오너 모드</span></span>
+        <button type="button" class="owner-stats-btn" id="btn-owner-stats" aria-haspopup="dialog" aria-controls="owner-stats-modal">
+          <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10"/><path d="M10 20V4"/><path d="M16 20v-7"/><path d="M22 20H2"/></svg>
+          <span data-i18n="stats.btn">방문자 통계</span>
+        </button>
+      </div>
       <div class="lang-toggle" role="group" aria-label="Language">
         <button type="button" id="btn-lang-ko" data-lang-btn="ko" lang="ko" aria-pressed="true">KR</button>
         <button type="button" id="btn-lang-en" data-lang-btn="en" lang="en" aria-pressed="false">EN</button>
@@ -2759,6 +2828,26 @@ body.gloss-open { overflow: hidden; }
     <button type="button" class="pay-check-ok" id="pay-check-ok" data-i18n="paycheck.ok" hidden>확인</button>
   </div>
 </div>
+<div class="owner-stats-modal" id="owner-stats-modal" hidden role="dialog" aria-modal="true" aria-labelledby="owner-stats-title">
+  <div class="owner-stats-backdrop" id="owner-stats-backdrop"></div>
+  <div class="owner-stats-card" role="document">
+    <div class="osm-head">
+      <div class="osm-head-txt">
+        <h3 class="osm-title" id="owner-stats-title" data-i18n="stats.title">방문자 통계</h3>
+        <p class="osm-sub" data-i18n="stats.sub">개인정보 없이 숫자만 집계합니다 · 오너 접속은 제외</p>
+      </div>
+      <button type="button" class="osm-x" id="owner-stats-close" data-i18n-aria="stats.close" aria-label="닫기">×</button>
+    </div>
+    <div class="osm-body" id="owner-stats-body"></div>
+    <div class="osm-foot">
+      <span class="osm-stamp" id="owner-stats-stamp"></span>
+      <div class="osm-actions">
+        <button type="button" class="osm-btn osm-btn-ghost" id="owner-stats-refresh" data-i18n="stats.refresh">새로고침</button>
+        <button type="button" class="osm-btn osm-btn-primary" id="owner-stats-close2" data-i18n="stats.close">닫기</button>
+      </div>
+    </div>
+  </div>
+</div>
 <div class="toast" id="toast" data-i18n="toast.copyHint">길게 눌러 복사하세요</div>
 
 <script>
@@ -2953,6 +3042,29 @@ const S = {
   'owner.wrong': { ko: '코드가 일치하지 않습니다.', en: 'Code does not match.' },
   'owner.unlocked': { ko: '오너 미리보기가 열렸습니다 · 유료 전체 공개', en: 'Owner preview unlocked · all paid content visible' },
   'owner.locked': { ko: '오너 모드를 해제했습니다.', en: 'Owner mode locked.' },
+
+  /* ---------- v2.5: 오너 전용 방문자 통계 (오너 모드에서만 보임) ---------- */
+  'owner.topBadge': { ko: '오너 모드', en: 'Owner mode' },
+  'stats.btn': { ko: '방문자 통계', en: 'Visitor stats' },
+  'stats.title': { ko: '방문자 통계', en: 'Visitor stats' },
+  'stats.sub': { ko: '개인정보 없이 숫자만 집계합니다 · 오너 접속은 제외', en: 'Numbers only, no personal data · owner visits excluded' },
+  'stats.close': { ko: '닫기', en: 'Close' },
+  'stats.refresh': { ko: '새로고침', en: 'Refresh' },
+  'stats.loading': { ko: '불러오는 중…', en: 'Loading…' },
+  'stats.error': { ko: '통계를 불러오지 못했습니다. 잠시 뒤 새로고침 해 주세요.', en: 'Could not load the stats. Please try Refresh again in a moment.' },
+  'stats.needAuth': { ko: '오너 인증이 필요합니다. 오너 링크(?owner=…)로 다시 한 번 열어 주세요.', en: 'Owner sign-in required. Open the owner link (?owner=…) once more.' },
+  'stats.today': { ko: '오늘 방문', en: 'Today' },
+  'stats.total': { ko: '누적 방문', en: 'Total' },
+  'stats.week': { ko: '최근 7일 일별 방문', en: 'Last 7 days' },
+  'stats.modes': { ko: '모드별 진입', en: 'Entries by mode' },
+  'stats.mode.saju': { ko: '사주', en: 'Saju' },
+  'stats.mode.compat': { ko: '궁합', en: 'Compatibility' },
+  'stats.mode.tarot': { ko: '타로', en: 'Tarot' },
+  'stats.clicks': { ko: '전환 클릭', en: 'Conversion clicks' },
+  'stats.payClick': { ko: '결제 클릭', en: 'Pay clicks' },
+  'stats.shareClick': { ko: '공유 클릭', en: 'Share clicks' },
+  'stats.installClick': { ko: '설치 클릭', en: 'Install clicks' },
+  'stats.updated': { ko: '업데이트', en: 'Updated' },
   'gloss.close': { ko: '닫기', en: 'Close' },
   'gloss.ok': { ko: '확인', en: 'OK' },
   'paycheck.ok': { ko: '확인', en: 'OK' },
@@ -6090,6 +6202,264 @@ function initTarotHome() {
 
 
 /* ============================================================
+   FateLens v2.5 — 오너 전용 방문자 통계 (오너 모드에서만 보인다)
+   - 일반 방문자: 상단 버튼·모달은 hidden 이고, 통계 요청을 보내지 않는다.
+   - 오너 모드(?owner=… 로 해제 / localStorage.fatelens_owner_unlocked === '1'):
+       · 오너 코드는 한 번만 서버(/api/fate-status?mode=owner)로 보내 90일 서명 토큰으로 바꿔 둔다
+         (localStorage.fatelens_owner_token — 평문 코드는 저장하지 않는다)
+       · 「방문자 통계」 버튼 → GET /api/fate-status?mode=stats (Authorization: Bearer <토큰>)
+   - 집계(개인정보 0건): 페이지 진입 세션당 1회 visit · 세션에서 처음 연 모드 1회 mode ·
+       결제·공유·설치 클릭 payClick/shareClick/installClick. 오너 모드에서는 집계를 보내지 않는다.
+   ============================================================ */
+
+var FATE_OWNER_TOKEN_KEY = 'fatelens_owner_token';
+var FATE_TRACK_VISIT_KEY = 'fatelens_track_visit';
+var FATE_TRACK_MODES_KEY = 'fatelens_track_modes';
+var fateVisitTrackingReady = false;
+var fateStatsLoading = false;
+
+function fateStatsApiUrl(query) {
+  return FATE_API_BASE + '/api/fate-status' + (query || '');
+}
+
+/* ---------- 오너 통계 토큰 (90일 서명 토큰 — 코드 평문 아님) ---------- */
+function readFateOwnerToken() {
+  try {
+    var raw = localStorage.getItem(FATE_OWNER_TOKEN_KEY);
+    if (!raw) return '';
+    var o = JSON.parse(raw);
+    if (!o || !o.token) return '';
+    var exp = Date.parse(String(o.exp || ''));
+    if (!Number.isFinite(exp) || exp <= Date.now()) return '';
+    return String(o.token);
+  } catch (_) { return ''; }
+}
+function saveFateOwnerToken(d) {
+  try { localStorage.setItem(FATE_OWNER_TOKEN_KEY, JSON.stringify({ token: String(d.token), exp: String(d.exp || '') })); } catch (_) {}
+}
+function clearFateOwnerToken() {
+  try { localStorage.removeItem(FATE_OWNER_TOKEN_KEY); } catch (_) {}
+}
+
+/* 오너 코드(정규화된 FL-…) → 서버 확인 → 90일 토큰 저장. 실패해도 조용히 false. */
+async function fateStatsOwnerLogin(code) {
+  if (!code) return false;
+  try {
+    var res = await fetch(fateStatsApiUrl('?mode=owner'), {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+      body: JSON.stringify({ code: String(code) }),
+      cache: 'no-store',
+      credentials: 'omit'
+    });
+    var d = null;
+    try { d = await res.json(); } catch (_) {}
+    if (res.ok && d && d.ok === true && d.token) { saveFateOwnerToken(d); return true; }
+  } catch (_) {}
+  return false;
+}
+
+/* ---------- 집계 전송 (실패해도 콘솔 오류 없이 조용히 무시) ---------- */
+function fateTrack(event, mode) {
+  try {
+    if (ownerUnlocked) return;                       // 오너 접속은 숫자에서 뺀다(허브와 같은 규칙)
+    var payload = { event: String(event || '') };
+    if (payload.event === 'visit' || payload.event === 'mode') {
+      var m = mode || (typeof currentMode === 'string' ? currentMode : '');
+      if (m === 'saju' || m === 'compat' || m === 'tarot') payload.mode = m;
+    }
+    fetch(fateStatsApiUrl('?mode=track'), {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(payload),
+      keepalive: true,
+      cache: 'no-store',
+      credentials: 'omit'
+    }).catch(function () {});
+  } catch (_) {}
+}
+
+function fateTrackedModes() {
+  try {
+    var raw = sessionStorage.getItem(FATE_TRACK_MODES_KEY);
+    var arr = raw ? JSON.parse(raw) : [];
+    return Array.isArray(arr) ? arr : [];
+  } catch (_) { return []; }
+}
+function markFateModeTracked(mode) {
+  try {
+    var arr = fateTrackedModes();
+    if (arr.indexOf(mode) < 0) arr.push(mode);
+    sessionStorage.setItem(FATE_TRACK_MODES_KEY, JSON.stringify(arr));
+  } catch (_) {}
+}
+
+/* 페이지 진입 — 세션당 1회 visit. 첫 화면 모드도 함께 센다. ?owner= 로 들어온 오너는 제외. */
+function initFateVisitTracking(initialMode, hadOwnerParam) {
+  fateVisitTrackingReady = true;
+  var m = (initialMode === 'compat' || initialMode === 'tarot') ? initialMode : 'saju';
+  markFateModeTracked(m);
+  if (hadOwnerParam || ownerUnlocked) return;
+  var seen = false;
+  try { seen = sessionStorage.getItem(FATE_TRACK_VISIT_KEY) === '1'; } catch (_) {}
+  if (seen) return;
+  try { sessionStorage.setItem(FATE_TRACK_VISIT_KEY, '1'); } catch (_) {}
+  fateTrack('visit', m);
+}
+
+/* 모드 탭 전환 — 세션에서 처음 들어간 모드만 1회 센다(setMode 에서 호출). */
+function fateTrackModeEnter(mode) {
+  if (!fateVisitTrackingReady) return;
+  if (ownerUnlocked) return;
+  if (mode !== 'saju' && mode !== 'compat' && mode !== 'tarot') return;
+  if (fateTrackedModes().indexOf(mode) >= 0) return;
+  markFateModeTracked(mode);
+  fateTrack('mode', mode);
+}
+
+/* ---------- 오너 상단 배지 + 「방문자 통계」 버튼 (오너 모드에서만) ---------- */
+function syncOwnerTopBar() {
+  var wrap = document.getElementById('owner-top');
+  if (!wrap) return;
+  var on = !!ownerUnlocked;
+  wrap.hidden = !on;
+  if (!on) closeOwnerStatsModal();
+}
+
+function fmtStat(n) {
+  var v = Number(n);
+  if (!Number.isFinite(v)) return '0';
+  try { return v.toLocaleString('ko-KR'); } catch (_) { return String(v); }
+}
+
+function openOwnerStatsModal() {
+  if (!ownerUnlocked) return;                        // 오너 모드가 아니면 절대 열지 않는다
+  var m = document.getElementById('owner-stats-modal');
+  if (!m) return;
+  m.hidden = false;
+  var body = document.getElementById('owner-stats-body');
+  if (body) body.innerHTML = '<div class="osm-loading">' + escapeHtml(T('불러오는 중…', 'Loading…')) + '</div>';
+  loadOwnerStats();
+  var c = document.getElementById('owner-stats-close');
+  if (c) { try { c.focus(); } catch (_) {} }
+}
+function closeOwnerStatsModal() {
+  var m = document.getElementById('owner-stats-modal');
+  if (m) m.hidden = true;
+}
+
+function ownerStatsAuthMessage() {
+  var body = document.getElementById('owner-stats-body');
+  if (body) {
+    body.innerHTML = '<div class="osm-empty">' +
+      escapeHtml(T('오너 인증이 필요합니다. 오너 링크(?owner=…)로 다시 한 번 열어 주세요.',
+        'Owner sign-in required. Open the owner link (?owner=…) once more.')) + '</div>';
+  }
+  var stamp = document.getElementById('owner-stats-stamp');
+  if (stamp) stamp.textContent = '';
+}
+
+async function loadOwnerStats() {
+  if (fateStatsLoading) return;
+  var body = document.getElementById('owner-stats-body');
+  if (!body) return;
+  var token = readFateOwnerToken();
+  if (!token) { ownerStatsAuthMessage(); return; }
+  fateStatsLoading = true;
+  body.innerHTML = '<div class="osm-loading">' + escapeHtml(T('불러오는 중…', 'Loading…')) + '</div>';
+  try {
+    var res = await fetch(fateStatsApiUrl('?mode=stats'), {
+      method: 'GET',
+      headers: { 'Accept': 'application/json', 'Authorization': 'Bearer ' + token },
+      cache: 'no-store',
+      credentials: 'omit'
+    });
+    var d = null;
+    try { d = await res.json(); } catch (_) {}
+    if (res.status === 401 || res.status === 403) { clearFateOwnerToken(); ownerStatsAuthMessage(); return; }
+    if (!res.ok || !d || d.ok !== true) throw new Error('HTTP ' + res.status);
+    renderOwnerStats(d);
+  } catch (err) {
+    body.innerHTML = '<div class="osm-empty">' +
+      escapeHtml(T('통계를 불러오지 못했습니다. 잠시 뒤 새로고침 해 주세요.',
+        'Could not load the stats. Please try Refresh again in a moment.')) + '</div>';
+    var st = document.getElementById('owner-stats-stamp');
+    if (st) st.textContent = '';
+  } finally {
+    fateStatsLoading = false;
+  }
+}
+
+function renderOwnerStats(d) {
+  var body = document.getElementById('owner-stats-body');
+  if (!body) return;
+  var daily = Array.isArray(d.daily) ? d.daily : [];
+  var max = 1;
+  daily.forEach(function (x) { var v = Number(x && x.visits) || 0; if (v > max) max = v; });
+  var daysHtml = daily.map(function (x) {
+    var v = Number(x.visits) || 0;
+    var h = v > 0 ? Math.max(8, Math.round((v / max) * 100)) : 0;
+    var label = String((x && x.date) || '').slice(5).replace('-', '.');
+    return '<div class="osm-day" data-date="' + escapeHtml((x && x.date) || '') + '">' +
+      '<span class="osm-bar" aria-hidden="true"><i style="height:' + h + '%"></i></span>' +
+      '<b>' + escapeHtml(fmtStat(v)) + '</b>' +
+      '<span>' + escapeHtml(label) + '</span></div>';
+  }).join('');
+  var modes = d.modes || {};
+  var clicks = d.clicks || {};
+  body.innerHTML =
+    '<div class="osm-top">' +
+      '<div class="osm-big"><span>' + escapeHtml(T('오늘 방문', 'Today')) + '</span><b id="osm-today">' + escapeHtml(fmtStat(d.todayVisits)) + '</b></div>' +
+      '<div class="osm-big"><span>' + escapeHtml(T('누적 방문', 'Total')) + '</span><b id="osm-total">' + escapeHtml(fmtStat(d.totalVisits)) + '</b></div>' +
+    '</div>' +
+    '<h4 class="osm-h">' + escapeHtml(T('최근 7일 일별 방문', 'Last 7 days')) + '</h4>' +
+    '<div class="osm-days" id="osm-days">' + daysHtml + '</div>' +
+    '<h4 class="osm-h">' + escapeHtml(T('모드별 진입', 'Entries by mode')) + '</h4>' +
+    '<div class="osm-grid3" id="osm-modes">' +
+      '<div class="osm-cell"><span>' + escapeHtml(T('사주', 'Saju')) + '</span><b data-mode="saju">' + escapeHtml(fmtStat(modes.saju)) + '</b></div>' +
+      '<div class="osm-cell"><span>' + escapeHtml(T('궁합', 'Compatibility')) + '</span><b data-mode="compat">' + escapeHtml(fmtStat(modes.compat)) + '</b></div>' +
+      '<div class="osm-cell"><span>' + escapeHtml(T('타로', 'Tarot')) + '</span><b data-mode="tarot">' + escapeHtml(fmtStat(modes.tarot)) + '</b></div>' +
+    '</div>' +
+    '<h4 class="osm-h">' + escapeHtml(T('전환 클릭', 'Conversion clicks')) + '</h4>' +
+    '<div class="osm-grid3" id="osm-clicks">' +
+      '<div class="osm-cell"><span>' + escapeHtml(T('결제 클릭', 'Pay clicks')) + '</span><b data-click="payClick">' + escapeHtml(fmtStat(clicks.payClick)) + '</b></div>' +
+      '<div class="osm-cell"><span>' + escapeHtml(T('공유 클릭', 'Share clicks')) + '</span><b data-click="shareClick">' + escapeHtml(fmtStat(clicks.shareClick)) + '</b></div>' +
+      '<div class="osm-cell"><span>' + escapeHtml(T('설치 클릭', 'Install clicks')) + '</span><b data-click="installClick">' + escapeHtml(fmtStat(clicks.installClick)) + '</b></div>' +
+    '</div>';
+  var stamp = document.getElementById('owner-stats-stamp');
+  if (stamp) {
+    var now = new Date();
+    var hh = String(now.getHours()).padStart(2, '0');
+    var mm = String(now.getMinutes()).padStart(2, '0');
+    stamp.textContent = T('업데이트 ', 'Updated ') + hh + ':' + mm + ' KST';
+  }
+}
+
+function initOwnerStatsUi() {
+  var btn = document.getElementById('btn-owner-stats');
+  if (btn) btn.addEventListener('click', openOwnerStatsModal);
+  ['owner-stats-close', 'owner-stats-close2', 'owner-stats-backdrop'].forEach(function (id) {
+    var el = document.getElementById(id);
+    if (el) el.addEventListener('click', closeOwnerStatsModal);
+  });
+  var rf = document.getElementById('owner-stats-refresh');
+  if (rf) rf.addEventListener('click', function () { if (!fateStatsLoading) loadOwnerStats(); });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') {
+      var m = document.getElementById('owner-stats-modal');
+      if (m && !m.hidden) closeOwnerStatsModal();
+    }
+  });
+  /* 결과지 PNG 저장 링크도 공유 클릭으로 센다(리포트는 다시 그려지므로 위임으로 붙인다) */
+  document.addEventListener('click', function (e) {
+    var t = e.target && e.target.closest ? e.target.closest('#btn-share-img, #ov-share-link') : null;
+    if (t) fateTrack('shareClick');
+  });
+  syncOwnerTopBar();
+}
+
+
+/* ============================================================
    FateLens v2.0 — deck, report render, Grand Synthesis, PNG card,
    paywall / save panel, events, init
    ============================================================ */
@@ -6216,6 +6586,8 @@ function setOwnerUnlocked(v) {
     if (v) localStorage.setItem('fatelens_owner_unlocked', '1');
     else localStorage.removeItem('fatelens_owner_unlocked');
   } catch (_) {}
+  if (!v) { try { clearFateOwnerToken(); } catch (_) {} }
+  try { syncOwnerTopBar(); } catch (_) {}
 }
 function normalizeOwnerCode(raw) {
   let c = String(raw == null ? '' : raw).replace(/\s+/g, '').toUpperCase();
@@ -6235,7 +6607,12 @@ async function tryOwnerUnlock(raw) {
   const code = normalizeOwnerCode(raw);
   if (!code) return false;
   const h = await sha256Hex(code);
-  if (h && h === OWNER_CODE_HASH) { setOwnerUnlocked(true); return true; }
+  if (h && h === OWNER_CODE_HASH) {
+    setOwnerUnlocked(true);
+    /* 오너 코드는 한 번만 서버로 보내 90일 서명 토큰으로 바꿔 둔다(평문 코드는 저장하지 않는다). */
+    try { await fateStatsOwnerLogin(code); } catch (_) {}
+    return true;
+  }
   return false;
 }
 
@@ -7711,6 +8088,7 @@ async function handlePay(kind, ev) {
     return;
   }
   setPayBusy(true, clicked);
+  try { fateTrack('payClick'); } catch (_) {}
   showSaveMsg(T('결제창을 여는 중입니다…', 'Opening the checkout…'), 'info');
   if (inCompat) { const cm = $('compat-save-msg'); if (cm) { cm.textContent = T('결제창을 여는 중입니다…', 'Opening the checkout…'); cm.className = 'save-msg info'; } }
   try {
@@ -8121,6 +8499,7 @@ function closeInstallModal() {
 }
 
 function onInstallClick() {
+  try { fateTrack('installClick'); } catch (_) {}
   if (deferredInstallPrompt) {
     const ev = deferredInstallPrompt;
     deferredInstallPrompt = null;
@@ -8140,6 +8519,7 @@ function onInstallClick() {
 
 /* ---------- v2.4 — top share button (OS share sheet or clipboard copy) ---------- */
 async function onShareClick() {
+  try { fateTrack('shareClick'); } catch (_) {}
   const url = 'https://fate.zlbu.kr/';
   const text = L(S['share.text']);
   if (navigator.share) {
@@ -8183,6 +8563,7 @@ function setMode(mode, opts) {
   if (mode === 'compat' && typeof initCompatTab === 'function') initCompatTab();
   if (mode === 'tarot' && typeof initTarotHome === 'function') initTarotHome();
   syncHeroMode();
+  try { fateTrackModeEnter(mode); } catch (_) {}
   if (!(opts && opts.keepScroll)) window.scrollTo({ top: 0, behavior: 'smooth' });
 }
 function initModeTabs() {
@@ -8238,6 +8619,7 @@ function initPWAInstall() {
 function initApp() {
   ownerUnlocked = readOwnerFlag();
   let qMode = null;
+  let hadOwnerParam = false;
   try {
     const usp = new URLSearchParams(location.search);
     const qLang = usp.get('lang');
@@ -8249,6 +8631,7 @@ function initApp() {
     } else if (savedLang === 'en' || savedLang === 'ko') lang = savedLang;
     const ownerParam = usp.get('owner');
     if (ownerParam) {
+      hadOwnerParam = true;
       tryOwnerUnlock(ownerParam).then(ok => {
         if (!ok) return;
         try {
@@ -8336,6 +8719,8 @@ function initApp() {
   initShareButton();
   initModeTabs();
   if (qMode === 'compat' || qMode === 'tarot') setMode(qMode, { keepScroll: true });
+  initOwnerStatsUi();
+  initFateVisitTracking(currentMode, hadOwnerParam);
   updateLivePreview();
   bindPayCheckUi();
   initPaidState();
