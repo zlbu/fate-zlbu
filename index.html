@@ -2413,6 +2413,9 @@ body.gloss-open { overflow: hidden; }
 .ls-kakao .ls-ico { background: #191919; color: #fee500; }
 .ls-naver { background: #03c75a; color: #fff; }
 .ls-naver .ls-ico { background: #fff; color: #03c75a; }
+.ls-naver.is-soon { background: #eef6f0; color: #2f5b47; border: 1px dashed #a9cdb8; cursor: default; }
+.ls-naver.is-soon .ls-ico { background: #d9ebdf; color: #2f7a56; }
+.ls-naver.is-soon:hover { filter: none; }
 .ls-google { background: #fff; color: #1f1f1f; border: 1px solid #d9d2c2; }
 .ls-google .ls-ico { background: #f1f3f4; color: #4285f4; }
 .ls-note { margin: 12px 0 0; font-size: 11px; color: #6f6452; line-height: 1.5; word-break: keep-all; text-align: center; }
@@ -3390,7 +3393,7 @@ body.gloss-open { overflow: hidden; }
         <div class="fs-head"><h3 data-i18n="v28.dr.num.title">행운 숫자 6개 (1~45)</h3><span class="fs-tag" id="dr-num-for"></span></div>
         <p class="fs-sub" data-i18n="v28.dr.num.sub">고른 꿈의 숫자를 먼저 담고, 오늘 날짜와 내 사주 오행 숫자로 6개를 맞춥니다.</p>
         <div class="dr-balls" id="dr-balls" aria-live="polite"></div>
-        <p class="dr-fun" id="dr-fun" data-i18n="v28.dr.fun.line">혹시 이 번호로 2등 맞거나 좋은 날 잡아서 결혼하시면, 커피 한 잔·청첩장은 꼭 보내 주세요 ☕💌</p>
+        <p class="dr-fun" id="dr-fun" data-i18n="v28.dr.fun.line">혹시 이 번호로 당첨되거나 좋은 날 잡아서 결혼하시면, 커피 한 잔·청첩장은 꼭 보내 주세요 ☕💌</p>
         <p class="dr-fun-note" data-i18n="v28.dr.fun.note">재미·참고용 · 당첨·결과 보장 아님</p>
         <div class="action-row" style="grid-template-columns:1fr 1fr;">
           <button type="button" class="primary-btn" style="margin-top:0;" id="btn-dr-reshuffle" data-i18n="v28.dr.num.reshuffle">다시 조합</button>
@@ -3562,7 +3565,7 @@ body.gloss-open { overflow: hidden; }
     </div>
     <div class="ls-providers">
       <a class="ls-provider ls-kakao" id="login-kakao" data-provider="kakao" href="https://zlbu-auction-api.vercel.app/api/auth/kakao?origin=fate"><span class="ls-ico" aria-hidden="true">K</span><span data-i18n="login.kakao">카카오로 시작하기</span></a>
-      <a class="ls-provider ls-naver" id="login-naver" data-provider="naver" href="https://zlbu-auction-api.vercel.app/api/auth/naver?origin=fate"><span class="ls-ico" aria-hidden="true">N</span><span data-i18n="login.naver">네이버로 시작하기</span></a>
+      <a class="ls-provider ls-naver is-soon" id="login-naver" data-provider="naver" role="button" aria-disabled="true" tabindex="0"><span class="ls-ico" aria-hidden="true">N</span><span data-i18n="login.naver">네이버 로그인 (검수 중 · 곧 오픈)</span></a>
       <a class="ls-provider ls-google" id="login-google" data-provider="google" href="https://zlbu-auction-api.vercel.app/api/auth/google?origin=fate"><span class="ls-ico" aria-hidden="true">G</span><span data-i18n="login.google">Google로 시작하기</span></a>
     </div>
     <p class="ls-note" data-i18n="login.note">즐부허브(zlbu.kr)와 같은 계정으로 연동됩니다. 생년월일·사진은 자동 저장하지 않습니다.</p>
@@ -3803,7 +3806,8 @@ const S = {
   'login.sub': { ko: '즐부허브 계정으로 바로 시작하세요.', en: 'Continue with your ZLBU Hub account.' },
   'login.close': { ko: '닫기', en: 'Close' },
   'login.kakao': { ko: '카카오로 시작하기', en: 'Continue with Kakao' },
-  'login.naver': { ko: '네이버로 시작하기', en: 'Continue with Naver' },
+  'login.naver': { ko: '네이버 로그인 (검수 중 · 곧 오픈)', en: 'Naver (Under review · Coming soon)' },
+  'login.naverSoon': { ko: '네이버 로그인은 검수 중이에요. 곧 오픈하면 알려 드릴게요. 카카오·Google로 먼저 시작해 주세요.', en: 'Naver sign-in is under review and opening soon. Meanwhile, start with Kakao or Google.' },
   'login.google': { ko: 'Google로 시작하기', en: 'Continue with Google' },
   'login.note': { ko: '즐부허브(zlbu.kr)와 같은 계정으로 연동됩니다. 생년월일·사진은 자동 저장하지 않습니다.', en: 'Signs in with the same account as ZLBU Hub (zlbu.kr). Birth dates and photos are not saved automatically.' },
   'login.error': { ko: '로그인에 실패했습니다. 다시 시도해 주세요.', en: 'Sign-in failed. Please try again.' },
@@ -4215,7 +4219,7 @@ Object.assign(S, {
   'v28.dr.num.reshuffle': { ko: '다시 조합', en: 'Reshuffle' },
   'v28.dr.num.pick': { ko: '꿈 고르기', en: 'Pick a dream' },
   'v28.dr.num.warn': { ko: '당첨을 보장하지 않는 오락·참고용입니다.', en: 'For entertainment and reference only — no guarantee of winning.' },
-  'v28.dr.fun.line': { ko: '혹시 이 번호로 2등 맞거나 좋은 날 잡아서 결혼하시면, 커피 한 잔·청첩장은 꼭 보내 주세요 ☕💌', en: 'If these numbers ever land you 2nd prize or help pick your wedding date, send us a coffee or an invite! ☕💌' },
+  'v28.dr.fun.line': { ko: '혹시 이 번호로 당첨되거나 좋은 날 잡아서 결혼하시면, 커피 한 잔·청첩장은 꼭 보내 주세요 ☕💌', en: 'If these numbers ever bring you a win or help pick your wedding date, send us a coffee or an invite! ☕💌' },
   'v28.dr.fun.note': { ko: '재미·참고용 · 당첨·결과 보장 아님', en: 'For fun only · No guarantees' },
   'v28.dr.omen.title': { ko: '오늘의 징조', en: 'Today’s omens' },
   'v28.dr.disc': { ko: '전통 상징 기반 · 오락·참고용 (당첨·수익 보장 아님)', en: 'Traditional symbolism · for entertainment and reference (no guarantee of winning or returns)' },
@@ -8878,10 +8882,22 @@ function dreamRenderOmen() {
   const dateEl = $('dr-omen-date');
   if (dateEl) dateEl.textContent = v28T(o.t.m + '월 ' + o.t.d + '일 · ' + v28WeekKr(new Date(o.t.y, o.t.m - 1, o.t.d)) + '요일', v28WeekEn(new Date(o.t.y, o.t.m - 1, o.t.d)) + ' · ' + o.t.m + '/' + o.t.d);
 
+  const seenCol = new Set();
+  const colorChips = [
+    { item: o.mainCol, cls: 'dr-color', prefix: '' },
+    { item: o.subCol, cls: 'dr-color sub', prefix: '' },
+    { item: o.avoidCol, cls: 'dr-color avoid', prefix: v28T('피할 색 ', 'avoid ') }
+  ].filter(function (c) {
+    if (!c.item) return false;
+    const key = c.item.id || (lang === 'ko' ? c.item.name_kr : c.item.name_en);
+    if (seenCol.has(key)) return false;
+    seenCol.add(key);
+    return true;
+  }).map(function (c) {
+    return '<span class="' + c.cls + '"><i style="background:' + c.item.hex + '"></i>' + escapeHtml(c.prefix + (lang === 'ko' ? c.item.name_kr : c.item.name_en)) + '</span>';
+  }).join('');
   const colorBlock = '<div class="dr-omen-row"><span class="dr-omen-l">' + escapeHtml(v28T('오늘의 컬러', 'Colour')) + '</span>' +
-    '<div class="dr-colors"><span class="dr-color"><i style="background:' + o.mainCol.hex + '"></i>' + escapeHtml(lang === 'ko' ? o.mainCol.name_kr : o.mainCol.name_en) + '</span>' +
-    '<span class="dr-color sub"><i style="background:' + o.subCol.hex + '"></i>' + escapeHtml(lang === 'ko' ? o.subCol.name_kr : o.subCol.name_en) + '</span>' +
-    '<span class="dr-color avoid"><i style="background:' + o.avoidCol.hex + '"></i>' + escapeHtml(v28T('피할 색 ', 'avoid ') + (lang === 'ko' ? o.avoidCol.name_kr : o.avoidCol.name_en)) + '</span></div></div>';
+    '<div class="dr-colors">' + colorChips + '</div></div>';
   const numBlock = '<div class="dr-omen-row"><span class="dr-omen-l">' + escapeHtml(v28T('오늘의 숫자', 'Numbers')) + '</span>' +
     '<div class="dr-omen-nums"><span class="dr-ball sm ' + ballClass(o.mainNum) + '">' + o.mainNum + '</span><span class="dr-ball sm ' + ballClass(o.subNum) + '">' + o.subNum + '</span>' +
     '<span class="dr-avoid-nums">' + escapeHtml(v28T('피할 숫자 ', 'avoid ')) + o.avoidNums.join(' · ') + '</span></div></div>';
@@ -9629,8 +9645,8 @@ function initFateLoginSheet() {
       if (m && !m.hidden) fateLoginSheetClose();
     }
   });
-  /* 세 제공자 링크 — 기존 repo-api OAuth 시작 주소(?origin=fate)로 이동 */
-  ['kakao', 'naver', 'google'].forEach(function (p) {
+  /* 카카오·구글 링크 — 기존 repo-api OAuth 시작 주소(?origin=fate)로 이동 */
+  ['kakao', 'google'].forEach(function (p) {
     var a = document.getElementById('login-' + p);
     if (!a) return;
     a.setAttribute('href', fateHubUrl(p) + '?origin=fate');
@@ -9639,6 +9655,19 @@ function initFateLoginSheet() {
       if (typeof toast === 'function' && typeof Sget === 'function') toast(Sget('login.moving'));
     });
   });
+  /* 네이버 — 앱 검수 중: /api/auth/naver 로 이동하지 않고 안내 토스트만 띄운다 */
+  var nv = document.getElementById('login-naver');
+  if (nv) {
+    nv.removeAttribute('href');
+    nv.setAttribute('aria-disabled', 'true');
+    var nvSoon = function () {
+      if (typeof toast === 'function' && typeof Sget === 'function') toast(Sget('login.naverSoon'));
+    };
+    nv.addEventListener('click', function (e) { e.preventDefault(); nvSoon(); });
+    nv.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); nvSoon(); }
+    });
+  }
 }
 
 /* URL 에서 auth_code 만 즉시 떼어 낸다(다른 파라미터 lang·mode·owner 는 그대로 둔다). */
