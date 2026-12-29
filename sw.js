@@ -1,7 +1,7 @@
 /* FateLens service worker — minimal pass-through.
    Purpose: make the app installable to the home screen.
    Rule: no precache, no offline cache, never store API / payment / report data. */
-const SW_VERSION = 'fatelens-sw-v1';
+const SW_VERSION = 'fatelens-sw-v2';
 
 self.addEventListener('install', () => {
   self.skipWaiting();
