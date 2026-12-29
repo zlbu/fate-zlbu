@@ -2397,6 +2397,33 @@ body.gloss-open { overflow: hidden; }
 .osm-btn-primary { border: 1px solid #173430; background: #173430; color: #f0d79e; }
 .osm-btn:focus-visible { outline: 2px solid #7c5b20; outline-offset: 2px; }
 
+/* ===== v2.6 — 즐부허브 자동 로그인 연동 배지 + 로그아웃 (연동된 사람만 보이는 상단 띠) ===== */
+.hub-bar {
+  display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  margin: -6px 0 12px; padding: 7px 10px 7px 12px; border-radius: 12px;
+  border: 1px solid #c9a255; background: linear-gradient(180deg, #fbf1d6, #f2dfb0);
+  color: #6b4a12; box-shadow: 0 4px 12px rgba(124, 91, 32, 0.10);
+}
+.hub-bar[hidden] { display: none !important; }
+.hub-badge {
+  display: inline-flex; align-items: center; gap: 5px; min-width: 0;
+  font-size: 11.5px; font-weight: 800; letter-spacing: 0.01em; white-space: nowrap; overflow: hidden;
+}
+.hub-dot { font-size: 9px; color: #184239; flex: none; }
+.hub-label { flex: none; }
+.hub-sep { flex: none; color: #9c7a3a; }
+.hub-sep[hidden] { display: none !important; }
+.hub-name { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: #184239; }
+.hub-logout {
+  flex: none; min-height: 29px; padding: 4px 11px; border-radius: 999px;
+  border: 1px solid #184239; background: #184239; color: #f7e4b4;
+  font-family: Pretendard, -apple-system, BlinkMacSystemFont, sans-serif; font-size: 11.5px; font-weight: 800;
+  letter-spacing: 0.01em; white-space: nowrap; cursor: pointer;
+  transition: background 0.18s ease, border-color 0.18s ease;
+}
+.hub-logout:hover { background: #1f5448; }
+.hub-logout:focus-visible { outline: 2px solid #7c5b20; outline-offset: 2px; }
+
 </style>
 </head>
 <body>
@@ -2433,6 +2460,12 @@ body.gloss-open { overflow: hidden; }
       </nav>
     </div>
   </header>
+
+  <!-- v2.6 — 즐부허브(zlbu.kr) 자동 로그인 연동 배지 + 로그아웃 (연동된 사람만 보임) -->
+  <div class="hub-bar" id="hub-bar" hidden>
+    <span class="hub-badge" id="hub-badge"><span class="hub-dot" aria-hidden="true">◆</span><span class="hub-label" data-i18n="hub.linked">즐부허브 연동</span><span class="hub-sep" id="hub-sep" aria-hidden="true">·</span><span class="hub-name" id="hub-name"></span></span>
+    <button type="button" class="hub-logout" id="btn-hub-logout" data-i18n="hub.logout">로그아웃</button>
+  </div>
 
   <nav class="home-tabs" id="home-tabs" role="tablist" aria-label="홈 기능 탭" data-i18n-aria="home.tabsAria">
     <button type="button" class="home-tab active" role="tab" id="htab-saju" data-mode="saju" aria-selected="true" tabindex="0" data-i18n="home.tab.saju">사주</button>
@@ -3071,6 +3104,12 @@ const S = {
   'gloss.addBtn': { ko: '관상·손금 추가하기', en: 'Add face & palm' },
   'gloss.noneMsg': { ko: '관상·손금 데이터가 아직 없습니다. 사진 촬영 또는 특징 선택을 추가하면 교차 해석이 정교해집니다.', en: 'No face or palm data yet. Add a photo or pick the features that fit you to sharpen the cross-reading.' },
   'gloss.photoMsg': { ko: '사진 업로드 확인됨 — 자동 AI 정밀 판독은 연동 예정입니다. 아래에서 보이는 특징을 직접 고르면 즉시 해설에 반영됩니다.', en: 'Photo uploaded — automatic AI reading is coming soon. Pick the features you see below and they are reflected in the reading immediately.' },
+
+  /* ---------- v2.6: 즐부허브 자동 로그인 연동 (연동된 사람만 보임) ---------- */
+  'hub.linked': { ko: '즐부허브 연동', en: 'ZLBU Hub linked' },
+  'hub.logout': { ko: '로그아웃', en: 'Log out' },
+  'hub.logoutToast': { ko: '로그아웃했습니다. 즐부허브 로그인은 그대로입니다.', en: 'Logged out of FateLens. Your ZLBU Hub sign-in is unchanged.' },
+  'hub.linkedToast': { ko: '즐부허브와 연동되었습니다.', en: 'Linked to ZLBU Hub.' },
 
   /* ---------- v2.4: home tabs · hero shortcuts · share · install guides ---------- */
   'home.tabsAria': { ko: '홈 기능 탭', en: 'Home feature tabs' },
@@ -6460,6 +6499,153 @@ function initOwnerStatsUi() {
 
 
 /* ============================================================
+   FateLens v2.6 — 즐부허브(zlbu.kr) 자동 로그인 연동 (1회용 핸드오프 코드)
+   - zlbu.kr 에 로그인한 사람이 「운세」를 누르면 즐부허브가 60초·1회용 코드를 발급해
+     https://fate.zlbu.kr/?auth_code=<코드> 로 보내 준다.
+     · 받은 코드는 URL 에서 즉시 지우고(history.replaceState), 서버에서만 확인한다.
+       POST {FATE_API_BASE}/api/auth/fate-exchange { code }
+     · 성공하면 FateLens 전용 서명 세션(30일)을 localStorage 에 두고
+       상단에 '즐부허브 연동 · {닉네임}' 배지 + 로그아웃 버튼을 보인다.
+   - 비로그인 방문자: 아무 표시도 없고 교환·확인 요청도 보내지 않는다.
+   - 저장하는 개인정보: 닉네임(표시용)과 세션 토큰뿐 — 생년월일·사진 등은 수집·저장하지 않는다.
+   ============================================================ */
+
+var FATE_HUB_SESSION_KEY = 'fatelens_hub_session_v1';
+var fateHubSession = null;
+var fateHubBusy = false;
+
+function fateHubUrl(path) {
+  return FATE_API_BASE + '/api/auth/' + path;
+}
+
+function readFateHubSession() {
+  try {
+    var raw = localStorage.getItem(FATE_HUB_SESSION_KEY);
+    if (!raw) return null;
+    var o = JSON.parse(raw);
+    if (!o || !o.token) return null;
+    var exp = Date.parse(String(o.exp || ''));
+    if (Number.isFinite(exp) && exp <= Date.now()) { clearFateHubSession(); return null; }
+    return { token: String(o.token), name: String(o.name || ''), exp: String(o.exp || '') };
+  } catch (_) { return null; }
+}
+
+function saveFateHubSession(d) {
+  if (!d || !d.token) return null;
+  var s = { token: String(d.token), name: String((d.user && d.user.name) || ''), exp: String(d.exp || '') };
+  try { localStorage.setItem(FATE_HUB_SESSION_KEY, JSON.stringify(s)); } catch (_) {}
+  return s;
+}
+
+function clearFateHubSession() {
+  try { localStorage.removeItem(FATE_HUB_SESSION_KEY); } catch (_) {}
+}
+
+/* 상단 띠 — 연동된 사람만 보인다. 비로그인 방문자는 hidden 그대로(0px). */
+function syncFateHubBar() {
+  var bar = document.getElementById('hub-bar');
+  if (!bar) return;
+  var on = !!(fateHubSession && fateHubSession.token);
+  bar.hidden = !on;
+  var nm = document.getElementById('hub-name');
+  var sep = document.getElementById('hub-sep');
+  var name = on ? String(fateHubSession.name || '') : '';
+  if (nm) nm.textContent = name;
+  if (sep) sep.hidden = !name;
+}
+
+/* URL 에서 auth_code 만 즉시 떼어 낸다(다른 파라미터 lang·mode·owner 는 그대로 둔다). */
+function fateHubTakeAuthCode() {
+  var code = '';
+  try {
+    var usp = new URLSearchParams(location.search);
+    if (!usp.has('auth_code')) return '';
+    code = String(usp.get('auth_code') || '');
+    usp.delete('auth_code');
+    var qs = usp.toString();
+    history.replaceState(null, '', location.pathname + (qs ? '?' + qs : '') + location.hash);
+  } catch (_) { return code; }
+  return code;
+}
+
+/* 코드 교환 — 서버가 서명·만료·Origin·1회용을 확인한 뒤 FateLens 세션 토큰을 준다. */
+async function fateHubExchange(code) {
+  if (!code || fateHubBusy) return false;
+  fateHubBusy = true;
+  try {
+    var res = await fetch(fateHubUrl('fate-exchange'), {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+      body: JSON.stringify({ code: String(code) }),
+      cache: 'no-store',
+      credentials: 'omit'
+    });
+    var d = null;
+    try { d = await res.json(); } catch (_) {}
+    if (res.ok && d && d.ok === true && d.token) {
+      fateHubSession = saveFateHubSession(d);
+      syncFateHubBar();
+      return true;
+    }
+  } catch (_) {}
+  finally { fateHubBusy = false; }
+  return false;
+}
+
+/* 저장된 세션 확인 — 만료·무효면 지우고 배지를 숨긴다. 네트워크 오류면 저장된 상태 유지. */
+async function fateHubVerify() {
+  var s = fateHubSession;
+  if (!s || !s.token) return;
+  try {
+    var res = await fetch(fateHubUrl('fate-me'), {
+      method: 'GET',
+      headers: { 'Accept': 'application/json', 'Authorization': 'Bearer ' + s.token },
+      cache: 'no-store',
+      credentials: 'omit'
+    });
+    if (res.status === 401 || res.status === 403) {
+      clearFateHubSession();
+      fateHubSession = null;
+      syncFateHubBar();
+      return;
+    }
+    var d = null;
+    try { d = await res.json(); } catch (_) {}
+    if (res.ok && d && d.ok === true && d.user) {
+      var name = String(d.user.name || '');
+      if (name !== s.name) {
+        s.name = name;
+        try { localStorage.setItem(FATE_HUB_SESSION_KEY, JSON.stringify(s)); } catch (_) {}
+        syncFateHubBar();
+      }
+    }
+  } catch (_) {}
+}
+
+function fateHubLogout() {
+  clearFateHubSession();
+  fateHubSession = null;
+  syncFateHubBar();
+  if (typeof toast === 'function' && typeof Sget === 'function') toast(Sget('hub.logoutToast'));
+}
+
+function initFateHubLink() {
+  var btn = document.getElementById('btn-hub-logout');
+  if (btn) btn.addEventListener('click', fateHubLogout);
+  fateHubSession = readFateHubSession();
+  syncFateHubBar();
+  var code = fateHubTakeAuthCode();
+  if (code) {
+    fateHubExchange(code).then(function (ok) {
+      if (ok && typeof toast === 'function' && typeof Sget === 'function') toast(Sget('hub.linkedToast'));
+    });
+    return;
+  }
+  if (fateHubSession) fateHubVerify();
+}
+
+
+/* ============================================================
    FateLens v2.0 — deck, report render, Grand Synthesis, PNG card,
    paywall / save panel, events, init
    ============================================================ */
@@ -8618,6 +8804,8 @@ function initPWAInstall() {
 /* ---------- Init ---------- */
 function initApp() {
   ownerUnlocked = readOwnerFlag();
+  /* v2.6 — 즐부허브 자동 로그인: ?auth_code= 를 URL 에서 먼저 지우고(서버 교환 전에) 연동 배지를 그린다 */
+  if (typeof initFateHubLink === 'function') initFateHubLink();
   let qMode = null;
   let hadOwnerParam = false;
   try {
