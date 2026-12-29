@@ -1942,9 +1942,9 @@ button.tarot-card {
     <p class="section-desc" data-i18n="s2.desc">순서대로 ① 현재 흐름 · ② 장애와 전환 · ③ 향후 방향의 열쇠가 됩니다.</p>
 
     <div class="slot-row">
-      <div class="slot-box" id="slot-0"><span class="slot-label">① 현재 흐름</span><span class="slot-orient">카드를 선택하세요</span></div>
-      <div class="slot-box" id="slot-1"><span class="slot-label">② 장애·전환</span><span class="slot-orient">카드를 선택하세요</span></div>
-      <div class="slot-box" id="slot-2"><span class="slot-label">③ 향후 방향</span><span class="slot-orient">카드를 선택하세요</span></div>
+      <div class="slot-box" id="slot-0"><span class="slot-label" data-i18n="s2.slot0">① 현재 흐름</span><span class="slot-orient" data-i18n="s2.pick">카드를 선택하세요</span></div>
+      <div class="slot-box" id="slot-1"><span class="slot-label" data-i18n="s2.slot1">② 장애·전환</span><span class="slot-orient" data-i18n="s2.pick">카드를 선택하세요</span></div>
+      <div class="slot-box" id="slot-2"><span class="slot-label" data-i18n="s2.slot2">③ 향후 방향</span><span class="slot-orient" data-i18n="s2.pick">카드를 선택하세요</span></div>
     </div>
 
     <div class="deck-toolbar">
@@ -3235,6 +3235,8 @@ function applyStaticI18n() {
     const key = el.getAttribute('data-i18n');
     if (S[key]) el.textContent = L(S[key]);
   });
+  const deckStatusEl = $('deck-status');
+  if (deckStatusEl) deckStatusEl.textContent = Sget('s2.deck', { n: picked.length });
   document.querySelectorAll('[data-i18n-ph]').forEach(el => {
     const key = el.getAttribute('data-i18n-ph');
     if (S[key]) el.setAttribute('placeholder', L(S[key]));
