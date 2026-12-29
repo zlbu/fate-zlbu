@@ -10089,17 +10089,42 @@ async function fateStatsOwnerLogin(code) {
 /* ---------- 집계 전송 (실패해도 콘솔 오류 없이 조용히 무시) ---------- */
 var FATE_TRACK_MODE_LIST = ['saju', 'compat', 'tarot', 'iching', 'dream', 'fengshui'];
 
+/* 테스트·자동화·미리보기 환경에서는 집계를 보내지 않는다(서버에서도 한 번 더 거름) */
+function fateTrackTestEnv() {
+  try {
+    if (navigator.webdriver === true) return true;
+    var h = String(location.hostname || '').toLowerCase();
+    if (h === 'localhost' || h === '127.0.0.1' || h === '0.0.0.0' || h === '[::1]' || h === '::1' || /\.vercel\.app$/i.test(h)) return true;
+    if (new URLSearchParams(location.search).get('notrack') === '1') return true;
+    if (sessionStorage.getItem('fatelens_notrack') === '1') return true;
+  } catch (_) {}
+  return false;
+}
+/* 오너(대표) 방문인지 — 오너 모드·오너 토큰·오너 링크(?owner=…)·대표 계정 로그인 */
+function fateTrackOwner() {
+  if (ownerUnlocked) return true;
+  if (readFateOwnerToken()) return true;
+  try {
+    if (localStorage.getItem('fatelens_owner_unlocked') === '1') return true;
+    if (sessionStorage.getItem('fatelens_owner_seen') === '1') return true;
+    if (new URLSearchParams(location.search).has('owner')) return true;
+  } catch (_) {}
+  if (fateHubSession && fateHubSession.isOwner) return true;
+  return false;
+}
 function fateTrack(event, mode) {
   try {
-    if (ownerUnlocked) return;                       // 오너 접속은 숫자에서 뺀다(허브와 같은 규칙)
+    if (fateTrackOwner() || fateTrackTestEnv()) return;  // 오너·테스트 방문은 숫자에서 뺀다(허브와 같은 규칙)
     var payload = { event: String(event || '') };
     if (payload.event === 'visit' || payload.event === 'mode') {
       var m = mode || (typeof currentMode === 'string' ? currentMode : '');
       if (FATE_TRACK_MODE_LIST.indexOf(m) >= 0) payload.mode = m;
     }
+    var headers = { 'Content-Type': 'application/json' };
+    if (fateHubSession && fateHubSession.token) headers['Authorization'] = 'Bearer ' + fateHubSession.token; // 서버가 대표 계정 세션을 확인할 수 있게
     fetch(fateStatsApiUrl('?mode=track'), {
       method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
+      headers: headers,
       body: JSON.stringify(payload),
       keepalive: true,
       cache: 'no-store',
@@ -10128,7 +10153,7 @@ function initFateVisitTracking(initialMode, hadOwnerParam) {
   fateVisitTrackingReady = true;
   var m = FATE_TRACK_MODE_LIST.indexOf(initialMode) >= 0 ? initialMode : 'saju';
   markFateModeTracked(m);
-  if (hadOwnerParam || ownerUnlocked) return;
+  if (hadOwnerParam || ownerUnlocked || fateTrackOwner() || fateTrackTestEnv()) return;
   var seen = false;
   try { seen = sessionStorage.getItem(FATE_TRACK_VISIT_KEY) === '1'; } catch (_) {}
   if (seen) return;
@@ -10367,13 +10392,13 @@ function readFateHubSession() {
     if (!o || !o.token) return null;
     var exp = Date.parse(String(o.exp || ''));
     if (Number.isFinite(exp) && exp <= Date.now()) { clearFateHubSession(); return null; }
-    return { token: String(o.token), name: String(o.name || ''), exp: String(o.exp || '') };
+    return { token: String(o.token), name: String(o.name || ''), exp: String(o.exp || ''), isOwner: o.isOwner === true };
   } catch (_) { return null; }
 }
 
 function saveFateHubSession(d) {
   if (!d || !d.token) return null;
-  var s = { token: String(d.token), name: String((d.user && d.user.name) || ''), exp: String(d.exp || '') };
+  var s = { token: String(d.token), name: String((d.user && d.user.name) || ''), exp: String(d.exp || ''), isOwner: !!(d.user && d.user.isOwner === true) };
   try { localStorage.setItem(FATE_HUB_SESSION_KEY, JSON.stringify(s)); } catch (_) {}
   return s;
 }
@@ -10533,8 +10558,10 @@ async function fateHubVerify() {
     try { d = await res.json(); } catch (_) {}
     if (res.ok && d && d.ok === true && d.user) {
       var name = String(d.user.name || '');
-      if (name !== s.name) {
+      var isOwn = d.user.isOwner === true;
+      if (name !== s.name || s.isOwner !== isOwn) {
         s.name = name;
+        s.isOwner = isOwn;
         try { localStorage.setItem(FATE_HUB_SESSION_KEY, JSON.stringify(s)); } catch (_) {}
         syncFateHubBar();
       }
@@ -12828,6 +12855,7 @@ function initApp() {
     const usp = new URLSearchParams(location.search);
     const qLang = usp.get('lang');
     qMode = usp.get('mode');
+    if (usp.get('notrack') === '1') { try { sessionStorage.setItem('fatelens_notrack', '1'); } catch (_) {} }
     const savedLang = localStorage.getItem('fatelens_lang');
     if (qLang === 'en' || qLang === 'ko') {
       lang = qLang;
@@ -12836,6 +12864,7 @@ function initApp() {
     const ownerParam = usp.get('owner');
     if (ownerParam) {
       hadOwnerParam = true;
+      try { sessionStorage.setItem('fatelens_owner_seen', '1'); } catch (_) {}
       tryOwnerUnlock(ownerParam).then(ok => {
         if (!ok) return;
         try {
