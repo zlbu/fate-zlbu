@@ -1,7 +1,7 @@
 {
   "schema_version": "1.1.0",
   "id": "fatelens-dream-omen-db",
-  "title": "FateLens 「꿈·징조」 탭 DB — 꿈해몽 100항목 · 꿈별 행운 숫자 · 오늘의 컬러/숫자/방위 · 피해야 할 행동 12",
+  "title": "FateLens 「꿈·징조」 탭 DB — 꿈해몽 104항목 · 꿈별 행운 숫자 · 오늘의 컬러/숫자/방위 · 피해야 할 행동 12",
   "updated_at": "2026-12-29",
   "locale": "ko-KR",
   "languages": [
@@ -91,12 +91,20 @@
         "현금",
         "돈을 줍다",
         "돈을 받다",
-        "돈이 굴러오다"
+        "돈이 굴러오다",
+        "돈 줍는 꿈",
+        "돈을 줍는 꿈",
+        "돈이 굴러오는 꿈",
+        "돈을 받는 꿈",
+        "돈이 들어오는 꿈"
       ],
       "keywords_en": [
         "money",
         "cash",
-        "finding money"
+        "finding money",
+        "picking up money",
+        "receiving money",
+        "money coming in"
       ],
       "category": "wealth",
       "omen": "길몽",
@@ -248,12 +256,17 @@
         "돼지",
         "돼지가 안기다",
         "돼지떼",
-        "돼지가 들어오다"
+        "돼지가 들어오다",
+        "돼지 꿈",
+        "돼지꿈",
+        "돼지가 나오는 꿈"
       ],
       "keywords_en": [
         "pig",
         "piglet",
-        "herd of pigs"
+        "herd of pigs",
+        "pig dream",
+        "seeing a pig"
       ],
       "category": "wealth",
       "omen": "길몽",
@@ -342,12 +355,20 @@
       "keywords_kr": [
         "복권",
         "당첨",
-        "일확천금"
+        "일확천금",
+        "로또",
+        "로또 당첨",
+        "복권 당첨",
+        "1등 당첨",
+        "로또를 사다"
       ],
       "keywords_en": [
         "lottery",
         "winning ticket",
-        "jackpot"
+        "jackpot",
+        "lotto",
+        "lottery ticket",
+        "winning the lottery"
       ],
       "category": "wealth",
       "omen": "길몽",
@@ -970,12 +991,21 @@
         "시험",
         "시험을 보다",
         "문제를 풀다",
-        "수능"
+        "수능",
+        "시험에 떨어지는 꿈",
+        "시험에 떨어진 꿈",
+        "시험 떨어지는 꿈",
+        "시험을 망치는 꿈",
+        "불합격하는 꿈"
       ],
       "keywords_en": [
         "exam",
         "test",
-        "taking an exam"
+        "taking an exam",
+        "failing an exam",
+        "failed exam",
+        "exam fail",
+        "failing a test"
       ],
       "category": "career",
       "omen": "반길반흉",
@@ -1001,12 +1031,17 @@
       "keywords_kr": [
         "합격",
         "시험을 잘 보다",
-        "당첨되다"
+        "당첨되다",
+        "시험에 합격하는 꿈",
+        "시험을 잘 본 꿈",
+        "시험 붙는 꿈"
       ],
       "keywords_en": [
         "passing",
         "good results",
-        "acceptance"
+        "acceptance",
+        "passing the exam",
+        "exam passed"
       ],
       "category": "career",
       "omen": "길몽",
@@ -1348,12 +1383,20 @@
         "이 빠짐",
         "이빨 빠짐",
         "이가 빠지다",
-        "이 흔들리다"
+        "이 흔들리다",
+        "이가 빠지는 꿈",
+        "이 빠지는 꿈",
+        "이가 흔들리는 꿈",
+        "이 흔들리는 꿈",
+        "이빨 빠지는 꿈",
+        "이가 부러지는 꿈"
       ],
       "keywords_en": [
         "tooth falling out",
         "loose tooth",
-        "missing tooth"
+        "missing tooth",
+        "losing a tooth",
+        "teeth falling out"
       ],
       "category": "health",
       "omen": "흉몽",
@@ -1631,12 +1674,20 @@
         "죽음",
         "죽다",
         "죽는 꿈",
-        "사망"
+        "사망",
+        "죽은 사람",
+        "죽은 사람이 나오는 꿈",
+        "임종",
+        "숨지는 꿈",
+        "사망하는 꿈"
       ],
       "keywords_en": [
         "death",
         "dying",
-        "funeral"
+        "funeral",
+        "dead person",
+        "dead person appearing",
+        "last breath"
       ],
       "category": "warning",
       "omen": "반길반흉",
@@ -1663,12 +1714,24 @@
         "장례",
         "장례식",
         "관",
-        "장례식장"
+        "장례식장",
+        "장례식에 가는 꿈",
+        "관을 보는 꿈",
+        "상여",
+        "영정",
+        "제사",
+        "부고",
+        "조문",
+        "시신"
       ],
       "keywords_en": [
         "funeral",
         "coffin",
-        "memorial"
+        "memorial",
+        "funeral service",
+        "burial",
+        "wake",
+        "coffin dream"
       ],
       "category": "warning",
       "omen": "반길반흉",
@@ -1694,12 +1757,20 @@
       "keywords_kr": [
         "귀신",
         "유령",
-        "무서운 존재"
+        "무서운 존재",
+        "귀신이 나오는 꿈",
+        "귀신이 나온 꿈",
+        "유령이 나오는 꿈",
+        "귀신 꿈",
+        "유령 꿈"
       ],
       "keywords_en": [
         "ghost",
         "spirit",
-        "haunting"
+        "haunting",
+        "seeing a ghost",
+        "ghost appearing",
+        "seeing a spirit"
       ],
       "category": "warning",
       "omen": "흉몽",
@@ -1758,12 +1829,17 @@
         "쫓김",
         "쫓기다",
         "도망가다",
-        "누가 쫓아오다"
+        "누가 쫓아오다",
+        "쫓기는 꿈",
+        "누가 쫓아오는 꿈",
+        "도망가는 꿈",
+        "쫓아오는 꿈"
       ],
       "keywords_en": [
         "being chased",
         "running away",
-        "pursuit"
+        "pursuit",
+        "someone chasing me"
       ],
       "category": "warning",
       "omen": "흉몽",
@@ -1822,12 +1898,20 @@
         "불",
         "불이 나다",
         "화재",
-        "불길"
+        "불길",
+        "불이 나는 꿈",
+        "불이 나오는 꿈",
+        "불나는 꿈",
+        "불이 붙는 꿈",
+        "불이 번지는 꿈"
       ],
       "keywords_en": [
         "fire",
         "burning",
-        "flames"
+        "flames",
+        "fire breaking out",
+        "house on fire",
+        "seeing fire"
       ],
       "category": "warning",
       "omen": "길몽",
@@ -1885,12 +1969,20 @@
         "뱀",
         "뱀이 나오다",
         "뱀에게 물리다",
-        "구렁이"
+        "구렁이",
+        "뱀이 나오는 꿈",
+        "뱀이 나와",
+        "뱀 꿈",
+        "뱀이 보이는 꿈",
+        "뱀이 따라오는 꿈"
       ],
       "keywords_en": [
         "snake",
         "being bitten by a snake",
-        "serpent"
+        "serpent",
+        "seeing a snake",
+        "snake appearing",
+        "snake chasing"
       ],
       "category": "warning",
       "omen": "반길반흉",
@@ -2040,12 +2132,20 @@
         "무덤",
         "해골",
         "뼈",
-        "묘지"
+        "묘지",
+        "조상",
+        "조상님이 나오는 꿈",
+        "성묘",
+        "벌초",
+        "묘"
       ],
       "keywords_en": [
         "tomb",
         "skeleton",
-        "graveyard"
+        "graveyard",
+        "ancestor",
+        "ancestors",
+        "graveyard visit"
       ],
       "category": "warning",
       "omen": "반길반흉",
@@ -2072,12 +2172,19 @@
         "집",
         "집을 보다",
         "집을 사다",
-        "새 집"
+        "새 집",
+        "집 사는 꿈",
+        "집을 사는 꿈",
+        "집을 보는 꿈",
+        "내 집 마련",
+        "새 집에 들어가는 꿈"
       ],
       "keywords_en": [
         "house",
         "home",
-        "buying a house"
+        "buying a house",
+        "seeing a house",
+        "new house"
       ],
       "category": "change",
       "omen": "길몽",
@@ -2168,7 +2275,10 @@
         "물",
         "맑은 물",
         "물이 흐르다",
-        "물을 마시다"
+        "물을 마시다",
+        "맑은 물을 보는 꿈",
+        "물을 마시는 꿈",
+        "물이 흐르는 꿈"
       ],
       "keywords_en": [
         "water",
@@ -2265,12 +2375,17 @@
         "비",
         "비가 내리다",
         "소나기",
-        "빗속"
+        "빗속",
+        "비가 오는 꿈",
+        "비를 맞는 꿈",
+        "비가 내리는 꿈"
       ],
       "keywords_en": [
         "rain",
         "downpour",
-        "in the rain"
+        "in the rain",
+        "raining",
+        "getting rained on"
       ],
       "category": "change",
       "omen": "길몽",
@@ -2643,12 +2758,19 @@
       "keywords_kr": [
         "자동차",
         "차를 타다",
-        "운전"
+        "운전",
+        "자동차 사고 나는 꿈",
+        "차 사고 나는 꿈",
+        "운전하다 사고",
+        "차가 사고 나는 꿈"
       ],
       "keywords_en": [
         "car",
         "driving",
-        "passenger"
+        "passenger",
+        "car accident",
+        "car crash",
+        "driving accident"
       ],
       "category": "change",
       "omen": "길몽",
@@ -3235,6 +3357,243 @@
         8,
         12,
         16
+      ]
+    },
+    {
+      "id": "relative_death",
+      "keywords_kr": [
+        "친척",
+        "친척의 죽음",
+        "친척이 죽는 꿈",
+        "친척이 돌아가신 꿈",
+        "친척 돌아가시는 꿈",
+        "친척이 사망하는 꿈",
+        "가족이 죽는 꿈",
+        "가족의 죽음",
+        "가족이 돌아가시는 꿈",
+        "집안 사람이 죽는 꿈",
+        "지인",
+        "지인이 죽는 꿈",
+        "지인의 죽음",
+        "아는 사람이 죽는 꿈",
+        "친구가 죽는 꿈",
+        "친구의 죽음",
+        "할머니가 돌아가신 꿈",
+        "할머니가 죽는 꿈",
+        "할아버지가 돌아가신 꿈",
+        "할아버지가 죽는 꿈",
+        "삼촌이 죽는 꿈",
+        "이모가 죽는 꿈",
+        "고모가 죽는 꿈",
+        "형제가 죽는 꿈",
+        "자매가 죽는 꿈",
+        "사촌이 죽는 꿈",
+        "조카가 죽는 꿈",
+        "남편이 죽는 꿈",
+        "아내가 죽는 꿈",
+        "애인이 죽는 꿈",
+        "배우자가 죽는 꿈",
+        "연인이 죽는 꿈"
+      ],
+      "keywords_en": [
+        "relative's death",
+        "relative death",
+        "death of a relative",
+        "death of a family member",
+        "family member dying",
+        "family member death",
+        "loved one dying",
+        "loved one death",
+        "friend dying",
+        "friend's death",
+        "someone i know dying",
+        "grandmother dying",
+        "grandfather dying",
+        "uncle dying",
+        "aunt dying",
+        "cousin dying",
+        "niece dying",
+        "nephew dying",
+        "husband dying",
+        "wife dying",
+        "partner dying"
+      ],
+      "category": "love",
+      "omen": "길몽",
+      "omen_en": "Auspicious",
+      "score": 4,
+      "title_kr": "친척·지인의 죽음",
+      "title_en": "A relative's or friend's death",
+      "meaning_kr": "전통 해몽에서 친척이나 지인이 죽는 꿈은 그 사람과의 관계가 새 국면으로 넘어가는 신호입니다. 끝이 아니라 재탄생·전환·새 출발의 상징으로 읽어, 오히려 그 사람의 건강과 집안의 좋은 소식을 기대해 볼 수 있다고 봅니다.",
+      "meaning_en": "In traditional reading, a relative or friend dying in a dream signals that the relationship is entering a new phase. It is read as a sign of rebirth, transition and a fresh start rather than an ending — often pointing to that person's good health or happy family news.",
+      "advice_kr": "연락이 뜸했던 그 사람에게 먼저 안부를 전해 보세요. 오래된 서운함을 가볍게 내려놓기 좋은 때입니다.",
+      "advice_en": "Reach out first to that person if you have not talked in a while. It is a good moment to set down an old hurt.",
+      "lucky_numbers": [
+        3,
+        7,
+        12,
+        21,
+        24,
+        33
+      ]
+    },
+    {
+      "id": "own_death",
+      "keywords_kr": [
+        "나의 죽음",
+        "내가 죽는 꿈",
+        "내 죽음",
+        "나 죽는 꿈",
+        "내가 죽는",
+        "내가 죽었어",
+        "내가 죽는 것을 보는 꿈",
+        "자신의 죽음",
+        "자신이 죽는 꿈",
+        "본인의 죽음",
+        "본인이 죽는 꿈",
+        "스스로 죽는 꿈",
+        "자기 자신이 죽는 꿈",
+        "내가 사망하는 꿈",
+        "내가 죽어서 장례식",
+        "내 장례식",
+        "내가 죽는 모습을 보는 꿈"
+      ],
+      "keywords_en": [
+        "my death",
+        "my own death",
+        "own death",
+        "dying in a dream",
+        "i die",
+        "i died",
+        "seeing myself die",
+        "my funeral",
+        "myself dying",
+        "death of myself"
+      ],
+      "category": "change",
+      "omen": "길몽",
+      "omen_en": "Auspicious",
+      "score": 4,
+      "title_kr": "자신(나)의 죽음",
+      "title_en": "My own death",
+      "meaning_kr": "내가 죽는 꿈은 전통 해몽에서 가장 대표적인 길몽 중 하나입니다. 낡은 습관과 옛 역할이 끝나고 새로운 나로 다시 태어난다는 재탄생·전환의 상징으로, 병이 낫거나 오래 살고 재물이 들어온다는 기대를 담고 있습니다.",
+      "meaning_en": "Dreaming of your own death is one of the classic auspicious omens. It symbolises rebirth and transition — an old habit or old role ending so a new you can begin — and is traditionally linked to recovery, long life and incoming wealth.",
+      "advice_kr": "그만두고 싶던 일 하나를 오늘 공식적으로 접어 두세요. 그 자리에 새 시작을 위한 빈자리가 생깁니다.",
+      "advice_en": "Officially close one thing you have wanted to stop today. That frees the space for a fresh start.",
+      "lucky_numbers": [
+        1,
+        6,
+        9,
+        12,
+        24,
+        36
+      ]
+    },
+    {
+      "id": "parent_death",
+      "keywords_kr": [
+        "부모님이 돌아가시는 꿈",
+        "부모님이 돌아가신 꿈",
+        "부모님이 죽는 꿈",
+        "부모님의 죽음",
+        "부모님 돌아가심",
+        "부모님 죽는 꿈",
+        "엄마가 돌아가시는 꿈",
+        "엄마가 돌아가신 꿈",
+        "엄마가 죽는 꿈",
+        "엄마 죽는 꿈",
+        "어머니가 돌아가시는 꿈",
+        "어머니가 돌아가신 꿈",
+        "어머니가 죽는 꿈",
+        "어머니의 죽음",
+        "어머니 죽는 꿈",
+        "아빠가 돌아가시는 꿈",
+        "아빠가 돌아가신 꿈",
+        "아빠가 죽는 꿈",
+        "아빠 죽는 꿈",
+        "아버지가 돌아가시는 꿈",
+        "아버지가 돌아가신 꿈",
+        "아버지가 죽는 꿈",
+        "아버지의 죽음",
+        "아버지 죽는 꿈"
+      ],
+      "keywords_en": [
+        "parents dying",
+        "parent dying",
+        "parent's death",
+        "parents death",
+        "mother dying",
+        "mother's death",
+        "mom dying",
+        "mom's death",
+        "father dying",
+        "father's death",
+        "dad dying",
+        "dad's death"
+      ],
+      "category": "love",
+      "omen": "반길반흉",
+      "omen_en": "Mixed",
+      "score": 3,
+      "title_kr": "부모님이 돌아가시는 꿈",
+      "title_en": "A parent passing away",
+      "meaning_kr": "부모님이 돌아가시는 꿈은 실제 일을 예고하는 꿈이 아닙니다. 전통 해몽에서는 부모님이 오래 건강하게 사시라는 상징이거나, 내가 이제 부모와 다른 독립된 사람으로 성장했다는 전환의 신호로 읽습니다. 마음 한켠에 쌓인 걱정이 크면 부모님 건강과 안부를 한 번 살펴보라는 다정한 경고이기도 합니다.",
+      "meaning_en": "A dream of a parent passing away does not forecast anything real. Traditional reading takes it as a wish for their long, healthy life, or as a sign that you have grown into an independent adult. If worry has built up, it also gently reminds you to check on their health.",
+      "advice_kr": "오늘 부모님께 짧은 안부 전화를 걸어 보세요. 꿈보다 그 한 통이 훨씬 큰 의미가 됩니다.",
+      "advice_en": "Give your parents a short call today. That one call matters far more than the dream.",
+      "lucky_numbers": [
+        3,
+        5,
+        10,
+        12,
+        27,
+        33
+      ]
+    },
+    {
+      "id": "other_dream",
+      "keywords_kr": [
+        "낯선 꿈",
+        "기억나지 않는 꿈",
+        "이상한 꿈",
+        "알 수 없는 꿈",
+        "그냥 꿈",
+        "다른 꿈",
+        "무서운 꿈",
+        "기분 나쁜 꿈",
+        "꿈이 생각나지 않",
+        "꿈 내용이 기억",
+        "낯설고 이상한 꿈",
+        "흐릿한 꿈"
+      ],
+      "keywords_en": [
+        "strange dream",
+        "weird dream",
+        "unknown dream",
+        "forgotten dream",
+        "other dream",
+        "bad feeling dream",
+        "vague dream",
+        "forgotten dream",
+        "faded dream"
+      ],
+      "category": "change",
+      "omen": "반길반흉",
+      "omen_en": "Mixed",
+      "score": 3,
+      "title_kr": "낯설거나 기억이 흐릿한 꿈",
+      "title_en": "A strange or half-remembered dream",
+      "meaning_kr": "꿈의 장면이 낯설거나 흐릿하게 남았다면, 그날의 인상과 감정이 무의식이 보낸 신호입니다. 세부가 또렷하지 않아도 마음에 남은 감정 하나가 오늘의 방향을 알려 줍니다.",
+      "meaning_en": "If a dream feels strange or fades quickly, the impression and feeling left behind are the signal your mind is sending. Even without clear details, the emotion that lingers points to today's direction.",
+      "advice_kr": "꿈에서 깬 직후의 감정을 한 단어로 적어 보세요. 그 단어가 오늘 챙겨 볼 마음의 힌트입니다.",
+      "advice_en": "Jot down how you felt just after waking in one word. That word is the hint to watch today.",
+      "lucky_numbers": [
+        3,
+        7,
+        8,
+        21,
+        27,
+        36
       ]
     }
   ],

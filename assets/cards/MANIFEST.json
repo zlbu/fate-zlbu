@@ -1,0 +1,487 @@
+{
+  "generated_at": "2026-12-29 (Asia/Seoul)",
+  "generator": "images CLI (media-generation skill) -> PIL LANCZOS 400x600, WebP quality tuned per image (hwatu q81~100 ≤55KB, tarot q64~80 ≤60KB). 2026-12-29 hwatu 12장을 정통 수퍼 플라스틱 화투(원색 평면) 스타일로 재생성; 2026-12-29 trump 13장(인물 12 + 스페이드 에이스)을 클래식 수퍼 포커 카드 스타일로 신규 생성, 인물 12장은 상단 절반을 180° 회전해 하단에 합성(정통 double-headed 대칭) 후 테두리 박스로 크롭",
+  "style": {
+    "hwatu": "정통 수퍼 플라스틱 화투(고스톱 패) 풍 — 선명한 빨강/주홍 원색 플라스틱 테두리, 얇은 흰 여백, 굵고 균일한 검은 윤곽선, 매끈한 플랫 원색 스크린프린트 채색(빨강·검정·노랑·코발트·초록·보라), 수채화·질감·그라데이션 없음, 무문자·무상표",
+    "tarot": "라이더-웨이트 영감 빈티지 에칭·수채 타로 — 딥 네이비·앤틱 골드·아이보리, 무문자, 골드 프레임 안에 들어가는 세로 2:3",
+    "trump": "편의점·수퍼에서 파는 클래식 포커 카드(바이시클/프렌치 덱) 풍 인물 카드 — 흰 카드 바탕, 문양별 얇은 직사각형 테두리(스페이드·클럽 검정 #111111, 하트·다이아 빨강 #c81e1e), 굵은 검은 윤곽선, 빨강·노랑·파랑·검정 원색 평면 채색(질감·수채화·3D 없음), 위·아래 180° 대칭(double-headed) 왕실 인물화, 무문자(인덱스 없음)·무워터마크·무상표"
+  },
+  "dimensions": {
+    "width": 400,
+    "height": 600,
+    "aspect": "2:3"
+  },
+  "counts": {
+    "hwatu": 12,
+    "tarot_major": 22,
+    "total": 47,
+    "trump": 13
+  },
+  "total_bytes": 2590308,
+  "total_kb": 2529.6,
+  "within_limits": {
+    "hwatu": "20~55KB",
+    "tarot": "25~60KB",
+    "all_pass": true,
+    "trump": "20~55KB"
+  },
+  "contact_sheets": [
+    "browser/fatelens_hwatu_classic_grid.png",
+    "browser/fatelens_cards_hwatu_contact_sheet.png",
+    "browser/fatelens_cards_tarot_contact_sheet.png",
+    "browser/fatelens_trump_court_grid.png"
+  ],
+  "masters_dir": "work/fate-cards-masters/ (PNG 832x1248 원본 34장 + gen.py + gen_super_hwatu.py, 배포 폴더 밖; 구 민화풍 화투 백업 hwatu-folk-backup/; 트럼프 원본 trump-new/*.png·gen_trump.py, 위아래 180° 대칭 합성+테두리 정규화 트럼프 최종 마스터 trump-new/final/*.png·make_trump.py)",
+  "files": [
+    {
+      "path": "assets/cards/hwatu/month-01.webp",
+      "month": 1,
+      "motif": "송학(소나무·흰 학·붉은 해)",
+      "width": 400,
+      "height": 600,
+      "bytes": 49004,
+      "kb": 47.9
+    },
+    {
+      "path": "assets/cards/hwatu/month-02.webp",
+      "month": 2,
+      "motif": "매조(매화·꾀꼬리·홍단 띠)",
+      "width": 400,
+      "height": 600,
+      "bytes": 47492,
+      "kb": 46.4
+    },
+    {
+      "path": "assets/cards/hwatu/month-03.webp",
+      "month": 3,
+      "motif": "벚꽃(분홍·흰 벚꽃·붉은 장막)",
+      "width": 400,
+      "height": 600,
+      "bytes": 51978,
+      "kb": 50.8
+    },
+    {
+      "path": "assets/cards/hwatu/month-04.webp",
+      "month": 4,
+      "motif": "흑싸리(검정 싸리·빨간 띠·두견새)",
+      "width": 400,
+      "height": 600,
+      "bytes": 54438,
+      "kb": 53.2
+    },
+    {
+      "path": "assets/cards/hwatu/month-05.webp",
+      "month": 5,
+      "motif": "난초(보라 붓꽃·초록 잎·나무다리)",
+      "width": 400,
+      "height": 600,
+      "bytes": 51952,
+      "kb": 50.7
+    },
+    {
+      "path": "assets/cards/hwatu/month-06.webp",
+      "month": 6,
+      "motif": "모란(빨간 모란·파란 청단)",
+      "width": 400,
+      "height": 600,
+      "bytes": 53294,
+      "kb": 52.0
+    },
+    {
+      "path": "assets/cards/hwatu/month-07.webp",
+      "month": 7,
+      "motif": "홍싸리(붉은·검정 싸리·멧돼지)",
+      "width": 400,
+      "height": 600,
+      "bytes": 52654,
+      "kb": 51.4
+    },
+    {
+      "path": "assets/cards/hwatu/month-08.webp",
+      "month": 8,
+      "motif": "공산(붉은 하늘·보름달·검은 산·기러기)",
+      "width": 400,
+      "height": 600,
+      "bytes": 21544,
+      "kb": 21.0
+    },
+    {
+      "path": "assets/cards/hwatu/month-09.webp",
+      "month": 9,
+      "motif": "국화(노랑·빨강 국화·술잔)",
+      "width": 400,
+      "height": 600,
+      "bytes": 52978,
+      "kb": 51.7
+    },
+    {
+      "path": "assets/cards/hwatu/month-10.webp",
+      "month": 10,
+      "motif": "단풍(빨강·노랑 단풍잎·사슴)",
+      "width": 400,
+      "height": 600,
+      "bytes": 53400,
+      "kb": 52.1
+    },
+    {
+      "path": "assets/cards/hwatu/month-11.webp",
+      "month": 11,
+      "motif": "오동(검정 오동잎·노랑·빨강 꽃·봉황)",
+      "width": 400,
+      "height": 600,
+      "bytes": 53468,
+      "kb": 52.2
+    },
+    {
+      "path": "assets/cards/hwatu/month-12.webp",
+      "month": 12,
+      "motif": "비광(삿갓 선비·붉은 우산·수양버들·빗줄기·개구리)",
+      "width": 400,
+      "height": 600,
+      "bytes": 51460,
+      "kb": 50.3
+    },
+    {
+      "path": "assets/cards/tarot/major-00.webp",
+      "index": 0,
+      "arcana": "바보 The Fool",
+      "width": 400,
+      "height": 600,
+      "bytes": 58324,
+      "kb": 57.0
+    },
+    {
+      "path": "assets/cards/tarot/major-01.webp",
+      "index": 1,
+      "arcana": "마법사 The Magician",
+      "width": 400,
+      "height": 600,
+      "bytes": 59048,
+      "kb": 57.7
+    },
+    {
+      "path": "assets/cards/tarot/major-02.webp",
+      "index": 2,
+      "arcana": "여사제 The High Priestess",
+      "width": 400,
+      "height": 600,
+      "bytes": 57678,
+      "kb": 56.3
+    },
+    {
+      "path": "assets/cards/tarot/major-03.webp",
+      "index": 3,
+      "arcana": "여황제 The Empress",
+      "width": 400,
+      "height": 600,
+      "bytes": 59316,
+      "kb": 57.9
+    },
+    {
+      "path": "assets/cards/tarot/major-04.webp",
+      "index": 4,
+      "arcana": "황제 The Emperor",
+      "width": 400,
+      "height": 600,
+      "bytes": 59278,
+      "kb": 57.9
+    },
+    {
+      "path": "assets/cards/tarot/major-05.webp",
+      "index": 5,
+      "arcana": "교황 The Hierophant",
+      "width": 400,
+      "height": 600,
+      "bytes": 58812,
+      "kb": 57.4
+    },
+    {
+      "path": "assets/cards/tarot/major-06.webp",
+      "index": 6,
+      "arcana": "연인 The Lovers",
+      "width": 400,
+      "height": 600,
+      "bytes": 59108,
+      "kb": 57.7
+    },
+    {
+      "path": "assets/cards/tarot/major-07.webp",
+      "index": 7,
+      "arcana": "전차 The Chariot",
+      "width": 400,
+      "height": 600,
+      "bytes": 57596,
+      "kb": 56.2
+    },
+    {
+      "path": "assets/cards/tarot/major-08.webp",
+      "index": 8,
+      "arcana": "힘 Strength",
+      "width": 400,
+      "height": 600,
+      "bytes": 57336,
+      "kb": 56.0
+    },
+    {
+      "path": "assets/cards/tarot/major-09.webp",
+      "index": 9,
+      "arcana": "은둔자 The Hermit",
+      "width": 400,
+      "height": 600,
+      "bytes": 57586,
+      "kb": 56.2
+    },
+    {
+      "path": "assets/cards/tarot/major-10.webp",
+      "index": 10,
+      "arcana": "운명의 수레바퀴 Wheel of Fortune",
+      "width": 400,
+      "height": 600,
+      "bytes": 59256,
+      "kb": 57.9
+    },
+    {
+      "path": "assets/cards/tarot/major-11.webp",
+      "index": 11,
+      "arcana": "정의 Justice",
+      "width": 400,
+      "height": 600,
+      "bytes": 58438,
+      "kb": 57.1
+    },
+    {
+      "path": "assets/cards/tarot/major-12.webp",
+      "index": 12,
+      "arcana": "매달린 사람 The Hanged Man",
+      "width": 400,
+      "height": 600,
+      "bytes": 58362,
+      "kb": 57.0
+    },
+    {
+      "path": "assets/cards/tarot/major-13.webp",
+      "index": 13,
+      "arcana": "죽음 Death",
+      "width": 400,
+      "height": 600,
+      "bytes": 57076,
+      "kb": 55.7
+    },
+    {
+      "path": "assets/cards/tarot/major-14.webp",
+      "index": 14,
+      "arcana": "절제 Temperance",
+      "width": 400,
+      "height": 600,
+      "bytes": 58056,
+      "kb": 56.7
+    },
+    {
+      "path": "assets/cards/tarot/major-15.webp",
+      "index": 15,
+      "arcana": "악마 The Devil",
+      "width": 400,
+      "height": 600,
+      "bytes": 57164,
+      "kb": 55.8
+    },
+    {
+      "path": "assets/cards/tarot/major-16.webp",
+      "index": 16,
+      "arcana": "탑 The Tower",
+      "width": 400,
+      "height": 600,
+      "bytes": 57632,
+      "kb": 56.3
+    },
+    {
+      "path": "assets/cards/tarot/major-17.webp",
+      "index": 17,
+      "arcana": "별 The Star",
+      "width": 400,
+      "height": 600,
+      "bytes": 57676,
+      "kb": 56.3
+    },
+    {
+      "path": "assets/cards/tarot/major-18.webp",
+      "index": 18,
+      "arcana": "달 The Moon",
+      "width": 400,
+      "height": 600,
+      "bytes": 58744,
+      "kb": 57.4
+    },
+    {
+      "path": "assets/cards/tarot/major-19.webp",
+      "index": 19,
+      "arcana": "태양 The Sun",
+      "width": 400,
+      "height": 600,
+      "bytes": 58628,
+      "kb": 57.3
+    },
+    {
+      "path": "assets/cards/tarot/major-20.webp",
+      "index": 20,
+      "arcana": "심판 Judgement",
+      "width": 400,
+      "height": 600,
+      "bytes": 58816,
+      "kb": 57.4
+    },
+    {
+      "path": "assets/cards/tarot/major-21.webp",
+      "index": 21,
+      "arcana": "세계 The World",
+      "width": 400,
+      "height": 600,
+      "bytes": 56640,
+      "kb": 55.3
+    },
+    {
+      "path": "assets/cards/trump/spades-A.webp",
+      "card": "spades-A",
+      "suit": "spades",
+      "rank": "A",
+      "motif": "스페이드 에이스 — 중앙 대형 검정+금 장식 스페이드 문양, 금 필리그리 테두리",
+      "width": 400,
+      "height": 600,
+      "bytes": 56038,
+      "kb": 54.7
+    },
+    {
+      "path": "assets/cards/trump/spades-J.webp",
+      "card": "spades-J",
+      "suit": "spades",
+      "rank": "J",
+      "motif": "스페이드 잭 — 미늘창(핼버드)을 든 왕자, 빨강·파랑 튜닉, 스페이드 문양, 검정 테두리",
+      "width": 400,
+      "height": 600,
+      "bytes": 55406,
+      "kb": 54.1
+    },
+    {
+      "path": "assets/cards/trump/spades-Q.webp",
+      "card": "spades-Q",
+      "suit": "spades",
+      "rank": "Q",
+      "motif": "스페이드 퀸 — 장미와 홀을 든 퀸, 파란 가운, 스페이드 문양, 검정 테두리",
+      "width": 400,
+      "height": 600,
+      "bytes": 54722,
+      "kb": 53.4
+    },
+    {
+      "path": "assets/cards/trump/spades-K.webp",
+      "card": "spades-K",
+      "suit": "spades",
+      "rank": "K",
+      "motif": "스페이드 킹 — 검을 든 수염 왕, 붉은 로브·에르민 깃, 스페이드 문양, 검정 테두리",
+      "width": 400,
+      "height": 600,
+      "bytes": 50310,
+      "kb": 49.1
+    },
+    {
+      "path": "assets/cards/trump/hearts-J.webp",
+      "card": "hearts-J",
+      "suit": "hearts",
+      "rank": "J",
+      "motif": "하트 잭 — 미늘창과 월계수를 든 왕자, 빨강·파랑, 하트 문양, 빨강 테두리",
+      "width": 400,
+      "height": 600,
+      "bytes": 56272,
+      "kb": 55.0
+    },
+    {
+      "path": "assets/cards/trump/hearts-Q.webp",
+      "card": "hearts-Q",
+      "suit": "hearts",
+      "rank": "Q",
+      "motif": "하트 퀸 — 장미와 홀을 든 퀸, 빨간 가운, 하트 문양, 빨강 테두리",
+      "width": 400,
+      "height": 600,
+      "bytes": 55350,
+      "kb": 54.1
+    },
+    {
+      "path": "assets/cards/trump/hearts-K.webp",
+      "card": "hearts-K",
+      "suit": "hearts",
+      "rank": "K",
+      "motif": "하트 킹 — 검을 들고 손바닥을 든 수염 왕, 붉은 로브, 하트 문양, 빨강 테두리",
+      "width": 400,
+      "height": 600,
+      "bytes": 56186,
+      "kb": 54.9
+    },
+    {
+      "path": "assets/cards/trump/diamonds-J.webp",
+      "card": "diamonds-J",
+      "suit": "diamonds",
+      "rank": "J",
+      "motif": "다이아 잭 — 미늘창을 든 왕자, 파랑·빨강, 다이아 문양, 빨강 테두리",
+      "width": 400,
+      "height": 600,
+      "bytes": 55582,
+      "kb": 54.3
+    },
+    {
+      "path": "assets/cards/trump/diamonds-Q.webp",
+      "card": "diamonds-Q",
+      "suit": "diamonds",
+      "rank": "Q",
+      "motif": "다이아 퀸 — 꽃과 홀을 든 퀸, 파란 가운, 다이아 문양, 빨강 테두리",
+      "width": 400,
+      "height": 600,
+      "bytes": 55430,
+      "kb": 54.1
+    },
+    {
+      "path": "assets/cards/trump/diamonds-K.webp",
+      "card": "diamonds-K",
+      "suit": "diamonds",
+      "rank": "K",
+      "motif": "다이아 킹 — 도끼와 검을 든 수염 왕, 파란 로브, 다이아 문양, 빨강 테두리",
+      "width": 400,
+      "height": 600,
+      "bytes": 55112,
+      "kb": 53.8
+    },
+    {
+      "path": "assets/cards/trump/clubs-J.webp",
+      "card": "clubs-J",
+      "suit": "clubs",
+      "rank": "J",
+      "motif": "클럽 잭 — 미늘창과 월계수를 든 왕자, 빨강·파랑, 클럽 문양, 검정 테두리",
+      "width": 400,
+      "height": 600,
+      "bytes": 54796,
+      "kb": 53.5
+    },
+    {
+      "path": "assets/cards/trump/clubs-Q.webp",
+      "card": "clubs-Q",
+      "suit": "clubs",
+      "rank": "Q",
+      "motif": "클럽 퀸 — 장미와 홀을 든 퀸, 빨간 가운, 클럽 문양, 검정 테두리",
+      "width": 400,
+      "height": 600,
+      "bytes": 55802,
+      "kb": 54.5
+    },
+    {
+      "path": "assets/cards/trump/clubs-K.webp",
+      "card": "clubs-K",
+      "suit": "clubs",
+      "rank": "K",
+      "motif": "클럽 킹 — 홀과 검을 든 수염 왕, 파랑·빨강 로브, 클럽 문양, 검정 테두리",
+      "width": 400,
+      "height": 600,
+      "bytes": 55070,
+      "kb": 53.8
+    }
+  ],
+  "not_wired": "index.html / v28_*.js 연결 및 배포는 별도 작업 (이 작업에서는 미수정)"
+}

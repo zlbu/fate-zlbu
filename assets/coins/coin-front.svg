@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <radialGradient id="coinGold" cx="34%" cy="26%" r="82%">
+      <stop offset="0" stop-color="#fff3c8"/>
+      <stop offset="0.22" stop-color="#edc873"/>
+      <stop offset="0.5" stop-color="#ca963c"/>
+      <stop offset="0.8" stop-color="#8c5b1e"/>
+      <stop offset="1" stop-color="#5b370d"/>
+    </radialGradient>
+    <radialGradient id="coinGold2" cx="34%" cy="26%" r="82%">
+      <stop offset="0" stop-color="#f7e2a4"/>
+      <stop offset="0.24" stop-color="#d9ad55"/>
+      <stop offset="0.55" stop-color="#b17d2e"/>
+      <stop offset="0.84" stop-color="#7a4c16"/>
+      <stop offset="1" stop-color="#4b2c09"/>
+    </radialGradient>
+    <linearGradient id="holeBevel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2a1906"/>
+      <stop offset="0.45" stop-color="#4a2f0e"/>
+      <stop offset="1" stop-color="#7a521c"/>
+    </linearGradient>
+    <linearGradient id="holeDark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050301"/>
+      <stop offset="0.6" stop-color="#1c1104"/>
+      <stop offset="1" stop-color="#2b1a07"/>
+    </linearGradient>
+  </defs>
+  <circle cx="100" cy="100" r="98" fill="url(#coinGold)" stroke="#5f3a0f" stroke-width="3"/>
+  <circle cx="100" cy="100" r="91" fill="none" stroke="#fff0c4" stroke-opacity="0.55" stroke-width="1.6"/>
+  <circle cx="100" cy="100" r="86" fill="none" stroke="#6b4413" stroke-opacity="0.6" stroke-width="2"/>
+  <circle cx="100" cy="100" r="78" fill="none" stroke="#6b4413" stroke-opacity="0.62" stroke-width="7" stroke-dasharray="1 19.4" stroke-linecap="round"/>
+  <circle cx="100" cy="100" r="58" fill="none" stroke="#6b4413" stroke-opacity="0.78" stroke-width="2.4"/>
+  <circle cx="100" cy="100" r="54" fill="none" stroke="#fff0c4" stroke-opacity="0.4" stroke-width="1"/>
+  <!-- square hole -->
+  <rect x="68" y="68" width="64" height="64" rx="4" fill="url(#holeBevel)" stroke="#5b370d" stroke-width="2.4"/>
+  <rect x="75" y="75" width="50" height="50" rx="2" fill="url(#holeDark)"/>
+  <path d="M75 75h50v6H81v44h-6z" fill="#000" opacity="0.35"/>
+  <!-- engraving: 즐부 (top / bottom rotated) -->
+  <g font-family="'Noto Sans CJK KR','Noto Sans KR','Malgun Gothic','Nanum Myeongjo',sans-serif" font-weight="900" font-size="34" text-anchor="middle">
+    <text x="101" y="61" fill="#ffeab2" fill-opacity="0.42">즐</text>
+    <text x="100" y="60" fill="#3f2708">즐</text>
+    <g transform="rotate(180 100 100)">
+      <text x="101" y="61" fill="#ffeab2" fill-opacity="0.42">부</text>
+      <text x="100" y="60" fill="#3f2708">부</text>
+    </g>
+  </g>
+  <!-- small flanking marks -->
+  <g fill="#4a2d09" opacity="0.72">
+    <circle cx="100" cy="30" r="2.6"/><circle cx="100" cy="170" r="2.6"/>
+    <circle cx="30" cy="100" r="2.6"/><circle cx="170" cy="100" r="2.6"/>
+  </g>
+</svg>
