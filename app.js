@@ -231,7 +231,7 @@ const S = {
   'login.sub': { ko: '즐부허브 계정으로 바로 시작하세요.', en: 'Continue with your ZLBU Hub account.' },
   'login.close': { ko: '닫기', en: 'Close' },
   'login.kakao': { ko: '카카오로 시작하기', en: 'Continue with Kakao' },
-  'login.naver': { ko: '네이버 로그인 (검수 중 · 곧 오픈)', en: 'Naver (Under review · Coming soon)' },
+  'login.naver': { ko: '네이버 로그인', en: 'Continue with Naver' },
   'login.naverSoon': { ko: '네이버 로그인은 검수 중이에요. 곧 오픈하면 알려 드릴게요. 카카오·Google로 먼저 시작해 주세요.', en: 'Naver sign-in is under review and opening soon. Meanwhile, start with Kakao or Google.' },
   'login.google': { ko: 'Google로 시작하기', en: 'Continue with Google' },
   'login.note': { ko: '즐부허브(zlbu.kr)와 같은 계정으로 연동됩니다. 생년월일·사진은 자동 저장하지 않습니다.', en: 'Signs in with the same account as ZLBU Hub (zlbu.kr). Birth dates and photos are not saved automatically.' },
@@ -3779,8 +3779,8 @@ function initFateLoginSheet() {
       if (m && !m.hidden) fateLoginSheetClose();
     }
   });
-  /* 카카오·구글 링크 — 기존 repo-api OAuth 시작 주소(?origin=fate)로 이동 */
-  ['kakao', 'google'].forEach(function (p) {
+  /* 카카오·네이버·구글 링크 — 기존 repo-api OAuth 시작 주소(?origin=fate)로 이동 */
+  ['kakao', 'naver', 'google'].forEach(function (p) {
     var a = document.getElementById('login-' + p);
     if (!a) return;
     a.setAttribute('href', fateHubUrl(p) + '?origin=fate');
@@ -3789,19 +3789,6 @@ function initFateLoginSheet() {
       if (typeof toast === 'function' && typeof Sget === 'function') toast(Sget('login.moving'));
     });
   });
-  /* 네이버 — 앱 검수 중: /api/auth/naver 로 이동하지 않고 안내 토스트만 띄운다 */
-  var nv = document.getElementById('login-naver');
-  if (nv) {
-    nv.removeAttribute('href');
-    nv.setAttribute('aria-disabled', 'true');
-    var nvSoon = function () {
-      if (typeof toast === 'function' && typeof Sget === 'function') toast(Sget('login.naverSoon'));
-    };
-    nv.addEventListener('click', function (e) { e.preventDefault(); nvSoon(); });
-    nv.addEventListener('keydown', function (e) {
-      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); nvSoon(); }
-    });
-  }
 }
 
 /* URL 에서 auth_code 만 즉시 떼어 낸다(다른 파라미터 lang·mode·owner 는 그대로 둔다). */
