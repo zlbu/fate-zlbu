@@ -6325,10 +6325,12 @@ function initApp() {
   updateLivePreview();
   bindPayCheckUi();
   initPaidState();
-  /* v3.1 — 첫 화면 그리기를 끝낸 뒤, 한가할 때 탭 전용 코드를 미리 받아 둔다 */
+  /* v3.1 — 첫 화면 그리기는 app-tabs.js 없이 끝낸다. 사용자가 화면을 만지기 시작하면(첫 터치·스크롤·키)
+     그때 미리 받아 두어 탭 전환이 첫 탭에서도 기다리지 않게 한다. */
   try {
-    if ('requestIdleCallback' in window) requestIdleCallback(function () { ensureExtras(); }, { timeout: 2500 });
-    else setTimeout(function () { ensureExtras(); }, 1200);
+    ['pointerdown', 'touchstart', 'keydown', 'scroll'].forEach(function (ev) {
+      window.addEventListener(ev, function () { ensureExtras(); }, { once: true, passive: true });
+    });
   } catch (_) {}
 }
 

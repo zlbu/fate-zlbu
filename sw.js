@@ -1,6 +1,6 @@
 /* FateLens service worker — v12 (PWA installable · fast repeat loads)
    Rule:
-   · 정적 자산(/styles.css · /app.js · /data/*.json · /assets/* · 매니페스트·아이콘):
+   · 정적 자산(/app.js · /app-tabs.js · /data/*.json · /assets/* · 매니페스트·아이콘):
      cache-first + background refresh (stale-while-revalidate) — 한 번 받으면 다시는 기다리지 않는다.
    · HTML 문서(내비게이션): 캐시가 있으면 즉시 그 캐시로 열고(stale-while-revalidate),
      뒤에서 새 HTML 을 받아 캐시를 갱신한다. 다음 열기부터 새 버전이 적용된다.
@@ -67,7 +67,7 @@ function htmlStaleWhileRevalidate(event) {
 }
 
 function isCachedAsset(pathname) {
-  if (pathname === '/styles.css' || pathname === '/app.js' || pathname === '/app-tabs.js') return true;
+  if (pathname === '/app.js' || pathname === '/app-tabs.js') return true;
   if (pathname.startsWith('/data/') && pathname.endsWith('.json')) return true;
   if (pathname.startsWith('/assets/cards/') && /\.(webp|json|svg|png)$/i.test(pathname)) return true;
   if (pathname.startsWith('/assets/coins/') && /\.(svg|webp|png)$/i.test(pathname)) return true;
