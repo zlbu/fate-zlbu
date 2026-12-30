@@ -35,7 +35,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="FateLens">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
-<link rel="preload" as="script" href="/app.js?v=2f4faea4">
+<link rel="preload" as="script" href="/app.js?v=b579200f">
 <style>
 
 /*
@@ -2826,7 +2826,6 @@ body.gloss-open { overflow: hidden; }
 .fs-sec h5 { margin: 6px 0 3px; font-size: 12.3px; font-weight: 800; color: #184239; }
 .fs-sec ul { margin: 0; padding-left: 17px; font-size: 12.3px; line-height: 1.55; color: #2b251d; }
 .fs-sec p { margin: 0; font-size: 12.3px; line-height: 1.5; color: #2b251d; }
-.fs-hub-row { display: flex; justify-content: center; margin-top: 12px; }
 
 .fs-date-in { display: flex; flex-direction: column; gap: 9px; }
 .fs-sub-h { margin: 0; font-size: 13px; font-weight: 800; color: #184239; }
@@ -2884,15 +2883,6 @@ body.gloss-open { overflow: hidden; }
 .wis-note { margin: 0; font-size: 12px; line-height: 1.5; color: #5f5748; word-break: keep-all; }
 .wis-apply { margin: 2px 0 0; padding: 7px 9px; background: #eef5f3; border: 1px solid #c5dbd6; border-radius: 10px; font-size: 12.3px; line-height: 1.5; color: #1d3632; word-break: keep-all; }
 .wis-apply b { color: #184239; margin-right: 4px; }
-
-/* ---------- 9) 즐부허브 링크 1줄 버튼 ---------- */
-.hub-link-btn {
-  display: inline-flex; align-items: center; justify-content: center; gap: 4px; min-height: 38px; padding: 8px 15px;
-  border-radius: 999px; border: 1px solid #184239; background: #fbf6ea; color: #184239; font-family: Pretendard, -apple-system, sans-serif;
-  font-size: 12.5px; font-weight: 800; letter-spacing: -0.01em; text-decoration: none; line-height: 1.3; white-space: nowrap;
-}
-.hub-link-btn:hover { background: #184239; color: #f7e4b4; }
-.realty-hub { margin-top: 9px; display: flex; justify-content: center; }
 
 /* ---------- 10) 결과 공유 버튼 + 캡처용 브랜드 바 ---------- */
 .v28-share-row { display: flex; justify-content: center; margin-top: 12px; }
@@ -2992,29 +2982,6 @@ body.gloss-open { overflow: hidden; }
 .visitstat__k { color: #8a8071; font-size: 10.2px; font-weight: 700; }
 .visitstat__v { font-size: 11.8px; font-weight: 800; color: #184239; font-variant-numeric: tabular-nums; }
 .visitstat__sep { color: #c0ab84; font-size: 10px; }
-
-/* ===== v2.9.1 — 페이지 맨 아래(푸터 격 about 블록 바로 위) 즐부 실전 강의 사전 모집 카드 1곳 (3개 사이트 통일) ===== */
-.page-lecture-hook { margin-top: 26px; }
-.page-lecture-hook .lec-hook { margin-top: 0; }
-.lec-hook {
-  margin-top: 12px; border: 1px solid #d4be8e; border-radius: 14px;
-  background: linear-gradient(160deg, #fffdf8 0%, #f8efdb 100%); padding: 10px 12px 11px;
-}
-.lec-hook-head { display: flex; align-items: center; flex-wrap: wrap; gap: 5px 8px; }
-.lec-hook-tag {
-  display: inline-flex; align-items: center; padding: 2px 9px; border-radius: 999px;
-  background: #184239; color: #f7e4b4; font-size: 10.8px; font-weight: 800; line-height: 1.4;
-}
-.lec-hook-sub { font-size: 11px; font-weight: 700; color: #7c5b20; }
-.lec-hook-line { margin: 6px 0 0; font-size: 12.2px; line-height: 1.5; color: #2b251d; word-break: keep-all; }
-.lec-hook-actions { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
-.lec-hook-btn {
-  flex: 1 1 140px; display: inline-flex; align-items: center; justify-content: center; min-height: 38px;
-  padding: 8px 10px; border-radius: 10px; border: 1px solid #184239; background: #fffdf8; color: #184239;
-  font-size: 12px; font-weight: 800; text-align: center; text-decoration: none; line-height: 1.25;
-}
-.lec-hook-btn-main { background: #184239; color: #f7e4b4; }
-.lec-hook-btn:focus-visible { outline: 2px solid #7c5b20; outline-offset: 2px; }
 
 </style>
 </head>
@@ -3567,15 +3534,9 @@ body.gloss-open { overflow: hidden; }
         <div id="fs-date-result" class="fs-result" aria-live="polite"></div>
       </div>
 
-      <div class="fs-hub-row">
-        <a class="hub-link-btn" href="https://zlbu.kr/" target="_blank" rel="noopener" data-i18n="v28.hubLink">즐부허브 추천경매·강의 보기 →</a>
-      </div>
       <p class="fs-disc" data-i18n="v28.fs.disc">전통 풍수·택일 기반 · 문화적 참고용 (투자 권유·수익 보장 아님)</p>
     </section>
   </div><!-- /mode-fengshui -->
-
-  <!-- v2.9.1 — 「즐부 실전 강의 사전 모집」 카드: 페이지 맨 아래(푸터 격 about 블록 바로 위) 딱 1곳 -->
-  <div class="page-lecture-hook" id="page-lecture-hook"></div>
 
   <!-- About · comparison · FAQ (static entity block — readable before JS runs) -->
   <section class="about-geo" id="about" aria-labelledby="about-title">
@@ -3711,6 +3672,6 @@ body.gloss-open { overflow: hidden; }
   </div>
 </div>
 
-<script src="/app.js?v=2f4faea4" defer></script>
+<script src="/app.js?v=b579200f" defer></script>
 </body>
 </html>

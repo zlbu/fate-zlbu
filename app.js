@@ -605,7 +605,6 @@ Object.assign(S, {
   'v28.pay.btn': { ko: '상세 풀이 보기', en: 'Open the detailed reading' },
   'v28.pay.rate': { ko: '단건 1,900원 · 월 구독 1,900원 · 연 구독 14,900원 — 구독·오너는 전 탭 전체 열람', en: '₩1,900 once · ₩1,900 a month · ₩14,900 a year — subscribers and owner unlock every tab' },
   'v28.lockNote': { ko: '상세 풀이는 단건 1,900원 · 구독 · 오너 모드에서 열립니다.', en: 'The full reading opens with a one-off payment, a subscription or owner mode.' },
-  'v28.hubLink': { ko: '즐부허브 추천경매·강의 보기 →', en: 'See curated auctions & classes on Zlbu Hub →' },
   'v28.share.btn': { ko: '결과 공유하기', en: 'Share result' },
   'v28.share.copied': { ko: '공유 문구가 복사되었어요!', en: 'Share text copied!' },
 
@@ -2285,7 +2284,6 @@ function applyStaticI18n() {
   refreshPhotoLabels();
   relabelDateSelects();
   if (typeof relabelCompatSelects === 'function') relabelCompatSelects();
-  if (typeof v28RenderPageLectureHook === 'function') v28RenderPageLectureHook();
 }
 
 function refreshPhotoLabels() {
@@ -3331,35 +3329,6 @@ function v28WisdomBlock(scope, ctx, topic) {
     '<div class="wis-full">' + items.join('') +
       '<p class="wis-apply"><b>' + escapeHtml(v28T('오늘 적용', 'Apply today')) + '</b> ' + escapeHtml(v28O(apply)) + '</p>' +
     '</div></div>';
-}
-
-/* ============================================================
-   v2.9.1 — 「즐부 실전 강의 사전 모집」 카드: 페이지 맨 아래(푸터 격 about 블록 바로 위) 1곳에만.
-   · 결과(화투·트럼프·주역·전생·꿈·징조·풍수·사주 리포트) 하단 반복 삽입은 전부 제거함
-   · zlbu.kr · trend.zlbu.kr 과 같은 문구/링크로 통일
-   · 넣는 수치는 실제 경력 두 개뿐: 셀프등기 290건 · 경매·공매·명도 110건
-     (학력·저서·영업비밀·일정·가격 등 다른 수치는 넣지 않는다)
-   ============================================================ */
-function v28LectureHook() {
-  var openchat = 'https://open.kakao.com/o/gtTRdx3i';
-  var page = 'https://zlbu.kr/lectures.html';
-  return '<div class="lec-hook" data-lecture-hook="1">' +
-    '<div class="lec-hook-head">' +
-      '<span class="lec-hook-tag">' + escapeHtml(v28T('즐부 실전 강의 · 사전 모집', 'Zlbu live classes · early sign-up')) + '</span>' +
-      '<span class="lec-hook-sub">' + escapeHtml(v28T('셀프등기 290건 · 경매·공매·명도 110건', '290 self-registrations · 110 auction · public-sale · eviction cases')) + '</span>' +
-    '</div>' +
-    '<p class="lec-hook-line">' + escapeHtml(v28T('낙찰반 · 등기분석반 · 재개발반 — 오픈채팅에서 사전 신청 안내를 받아 보세요.', 'Auction, deed-analysis and redevelopment classes — get the early sign-up notice in the open chat.')) + '</p>' +
-    '<div class="lec-hook-actions">' +
-      '<a class="lec-hook-btn lec-hook-btn-main" href="' + openchat + '" target="_blank" rel="noopener">' + escapeHtml(v28T('오픈채팅으로 사전 신청 →', 'Sign up in the open chat →')) + '</a>' +
-      '<a class="lec-hook-btn" href="' + page + '" target="_blank" rel="noopener">' + escapeHtml(v28T('강의 안내 보기', 'Class info')) + '</a>' +
-    '</div></div>';
-}
-
-/* 페이지 맨 아래 단일 자리(#page-lecture-hook)에만 렌더 — 초기화·언어 전환 때마다 다시 그린다. */
-function v28RenderPageLectureHook() {
-  var host = document.getElementById('page-lecture-hook');
-  if (!host) return;
-  host.innerHTML = v28LectureHook();
 }
 
 
@@ -6202,7 +6171,7 @@ function initPWAInstall() {
    · 첫 화면(사주)에 필요 없는 궁합·타로·화투·트럼프·결단·전생·꿈·징조·풍수·택일 코드는
      app-tabs.js 로 따로 두고, 그 탭을 열거나 타로 뽑기·리포트를 그릴 때만 내려받는다.
    ============================================================ */
-const FATE_EXTRAS_URL = '/app-tabs.js?v=c843e525';
+const FATE_EXTRAS_URL = '/app-tabs.js?v=bd8872f9';
 let __fateExtrasPromise = null;
 function ensureExtras() {
   if (window.__fateExtrasReady) return Promise.resolve();

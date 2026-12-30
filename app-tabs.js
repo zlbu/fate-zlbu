@@ -331,7 +331,6 @@ function realtyCompatHtml(d) {
     </div>
     ${bodyHtml}
     <p class="realty-disclaimer">${escapeHtml(L(S['realty.disclaimer']))}</p>
-    <div class="realty-hub"><a class="hub-link-btn" href="https://zlbu.kr/" target="_blank" rel="noopener">${T('즐부허브 추천경매·강의 보기 →', 'See curated auctions &amp; classes on Zlbu Hub →')}</a></div>
   </div>`;
 }
 
