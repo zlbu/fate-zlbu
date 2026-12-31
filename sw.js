@@ -1,4 +1,4 @@
-/* FateLens service worker — v14 (PWA installable · fast repeat loads)
+/* FateLens service worker — v15 (PWA installable · fast repeat loads)
    Rule:
    · 정적 자산(/app.js · /app-tabs.js · /data/*.json · /assets/* · 매니페스트·아이콘):
      cache-first + background refresh (stale-while-revalidate) — 한 번 받으면 다시는 기다리지 않는다.
@@ -6,9 +6,9 @@
      뒤에서 새 HTML 을 받아 캐시를 갱신한다. 다음 열기부터 새 버전이 적용된다.
      캐시가 없으면 네트워크에서 받아 캐시에 넣는다. ?owner=… 주소는 캐시하지 않는다.
    · /api/*, payments, POST, cross-origin: never touched or cached. */
-const SW_VERSION = 'fatelens-sw-v14';
-const STATIC_CACHE = 'fatelens-static-v14';
-const HTML_CACHE = 'fatelens-html-v14';
+const SW_VERSION = 'fatelens-sw-v15';
+const STATIC_CACHE = 'fatelens-static-v15';
+const HTML_CACHE = 'fatelens-html-v15';
 
 self.addEventListener('install', () => {
   self.skipWaiting();

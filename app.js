@@ -56,7 +56,8 @@ const S = {
   'photo.label': { ko: '관상 · 손금 사진 (선택 · 촬영/앨범에서 올리기)', en: 'Face · palm photo (optional · camera or album)' },
   'photo.face': { ko: '👤 얼굴(관상) 사진', en: '👤 Face photo (physiognomy)' },
   'photo.palm': { ko: '✋ 손바닥(손금) 사진', en: '✋ Palm photo (palmistry)' },
-  'photo.privacy': { ko: '사진을 올리면 AI가 관상·손금 특징을 자동 판독합니다. 판독을 위해 서버를 거쳐 구글 Gemini로 전송되며 판독 직후 저장하지 않아요. 로그인 후 아래 보관을 직접 선택한 경우에만 내 계정에 비공개로 보관합니다(1탭 삭제).', en: 'When you upload a photo, AI reads the face or palm traits automatically. It is sent via our server to Google Gemini for reading and is not stored afterwards. Only if you log in and opt in below is it kept privately on your account (delete in one tap).' },
+  'photo.privacy': { ko: '사진을 올리면 AI가 관상·손금 특징을 자동 판독합니다. 판독을 위해 서버를 거쳐 구글 Gemini로 전송되며 판독 직후 저장하지 않습니다. 사진과 입력 정보는 서버에 저장되지 않으며, 페이지를 닫거나 새로고침하면 삭제됩니다.', en: 'When you upload a photo, AI reads the face or palm traits automatically. It is sent via our server to Google Gemini for reading and is not stored afterwards. Photos and entered info are not saved to the server and are deleted when you close or refresh this page.' },
+  'photo.notice': { ko: '사진과 입력 정보는 서버에 저장되지 않으며, 페이지를 닫거나 새로고침하면 삭제됩니다.', en: 'Photos and entered info are not saved to the server and are deleted when you close or refresh this page.' },
   'photo.faceDone': { ko: '얼굴 사진 등록됨', en: 'Face photo added' },
   'photo.palmDone': { ko: '손금 사진 등록됨', en: 'Palm photo added' },
   'photo.faceTitle': { ko: '얼굴(관상) 사진 품질', en: 'Face photo quality' },
@@ -119,7 +120,7 @@ const S = {
 
   /* ---------- About · comparison · FAQ (static crawlable entity block, KR/EN) ---------- */
   'geo.aboutTitle': { ko: 'FateLens란?', en: 'What is FateLens?' },
-  'geo.aboutLead': { ko: 'FateLens(페이트 렌즈)는 양력 생년월일시로 사주 원국·대운·세운을 계산하고 별자리, MBTI, 타로 3장, 한글 성명학, 관상·손금 AI 자동 판독를 한 장으로 교차하는 무료 통합 리포트 웹앱입니다. 홈 탭은 사주 / 궁합 / 타로 · 점괘카드 세 가지이며, 궁합 탭에서는 두 사람의 오행·일지·별자리 케미를, 타로 · 점괘카드 탭에서는 생년월일 없이 오늘의 1장과 3장 스프레드를 바로 뽑고, 재물 영역에는 부동산 · 경매 · 공매 궁합이 들어 있습니다. 무료 리포트는 총평·일간·월간·연간 4개 탭으로 구성되고, 유료 상세 총평은 단건 1,900원(EN $1.99)입니다. 얼굴·손금 사진은 AI 판독 후 저장하지 않으며, 로그인 후 직접 선택한 경우에만 계정에 비공개 보관합니다.', en: 'FateLens is a free web app that turns your solar birth date and hour into a single integrated report: Four Pillars (saju) chart, 10-year luck cycles and annual pillars, crossed with your zodiac sign, MBTI type, a 3-card tarot spread, Korean name sound elements and a face & palm AI reading. The home tabs are Saju / Compatibility / Tarot · Cards: Compatibility reads two people through elements, day branches and zodiac chemistry; Tarot · Cards draws today’s one-card oracle and a 3-card spread with no birth date; and the wealth section includes a Property · Auction · Public-sale fit. The free report is split into four tabs (Overview · Daily · Monthly · Yearly); the paid in-depth synthesis costs $1.99 (KR 1,900 won) once. Photos are not kept after AI reading and are stored privately on your account only if you opt in after logging in.' },
+  'geo.aboutLead': { ko: 'FateLens(페이트 렌즈)는 양력 생년월일시로 사주 원국·대운·세운을 계산하고 별자리, MBTI, 타로 3장, 한글 성명학, 관상·손금 AI 자동 판독를 한 장으로 교차하는 무료 통합 리포트 웹앱입니다. 홈 탭은 사주 / 궁합 / 타로 · 점괘카드 세 가지이며, 궁합 탭에서는 두 사람의 오행·일지·별자리 케미를, 타로 · 점괘카드 탭에서는 생년월일 없이 오늘의 1장과 3장 스프레드를 바로 뽑고, 재물 영역에는 부동산 · 경매 · 공매 궁합이 들어 있습니다. 무료 리포트는 총평·일간·월간·연간 4개 탭으로 구성되고, 유료 상세 총평은 단건 1,900원(EN $1.99)입니다. 얼굴·손금 사진은 AI 판독 후 저장하지 않습니다. 사진과 입력 정보는 서버에 저장되지 않으며, 페이지를 닫거나 새로고침하면 삭제됩니다.', en: 'FateLens is a free web app that turns your solar birth date and hour into a single integrated report: Four Pillars (saju) chart, 10-year luck cycles and annual pillars, crossed with your zodiac sign, MBTI type, a 3-card tarot spread, Korean name sound elements and a face & palm AI reading. The home tabs are Saju / Compatibility / Tarot · Cards: Compatibility reads two people through elements, day branches and zodiac chemistry; Tarot · Cards draws today’s one-card oracle and a 3-card spread with no birth date; and the wealth section includes a Property · Auction · Public-sale fit. The free report is split into four tabs (Overview · Daily · Monthly · Yearly); the paid in-depth synthesis costs $1.99 (KR 1,900 won) once. Photos are not kept after AI reading. Photos and entered info are not saved to the server and are deleted when you close or refresh this page.' },
   'geo.featTitle': { ko: '주요 기능', en: 'Key features' },
   'geo.feat1': { ko: '사주 원국·신강약·용신·합충형, 10년 대운 타임라인, 2026~2030 5개년 세운과 월간·연간 운세', en: 'Four Pillars chart, strength, yong element and relations, a 10-year luck-cycle timeline, the 2026–2030 five-year flow and monthly/annual fortune' },
   'geo.feat2': { ko: '별자리 12궁 × 사주 × MBTI 16유형 교차 해석과 AI 시대 레버리지·대체 노출 점수', en: 'Zodiac 12 signs × saju × 16 MBTI types, plus AI-era leverage and routine-replacement exposure scores' },
@@ -160,7 +161,7 @@ const S = {
   'faq.q3': { ko: '어떤 정보를 입력하나요?', en: 'What information do I enter?' },
   'faq.a3': { ko: '양력 생년월일(1940~2026년), 태어난 시진(12시진 또는 모름), 성별(대운 순행·역행 계산용), MBTI 16유형, 핵심 주제(종합·자산·소득·인연·관계·일·전환)를 입력합니다. 선택 사항으로 이름(한글 성명학 발음오행), 고민 한 줄, 얼굴·손금 사진이 있습니다.', en: 'Your solar birth date (years 1940–2026), birth hour period (12 traditional periods or unknown), gender (sets the direction of 10-year luck cycles), one of 16 MBTI types and a focus topic (general, wealth, relationships, work). Optional: a Korean name for sound-element reading, a one-line worry, and face or palm photos.' },
   'faq.q4': { ko: '얼굴·손금 사진은 서버에 저장되나요?', en: 'Are face and palm photos stored on a server?' },
-  'faq.a4': { ko: '사진을 올리면 서버를 거쳐 구글 Gemini로 AI 자동 판독되며 판독 직후 저장하지 않습니다. 기본은 브라우저 메모리에서만 쓰이고 리포트 생성 직후 삭제되며, 로그인한 사용자가 [선택] 내 계정에 사진 보관을 직접 동의한 경우에만 내 계정(비공개 저장소)에 압축 보관됩니다. ‘내 사진 바로 삭제’ 1탭으로 언제든 지울 수 있습니다.', en: 'An uploaded photo goes via our server to Google Gemini for AI reading and is not stored afterwards. By default it is used in browser memory only and cleared right after the report; only if a logged-in user opts in to keep photos on their account is it kept compressed in a private account store. One tap on “Delete my photos now” removes it anytime.' },
+  'faq.a4': { ko: '사진을 올리면 서버를 거쳐 구글 Gemini로 AI 자동 판독되며 판독 직후 저장하지 않습니다. 사진과 입력 정보는 서버에 저장되지 않으며, 페이지를 닫거나 새로고침하면 삭제됩니다.', en: 'An uploaded photo goes via our server to Google Gemini for AI reading and is not stored afterwards. Photos and entered info are not saved to the server and are deleted when you close or refresh this page.' },
   'faq.q5': { ko: '리포트에는 무엇이 들어 있나요?', en: 'What does the report include?' },
   'faq.a5': { ko: '총평·일간·월간·연간 4개 탭에 총 17개 섹션이 들어 있습니다. 총평은 재물→관계→특이사항 요약과 사주 원국·신강약·합충형, 별자리×사주×MBTI, 10년 대운, 과거 주요 사건, 타로 3장, 관상·손금 AI 자동 판독, 성명학(이름 입력 시), AI 시대 포지션, 예언 아카이브, 성경·사서삼경 조언, 체크리스트, 유료 상세 총평까지 다루고, 일간은 오늘의 운세와 시간대별 포인트, 월간은 12개월 흐름, 연간은 2026~2030 5개년 세운과 연도별 전략을 담습니다.', en: 'Seventeen sections across four tabs. Overview opens with Wealth → Relationships → Key Notes, then the Four Pillars chart, zodiac × saju × MBTI, the 10-year luck-cycle timeline, past turning points, area deep-dives, your 3-card tarot spread, a face & palm AI reading, name sound elements (if a name is entered), AI-era position, a prophecy archive, Bible & classics advice, an action checklist and the paid in-depth synthesis. Daily covers today’s fortune with hour-by-hour points, Monthly the 12-month flow, and Yearly the 2026–2030 five-year flow with year-by-year strategy.' },
   'faq.q6': { ko: '타로 카드는 어떻게 뽑나요?', en: 'How do I draw the tarot cards?' },
@@ -644,8 +645,9 @@ Object.assign(S, {
   'visit.total': { ko: '누적', en: 'Total' },
   'visit.aria': { ko: '방문자 수 · 통계', en: 'Visitor count · stats' },
   'visit.adminOnly': { ko: '관리자 전용 상세 통계입니다.', en: 'Detailed stats are for the administrator only.' },
-  'photo.privacy': { ko: '사진을 올리면 AI가 관상·손금 특징을 자동 판독합니다. 판독을 위해 서버를 거쳐 구글 Gemini로 전송되며 판독 직후 저장하지 않아요. 로그인 후 아래 보관을 직접 선택한 경우에만 내 계정에 비공개로 보관합니다(1탭 삭제).', en: 'When you upload a photo, AI reads the face or palm traits automatically. It is sent via our server to Google Gemini for reading and is not stored afterwards. Only if you log in and opt in below is it kept privately on your account (delete in one tap).' },
-  'faq.a4': { ko: '사진을 올리면 서버를 거쳐 구글 Gemini로 AI 자동 판독되며 판독 직후 저장하지 않습니다. 기본은 브라우저 메모리에서만 쓰이고 리포트 생성 직후 삭제되며, 로그인한 사용자가 [선택] 내 계정에 사진 보관을 직접 동의한 경우에만 내 계정(비공개 저장소)에 압축 보관됩니다. ‘내 사진 바로 삭제’ 1탭으로 언제든 지울 수 있습니다.', en: 'An uploaded photo goes via our server to Google Gemini for AI reading and is not stored afterwards. By default it is used in browser memory only and cleared right after the report; only if a logged-in user opts in to keep photos on their account is it kept compressed in a private account store. One tap on “Delete my photos now” removes it anytime.' },
+  'photo.privacy': { ko: '사진을 올리면 AI가 관상·손금 특징을 자동 판독합니다. 판독을 위해 서버를 거쳐 구글 Gemini로 전송되며 판독 직후 저장하지 않습니다. 사진과 입력 정보는 서버에 저장되지 않으며, 페이지를 닫거나 새로고침하면 삭제됩니다.', en: 'When you upload a photo, AI reads the face or palm traits automatically. It is sent via our server to Google Gemini for reading and is not stored afterwards. Photos and entered info are not saved to the server and are deleted when you close or refresh this page.' },
+  'photo.notice': { ko: '사진과 입력 정보는 서버에 저장되지 않으며, 페이지를 닫거나 새로고침하면 삭제됩니다.', en: 'Photos and entered info are not saved to the server and are deleted when you close or refresh this page.' },
+  'faq.a4': { ko: '사진을 올리면 서버를 거쳐 구글 Gemini로 AI 자동 판독되며 판독 직후 저장하지 않습니다. 사진과 입력 정보는 서버에 저장되지 않으며, 페이지를 닫거나 새로고침하면 삭제됩니다.', en: 'An uploaded photo goes via our server to Google Gemini for AI reading and is not stored afterwards. Photos and entered info are not saved to the server and are deleted when you close or refresh this page.' },
   'v28.ich.prompt': { ko: '질문을 고르고 동전 3개를 흔들면, 64괘 중 하나로 오늘의 결단을 알려 드립니다.', en: 'Pick a question and shake three coins — one of the 64 hexagrams answers with today’s decision.' },
   'v28.ich.pl.title': { ko: '전생 기질 카드', en: 'Past-life temperament card' },
   'v28.ich.pl.tag': { ko: '조선시대 12종', en: '12 Joseon-era types' },
@@ -687,7 +689,7 @@ Object.assign(S, {
   'v28.fs.disc': { ko: '전통 풍수·택일 기반 · 문화적 참고용 (투자 권유·수익 보장 아님)', en: 'Traditional feng shui and date selection · cultural reference (not investment advice or a guarantee of returns)' },
 
   /* ---------- GEO · FAQ 갱신 (정적 #about · JSON-LD 와 동일 문구) ---------- */
-  'geo.aboutLead': { ko: 'FateLens(페이트 렌즈)는 사주·궁합·타로·화투점 48장·트럼프 카드점 52장·주역 64괘 결단·전생 기질 카드·꿈해몽 104개와 행운 숫자 6개·풍수와 음력 손 없는 날을 한 곳에서 바로 체험하는 무료 운세 웹앱입니다. 홈 탭은 사주 · 궁합 · 타로·화투·트럼프 · 결단·전생 · 꿈·징조 · 풍수·택일 6개이며, 유료 상세 풀이는 단건 1,900원(EN $1.99), 월 구독 1,900원·연 구독 14,900원이고 구독·오너는 전 탭 올패스입니다. 얼굴·손금 사진은 AI 판독 후 저장하지 않으며, 로그인 후 직접 선택한 경우에만 계정에 비공개 보관합니다.', en: 'FateLens is a free web app for saju, compatibility, tarot · hwatu (48 cards) · trump card readings (52 cards), I Ching decisions over the 64 hexagrams, past-life temperament cards, a 104-dream dictionary with six lucky numbers, feng shui and lunar son-free days — all in one place. The six home tabs are Saju · Compatibility · Tarot · Hwatu · Trump · Decision · Past life · Dreams · Omens · Feng shui · Dates. The detailed readings cost ₩1,900 once (about $1.99) or ₩1,900 a month / ₩14,900 a year; subscribers and the owner unlock every tab. Photos are not kept after AI reading and are stored privately on your account only if you opt in after logging in.' },
+  'geo.aboutLead': { ko: 'FateLens(페이트 렌즈)는 사주·궁합·타로·화투점 48장·트럼프 카드점 52장·주역 64괘 결단·전생 기질 카드·꿈해몽 104개와 행운 숫자 6개·풍수와 음력 손 없는 날을 한 곳에서 바로 체험하는 무료 운세 웹앱입니다. 홈 탭은 사주 · 궁합 · 타로·화투·트럼프 · 결단·전생 · 꿈·징조 · 풍수·택일 6개이며, 유료 상세 풀이는 단건 1,900원(EN $1.99), 월 구독 1,900원·연 구독 14,900원이고 구독·오너는 전 탭 올패스입니다. 얼굴·손금 사진은 AI 판독 후 저장하지 않습니다. 사진과 입력 정보는 서버에 저장되지 않으며, 페이지를 닫거나 새로고침하면 삭제됩니다.', en: 'FateLens is a free web app for saju, compatibility, tarot · hwatu (48 cards) · trump card readings (52 cards), I Ching decisions over the 64 hexagrams, past-life temperament cards, a 104-dream dictionary with six lucky numbers, feng shui and lunar son-free days — all in one place. The six home tabs are Saju · Compatibility · Tarot · Hwatu · Trump · Decision · Past life · Dreams · Omens · Feng shui · Dates. The detailed readings cost ₩1,900 once (about $1.99) or ₩1,900 a month / ₩14,900 a year; subscribers and the owner unlock every tab. Photos are not kept after AI reading. Photos and entered info are not saved to the server and are deleted when you close or refresh this page.' },
   'geo.feat1': { ko: '사주 원국·신강약·용신·합충형, 10년 대운 타임라인, 2026~2030 5개년 세운과 월간·연간 운세', en: 'Four Pillars chart, strength, yong element and relations, a 10-year luck-cycle timeline, the 2026–2030 five-year flow and monthly · annual readings' },
   'geo.feat2': { ko: '별자리 12궁 × 사주 × MBTI 16유형 교차 해석과 AI 시대 레버리지·대체 노출 점수', en: 'Zodiac 12 signs × saju × 16 MBTI types, with AI-era leverage and routine-replacement exposure scores' },
   'geo.feat3': { ko: '타로·화투·트럼프 탭 — 타로 메이저 아르카나 22장(오늘의 1장·3장 스프레드), 화투점 48장(오늘의 짝점 2장, 재물·인연·일·주의 4장, 고도리·홍단·청단·초단·삼광 조합), 트럼프 카드점 52장(오늘의 1장, 4장 펼침, 빨강·검정 비율·같은 숫자 짝 조합)', en: 'Tarot · Hwatu · Trump tab — tarot Major Arcana 22 (one card today, 3-card spread), hwatu 48 cards (today’s pair of 2, wealth · bond · work · caution 4-card spread, godori · hongdan · cheongdan · chodan · samgwang combinations), trump card reading 52 cards (one card today, 4-card spread, red–black ratio and same-rank pairs)' },
@@ -2240,18 +2242,18 @@ function applyStaticI18n() {
     : 'FateLens (페이트렌즈) | Saju · Compatibility · Tarot · Hwatu · Trump · Dreams · Feng shui';
   const md = document.querySelector('meta[name="description"]');
   if (md) md.setAttribute('content', lang === 'ko'
-    ? 'FateLens(페이트렌즈·페이트 렌즈)는 사주·궁합·타로·화투점 48장·트럼프 카드점 52장·주역 64괘 결단·전생 기질 카드·꿈해몽 104개와 행운 숫자 6개·풍수와 음력 손 없는 날을 한 곳에서 바로 체험하는 무료 운세 웹앱입니다. 홈 탭은 사주·궁합·타로·화투·트럼프·결단·전생·꿈·징조·풍수·택일 6개이며, 유료 상세 풀이는 단건 1,900원(EN $1.99)·월 1,900원·연 14,900원, 구독·오너는 전 탭 올패스. 사진은 AI 판독 후 저장하지 않으며, 로그인 후 직접 선택한 경우에만 계정에 비공개 보관합니다.'
+    ? 'FateLens(페이트렌즈·페이트 렌즈)는 사주·궁합·타로·화투점 48장·트럼프 카드점 52장·주역 64괘 결단·전생 기질 카드·꿈해몽 104개와 행운 숫자 6개·풍수와 음력 손 없는 날을 한 곳에서 바로 체험하는 무료 운세 웹앱입니다. 홈 탭은 사주·궁합·타로·화투·트럼프·결단·전생·꿈·징조·풍수·택일 6개이며, 유료 상세 풀이는 단건 1,900원(EN $1.99)·월 1,900원·연 14,900원, 구독·오너는 전 탭 올패스. 사진은 AI 판독 후 저장하지 않습니다. 사진과 입력 정보는 서버에 저장되지 않으며, 페이지를 닫거나 새로고침하면 삭제됩니다.'
     : 'FateLens (페이트렌즈 · 페이트 렌즈) — saju, compatibility, tarot (22), hwatu (48), trump card readings (52), I Ching 64 hexagrams, past-life cards, 104 dreams with six lucky numbers, feng shui and lunar son-free dates — six free tabs in one app. Detailed readings ₩1,900 once (about $1.99), ₩1,900 a month or ₩14,900 a year; subscribers and the owner unlock every tab.');
   const ogt = document.querySelector('meta[property="og:title"]');
   if (ogt) ogt.setAttribute('content', lang === 'ko' ? 'FateLens 페이트렌즈 | 사주·궁합·타로·화투·트럼프·결단·전생·꿈·풍수·택일 통합 운세' : 'FateLens (페이트렌즈) | Saju · Compatibility · Tarot · Hwatu · Trump · Dreams · Feng shui');
   const ogd = document.querySelector('meta[property="og:description"]');
-  if (ogd) ogd.setAttribute('content', lang === 'ko' ? 'FateLens(페이트렌즈·페이트 렌즈)는 사주·궁합·타로·화투점 48장·트럼프 카드점 52장·주역 64괘 결단·전생 기질 카드·꿈해몽 104개와 행운 숫자 6개·풍수와 음력 손 없는 날을 한 곳에서 바로 체험하는 무료 운세 웹앱입니다. 홈 탭은 사주·궁합·타로·화투·트럼프·결단·전생·꿈·징조·풍수·택일 6개이며, 유료 상세 풀이는 단건 1,900원(EN $1.99)·월 1,900원·연 14,900원, 구독·오너는 전 탭 올패스. 사진은 AI 판독 후 저장하지 않으며, 로그인 후 직접 선택한 경우에만 계정에 비공개 보관합니다.' : 'FateLens (페이트렌즈 · 페이트 렌즈) — saju, compatibility, tarot (22), hwatu (48), trump card readings (52), I Ching 64 hexagrams, past-life cards, 104 dreams with six lucky numbers, feng shui and lunar son-free dates — six free tabs in one app. Detailed readings ₩1,900 once (about $1.99), ₩1,900 a month or ₩14,900 a year; subscribers and the owner unlock every tab.');
+  if (ogd) ogd.setAttribute('content', lang === 'ko' ? 'FateLens(페이트렌즈·페이트 렌즈)는 사주·궁합·타로·화투점 48장·트럼프 카드점 52장·주역 64괘 결단·전생 기질 카드·꿈해몽 104개와 행운 숫자 6개·풍수와 음력 손 없는 날을 한 곳에서 바로 체험하는 무료 운세 웹앱입니다. 홈 탭은 사주·궁합·타로·화투·트럼프·결단·전생·꿈·징조·풍수·택일 6개이며, 유료 상세 풀이는 단건 1,900원(EN $1.99)·월 1,900원·연 14,900원, 구독·오너는 전 탭 올패스. 사진은 AI 판독 후 저장하지 않습니다. 사진과 입력 정보는 서버에 저장되지 않으며, 페이지를 닫거나 새로고침하면 삭제됩니다.' : 'FateLens (페이트렌즈 · 페이트 렌즈) — saju, compatibility, tarot (22), hwatu (48), trump card readings (52), I Ching 64 hexagrams, past-life cards, 104 dreams with six lucky numbers, feng shui and lunar son-free dates — six free tabs in one app. Detailed readings ₩1,900 once (about $1.99), ₩1,900 a month or ₩14,900 a year; subscribers and the owner unlock every tab.');
   const ogl = document.querySelector('meta[property="og:locale"]');
   if (ogl) ogl.setAttribute('content', lang === 'ko' ? 'ko_KR' : 'en_US');
   const twt = document.querySelector('meta[name="twitter:title"]');
   if (twt) twt.setAttribute('content', lang === 'ko' ? 'FateLens 페이트렌즈 | 사주·궁합·타로·화투·트럼프·결단·전생·꿈·풍수·택일 통합 운세' : 'FateLens (페이트렌즈) | Saju · Compatibility · Tarot · Hwatu · Trump · Dreams · Feng shui');
   const twd = document.querySelector('meta[name="twitter:description"]');
-  if (twd) twd.setAttribute('content', lang === 'ko' ? 'FateLens(페이트렌즈·페이트 렌즈)는 사주·궁합·타로·화투점 48장·트럼프 카드점 52장·주역 64괘 결단·전생 기질 카드·꿈해몽 104개와 행운 숫자 6개·풍수와 음력 손 없는 날을 한 곳에서 바로 체험하는 무료 운세 웹앱입니다. 홈 탭은 사주·궁합·타로·화투·트럼프·결단·전생·꿈·징조·풍수·택일 6개이며, 유료 상세 풀이는 단건 1,900원(EN $1.99)·월 1,900원·연 14,900원, 구독·오너는 전 탭 올패스. 사진은 AI 판독 후 저장하지 않으며, 로그인 후 직접 선택한 경우에만 계정에 비공개 보관합니다.' : 'FateLens (페이트렌즈 · 페이트 렌즈) — saju, compatibility, tarot (22), hwatu (48), trump card readings (52), I Ching 64 hexagrams, past-life cards, 104 dreams with six lucky numbers, feng shui and lunar son-free dates — six free tabs in one app. Detailed readings ₩1,900 once (about $1.99), ₩1,900 a month or ₩14,900 a year; subscribers and the owner unlock every tab.');
+  if (twd) twd.setAttribute('content', lang === 'ko' ? 'FateLens(페이트렌즈·페이트 렌즈)는 사주·궁합·타로·화투점 48장·트럼프 카드점 52장·주역 64괘 결단·전생 기질 카드·꿈해몽 104개와 행운 숫자 6개·풍수와 음력 손 없는 날을 한 곳에서 바로 체험하는 무료 운세 웹앱입니다. 홈 탭은 사주·궁합·타로·화투·트럼프·결단·전생·꿈·징조·풍수·택일 6개이며, 유료 상세 풀이는 단건 1,900원(EN $1.99)·월 1,900원·연 14,900원, 구독·오너는 전 탭 올패스. 사진은 AI 판독 후 저장하지 않습니다. 사진과 입력 정보는 서버에 저장되지 않으며, 페이지를 닫거나 새로고침하면 삭제됩니다.' : 'FateLens (페이트렌즈 · 페이트 렌즈) — saju, compatibility, tarot (22), hwatu (48), trump card readings (52), I Ching 64 hexagrams, past-life cards, 104 dreams with six lucky numbers, feng shui and lunar son-free dates — six free tabs in one app. Detailed readings ₩1,900 once (about $1.99), ₩1,900 a month or ₩14,900 a year; subscribers and the owner unlock every tab.');
 
   document.querySelectorAll('[data-i18n]').forEach(el => {
     if (el.id === 'face-preview' || el.id === 'palm-preview') return; // handled by refreshPhotoLabels
@@ -2688,7 +2690,7 @@ async function requestVision(kind) {
   refreshPhotoLabels(); renderPhotoGuides();
   if (cur.status === 'done') {
     if (typeof saveBasicProfile === 'function') saveBasicProfile();
-    if (photoLoggedIn() && photoConsentOn()) savePhotosToAccount();
+    if (PROFILE_CLOUD_SYNC && photoLoggedIn() && photoConsentOn()) savePhotosToAccount();
   }
 }
 function waitForVision(kind) {
@@ -2724,7 +2726,7 @@ async function removePhotoKind(kind) {
   if (kind === 'face') { faceUploaded = false; selectedFace = new Set(); const i = $('in-face'); if (i) i.value = ''; }
   else { palmUploaded = false; selectedPalm = new Set(); const i = $('in-palm'); if (i) i.value = ''; }
   refreshPhotoLabels(); renderPhotoGuides();
-  if (photoLoggedIn() && photoConsentOn()) {
+  if (PROFILE_CLOUD_SYNC && photoLoggedIn() && photoConsentOn()) {
     try {
       await fetch(FATE_API_BASE + '/api/fate-profile?kind=' + encodeURIComponent(kind), {
         method: 'DELETE', headers: fateAuthHeaders(), cache: 'no-store', credentials: 'omit'
@@ -2739,6 +2741,10 @@ async function removePhotoKind(kind) {
      압축 JPEG(최대 변 640 · 품질 0.72 · ≈150KB) + detectedIds + summary + 기본정보를
      Authorization: Bearer <FateLens 세션> 으로 /api/fate-profile 에 보관한다. */
 const PHOTO_CONSENT_KEY = 'fatelens_photo_consent_v1';
+/* 2026-12-31 — 서버 자동 저장·복원(/api/fate-profile, Blob GET/POST) 중단 스위치.
+   false 면 로그인 시 복원(GET)·기본정보 변경 디바운스 POST·사진 업로드 후 POST·삭제 DELETE 를 모두 보내지 않는다.
+   사진·입력 정보는 페이지를 닫거나 새로고침하면 사라진다(브라우저 메모리에만). 다시 켤 때 true. */
+var PROFILE_CLOUD_SYNC = false;
 function photoLoggedIn() {
   return !!(typeof fateHubSession !== 'undefined' && fateHubSession && fateHubSession.token);
 }
@@ -2784,6 +2790,7 @@ function applyBasicProfile(p) {
 }
 let acctBasicTimer = null;
 function scheduleBasicSaveToAccount() {
+  if (!PROFILE_CLOUD_SYNC) return;  // 서버 자동 저장 중단
   if (!photoLoggedIn() || !photoConsentOn()) return;
   if (acctBasicTimer) clearTimeout(acctBasicTimer);
   acctBasicTimer = setTimeout(function () {
@@ -2814,6 +2821,7 @@ function removeLegacyLocalPhotos() {
   } catch (_) {}
 }
 async function savePhotosToAccount() {
+  if (!PROFILE_CLOUD_SYNC) return false;  // 서버 자동 저장 중단
   if (!photoLoggedIn() || !photoConsentOn()) return false;
   let okAny = false;
   const basic = collectBasicProfile();
@@ -2851,6 +2859,7 @@ async function savePhotosToAccount() {
   return okAny;
 }
 async function restoreSavedPhotos() {
+  if (!PROFILE_CLOUD_SYNC) return false;  // 로그인 복원(GET) 중단 — Blob GET 0건
   if (!photoLoggedIn()) return false;
   try {
     const res = await fetch(FATE_API_BASE + '/api/fate-profile', {
@@ -2890,7 +2899,7 @@ async function deleteSavedPhotos(silent) {
   if (fi) fi.value = '';
   if (pi) pi.value = '';
   refreshPhotoLabels(); renderPhotoGuides();
-  if (photoLoggedIn()) {
+  if (PROFILE_CLOUD_SYNC && photoLoggedIn()) {
     try {
       await fetch(FATE_API_BASE + '/api/fate-profile', { method: 'DELETE', headers: fateAuthHeaders(), cache: 'no-store', credentials: 'omit' });
     } catch (_) {}
@@ -2908,7 +2917,16 @@ function clearAccountPhotosOnLogout() {
   refreshPhotoLabels(); renderPhotoGuides();
 }
 function syncPhotoConsentUi() {
-  const wrap = $('photo-consent-wrap'), hint = $('photo-login-hint'), cb = $('photo-consent'), del = $('btn-photo-delete');
+  const wrap = $('photo-consent-wrap'), hint = $('photo-login-hint'), cb = $('photo-consent'), del = $('btn-photo-delete'), notice = $('photo-notice');
+  if (!PROFILE_CLOUD_SYNC) {
+    /* 서버 보관 중단 — 계정 보관 UI(체크박스·삭제 버튼) 대신 "저장되지 않음 · 닫으면 삭제" 안내만 보인다 */
+    if (wrap) wrap.classList.add('hidden');
+    if (hint) hint.classList.add('hidden');
+    if (del) del.hidden = true;
+    if (notice) notice.classList.remove('hidden');
+    return;
+  }
+  if (notice) notice.classList.add('hidden');
   const logged = photoLoggedIn();
   if (wrap) wrap.classList.toggle('hidden', !logged);
   if (hint) hint.classList.toggle('hidden', logged);
@@ -2924,6 +2942,7 @@ function initPhotoConsentUi() {
   if (cb && !cb._wired) {
     cb._wired = true;
     cb.addEventListener('change', async function () {
+      if (!PROFILE_CLOUD_SYNC) { cb.checked = false; return; }
       if (!photoLoggedIn()) { cb.checked = false; return; }
       try { localStorage.setItem(PHOTO_CONSENT_KEY, cb.checked ? '1' : '0'); } catch (_) {}
       if (cb.checked) {
@@ -2943,6 +2962,7 @@ function initPhotoConsentUi() {
   if (del && !del._wired) {
     del._wired = true;
     del.addEventListener('click', async function () {
+      if (!PROFILE_CLOUD_SYNC) return;
       if (!photoLoggedIn()) return;
       const had = !!(photoState.face || photoState.palm) || hasLegacyLocalPhotos() || photoConsentOn();
       await deleteSavedPhotos(true);
@@ -3349,6 +3369,9 @@ function v28WisdomBlock(scope, ctx, topic) {
 var FATE_OWNER_TOKEN_KEY = 'fatelens_owner_token';
 var FATE_TRACK_VISIT_KEY = 'fatelens_track_visit';
 var FATE_TRACK_MODES_KEY = 'fatelens_track_modes';
+/* 2026-12-31 — Vercel Blob Advanced Operations 절약: 상세 트래킹(모드 전환·공유·결제·설치 클릭) 전송 스위치.
+   false 면 세션당 1회 visit 만 보낸다. 1/20 이후 다시 켤 때 true. */
+var TRACK_DETAILED_EVENTS = false;
 var fateVisitTrackingReady = false;
 var fateStatsLoading = false;
 
@@ -3422,6 +3445,7 @@ function fateTrackOwner() {
 function fateTrack(event, mode) {
   try {
     if (fateTrackOwner() || fateTrackTestEnv()) return;  // 오너·테스트 방문은 숫자에서 뺀다(허브와 같은 규칙)
+    if (event !== 'visit' && !TRACK_DETAILED_EVENTS) return;  // 비핵심 이벤트(mode·payClick·shareClick·installClick)는 보내지 않는다
     var payload = { event: String(event || '') };
     if (payload.event === 'visit' || payload.event === 'mode') {
       var m = mode || (typeof currentMode === 'string' ? currentMode : '');
@@ -3466,12 +3490,12 @@ function initFateVisitTracking(initialMode, hadOwnerParam) {
   if (seen) return;
   try { sessionStorage.setItem(FATE_TRACK_VISIT_KEY, '1'); } catch (_) {}
   fateTrack('visit', m);
-  /* 방문 집계가 반영된 뒤 공개 배지 숫자를 한 번 더 읽는다 */
-  setTimeout(function () { if (typeof loadFateVisitSummary === 'function') loadFateVisitSummary(); }, 1500);
+  /* 2026-12-31: 방문 1.5초 뒤 배지를 한 번 더 읽던 재조회도 제거 — 배지는 페이지를 열 때 1회만 읽는다(Blob 절약). */
 }
 
 /* 모드 탭 전환 — 세션에서 처음 들어간 모드만 1회 센다(setMode 에서 호출). */
 function fateTrackModeEnter(mode) {
+  if (!TRACK_DETAILED_EVENTS) return;  // 모드 전환 집계 중단
   if (!fateVisitTrackingReady) return;
   if (ownerUnlocked) return;
   if (FATE_TRACK_MODE_LIST.indexOf(mode) < 0) return;
@@ -3483,7 +3507,6 @@ function fateTrackModeEnter(mode) {
 /* ---------- v2.9 — 공개 방문자 배지 (오늘 N · 누적 M) — 즐부허브와 통일 ----------
    GET /api/fate-status?mode=summary → { ok, todayVisits, totalVisits } 숫자 두 개만(인증 없음, 개인정보 0).
    상세 통계(최근 7일·모드별·결제/공유/설치 클릭)는 오너 토큰이 있어야만 받는다(mode=stats → 비오너 401). */
-var fateVisitSummaryTimer = null;
 var fateVisitSummaryBusy = false;
 
 async function loadFateVisitSummary() {
@@ -3640,17 +3663,9 @@ function renderOwnerStats(d) {
 function initOwnerStatsUi() {
   var vstat = document.getElementById('visitStat');
   if (vstat) vstat.addEventListener('click', onFateVisitBadgeClick);
+  /* 공개 배지 숫자는 페이지를 열 때 이 1회만 읽는다(서버 60초 CDN 캐시 사용).
+     2026-12-31: Blob 한도 보호를 위해 5분 자동 갱신(setInterval)·탭 복귀(visibilitychange) 재조회를 완전히 제거. */
   loadFateVisitSummary();
-  if (!fateVisitSummaryTimer) {
-    /* Blob 무료 한도(Simple 10,000회/30일)를 지키려고 배지 숫자 갱신은 5분에 1번만 한다.
-       (45초마다 부르면 탭 하나만 열어 둬도 하루 1,900회 Blob 읽기가 나간다) */
-    fateVisitSummaryTimer = setInterval(function () {
-      if (!document.hidden) loadFateVisitSummary();
-    }, 300000);
-  }
-  document.addEventListener('visibilitychange', function () {
-    if (!document.hidden) loadFateVisitSummary();
-  });
   ['owner-stats-close', 'owner-stats-close2', 'owner-stats-backdrop'].forEach(function (id) {
     var el = document.getElementById(id);
     if (el) el.addEventListener('click', closeOwnerStatsModal);
@@ -3689,6 +3704,11 @@ function initOwnerStatsUi() {
    ============================================================ */
 
 var FATE_HUB_SESSION_KEY = 'fatelens_hub_session_v1';
+/* 2026-12-31 — FateLens 로그인 기능 비활성화 스위치(Blob 절약 · 사용자 지시 "운세에서 로그인 기능 없애" ).
+   false 면 로그인 버튼·간편 로그인 시트·연동 배지를 숨기고, ?auth_code= 교환(fate-exchange)·세션 확인(fate-me)·
+   핸드오프 호출을 모두 보내지 않는다. 저장된 세션도 읽지 않는다. 오너 모드(?owner=)·결제·로컬 저장은 로그인과 무관하게 그대로 동작.
+   다시 켤 때 true. */
+var LOGIN_ENABLED = false;
 var fateHubSession = null;
 var fateHubBusy = false;
 
@@ -3722,6 +3742,15 @@ function clearFateHubSession() {
 /* 상단 띠 — 연동된 사람만 보인다. 비로그인 방문자는 hidden 그대로(0px), 대신 `로그인` 버튼을 보인다. */
 function syncFateHubBar() {
   var bar = document.getElementById('hub-bar');
+  var lb = document.getElementById('btn-login');
+  if (!LOGIN_ENABLED) {
+    /* 로그인 기능 비활성화 — 로그인 버튼·연동 배지·로그인 시트를 모두 숨긴다 */
+    if (bar) bar.hidden = true;
+    if (lb) lb.hidden = true;
+    var sh = document.getElementById('login-sheet');
+    if (sh) sh.hidden = true;
+    return;
+  }
   var on = !!(fateHubSession && fateHubSession.token);
   if (bar) bar.hidden = !on;
   var nm = document.getElementById('hub-name');
@@ -3735,6 +3764,7 @@ function syncFateHubBar() {
 
 /* ---------- 간편 로그인 시트 (카카오·네이버·구글) ---------- */
 function fateLoginSheetOpen() {
+  if (!LOGIN_ENABLED) return;
   var m = document.getElementById('login-sheet');
   if (!m || !m.hidden) return;
   m.hidden = false;
@@ -3878,6 +3908,13 @@ function fateHubLogout() {
 }
 
 function initFateHubLink() {
+  if (!LOGIN_ENABLED) {
+    /* 로그인 기능 비활성화 — 저장된 세션을 읽지 않고, URL 에 남은 auth_code 만 조용히 지운다(교환·확인 API 호출 0). */
+    fateHubSession = null;
+    fateHubTakeAuthCode();
+    syncFateHubBar();
+    return;
+  }
   var btn = document.getElementById('btn-hub-logout');
   if (btn) btn.addEventListener('click', fateHubLogout);
   initFateLoginSheet();
@@ -5302,10 +5339,9 @@ function renderReport(d) {
     <div class="save-panel" id="save-panel">
       <div class="save-panel-head">
         <strong>${T('결과 저장하기', 'Save your result')}</strong>
-        <span class="proto-tag">${T('이 기기 자동 저장 · 카카오 연동 예정', 'Auto-saved on this device · Kakao sign-in coming soon')}</span>
+        <span class="proto-tag">${T('이 기기 브라우저에 자동 저장', 'Auto-saved in this browser')}</span>
       </div>
-      <p class="save-lead">${T('결제하면 이 화면에서 바로 열리고 이 기기 브라우저에 자동 저장됩니다. 다른 기기에서 다시 볼 때만 카카오 로그인을 연결하면 됩니다(연동 예정).', 'After payment the report opens right on this screen and is saved automatically in this browser. To reopen it on another device, just connect Kakao sign-in (coming soon).')}</p>
-      <button type="button" class="kakao-btn" id="btn-kakao-login">${T('카카오 간편로그인', 'Kakao quick sign-in')} <small>${T('(기기 변경·재열람용 · 선택 · 연동 예정)', '(another device · optional · coming soon)')}</small></button>
+      <p class="save-lead">${T('결제하면 이 화면에서 바로 열리고 이 기기 브라우저에 자동 저장됩니다.', 'After payment the report opens right on this screen and is saved automatically in this browser.')}</p>
 
       <label class="agree-row" for="agree-privacy">
         <input type="checkbox" id="agree-privacy">
@@ -5315,9 +5351,9 @@ function renderReport(d) {
         <summary>${T('수집 항목 · 목적 · 보유 기간 보기', 'View items · purpose · retention')}</summary>
         <ul>
           <li><strong>${T('수집 항목:', 'Collected:')}</strong> ${T('닉네임, 생년월일시, 성별, MBTI, 주제, 고민 한 줄', 'nickname, birth date/time, gender, MBTI, topic, one-line worry')}</li>
-          <li><strong>${T('이용 목적:', 'Purpose:')}</strong> ${T('통합 리포트 생성 및 이 기기 브라우저 자동 저장 · 카카오 로그인 시 다른 기기에서 재열람', 'generating the report, saving it in this browser, and reopening it on another device after Kakao sign-in')}</li>
+          <li><strong>${T('이용 목적:', 'Purpose:')}</strong> ${T('통합 리포트 생성 및 이 기기 브라우저 자동 저장', 'generating the report and saving it in this browser')}</li>
           <li><strong>${T('보유 기간:', 'Retention:')}</strong> ${T('동의 철회 또는 삭제 요청 시까지(회원 탈퇴 시 즉시 삭제)', 'until consent is withdrawn or deletion is requested (deleted immediately on account closure)')}</li>
-          <li><strong>${T('사진:', 'Photos:')}</strong> ${T('얼굴·손금 사진은 AI 판독 후 저장하지 않으며, 로그인 후 직접 선택한 경우에만 계정에 비공개 보관합니다.', 'face and palm photos are never stored on a server.')}</li>
+          <li><strong>${T('사진:', 'Photos:')}</strong> ${T('얼굴·손금 사진은 AI 판독 후 저장하지 않습니다. 사진과 입력 정보는 서버에 저장되지 않으며, 페이지를 닫거나 새로고침하면 삭제됩니다.', 'face and palm photos are never stored on a server. Photos and entered info are not saved to the server and are deleted when you close or refresh this page.')}</li>
         </ul>
       </details>
 
@@ -5328,7 +5364,7 @@ function renderReport(d) {
 
       <div class="save-msg" id="save-msg" role="status" aria-live="polite"></div>
       <button type="button" class="paywall-btn save-btn" id="btn-save-result">${T('결과 저장하기', 'Save result')}</button>
-      <p class="save-note">${T('※ 결과는 이 기기 브라우저에 자동 저장됩니다. 결제는 페이앱 원화 결제(국내 카드)로 이루어지며, 카카오 로그인·서버 동기화는 연동 예정입니다.', '※ Results are saved automatically in this browser. Payment is via PayApp (KRW domestic cards). Kakao sign-in and cross-device sync are coming soon.')}</p>
+      <p class="save-note">${T('※ 결과는 이 기기 브라우저에 자동 저장됩니다. 결제는 페이앱 원화 결제(국내 카드)로 이루어집니다.', '※ Results are saved automatically in this browser. Payment is via PayApp (KRW domestic cards).')}</p>
     </div>
 
     <div class="owner-entry">
