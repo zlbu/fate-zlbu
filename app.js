@@ -3490,10 +3490,10 @@ async function loadFateVisitSummary() {
   if (fateVisitSummaryBusy) return;
   fateVisitSummaryBusy = true;
   try {
+    /* 서버가 60초 CDN 캐시(s-maxage=60)를 내려 주므로 no-store 로 캐시를 우회하지 않는다 */
     var res = await fetch(fateStatsApiUrl('?mode=summary'), {
       method: 'GET',
       headers: { 'Accept': 'application/json' },
-      cache: 'no-store',
       credentials: 'omit'
     });
     if (!res.ok) return;
@@ -3642,10 +3642,15 @@ function initOwnerStatsUi() {
   if (vstat) vstat.addEventListener('click', onFateVisitBadgeClick);
   loadFateVisitSummary();
   if (!fateVisitSummaryTimer) {
+    /* Blob 무료 한도(Simple 10,000회/30일)를 지키려고 배지 숫자 갱신은 5분에 1번만 한다.
+       (45초마다 부르면 탭 하나만 열어 둬도 하루 1,900회 Blob 읽기가 나간다) */
     fateVisitSummaryTimer = setInterval(function () {
       if (!document.hidden) loadFateVisitSummary();
-    }, 45000);
+    }, 300000);
   }
+  document.addEventListener('visibilitychange', function () {
+    if (!document.hidden) loadFateVisitSummary();
+  });
   ['owner-stats-close', 'owner-stats-close2', 'owner-stats-backdrop'].forEach(function (id) {
     var el = document.getElementById(id);
     if (el) el.addEventListener('click', closeOwnerStatsModal);
